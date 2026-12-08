@@ -1,0 +1,27 @@
+id,headline_usd_m,true_range_hi_usd_m,base_pct_rank,downside_pct_rank,nowcast_pct_rank,growth_holds_pct_rank,evidence_ratio_holds_vs_base,p_range_base,p_range_downside,evidence_ratio,nowcast_inside_80,net_new_min_usd_m,net_new_min_vs_record_pct,can_meet_base_net_new,verdict
+7000,7000,7469.8867,0.1022,0.0001,0.0007,0.0287,0.3651,0.0179,0.0008,21.8991,False,-405.2000,-130.4268,False,Miss: below the base's 10th percentile; revisit the base case
+7100,7100,7576.5993,0.2056,0.0005,0.0023,0.0607,0.3895,0.0303,0.0027,11.3459,False,-305.2000,-122.9177,False,Miss: below the base's 10th percentile; revisit the base case
+7200,7200,7683.3120,0.3966,0.0024,0.0076,0.1233,0.4166,0.0488,0.0077,6.3322,False,-205.2000,-115.4086,False,Miss: below the base's 10th percentile; revisit the base case
+7300,7300,7790.0247,0.7333,0.0096,0.0229,0.2405,0.4466,0.0750,0.0197,3.8017,False,-105.2000,-107.8996,False,Miss: below the base's 10th percentile; revisit the base case
+7400,7400,7896.7373,1.3005,0.0353,0.0644,0.4507,0.4666,0.1130,0.0448,2.5212,False,-5.2000,-100.3905,False,Does not separate base and downside
+7500,7500,8003.4500,2.2131,0.1158,0.1678,0.8118,0.5181,0.1531,0.0906,1.6894,False,94.8000,-92.8814,False,Does not separate base and downside
+7600,7600,8110.1627,3.6156,0.3412,0.4051,1.4060,0.6180,0.1884,0.1700,1.1082,True,194.8000,-85.3723,False,Does not separate base and downside
+7700,7700,8216.8753,5.6746,0.9030,0.9077,2.3426,0.6366,0.2405,0.2544,0.9452,True,294.8000,-77.8632,False,Does not separate base and downside
+7800,7800,8323.5880,8.5620,2.1514,1.8896,3.7565,0.5978,0.3095,0.3849,0.8040,True,394.8000,-70.3541,False,Does not separate base and downside
+7900,7900,8430.3007,12.7505,4.6238,3.6585,5.8009,0.6352,0.3654,0.5093,0.7175,True,494.8000,-62.8450,False,Does not separate base and downside
+8000,8000,8537.0133,17.3667,8.9875,6.5980,8.6323,0.7112,0.4262,0.6266,0.6802,True,594.8000,-55.3360,True,Does not separate base and downside
+8100,8100,8643.7260,21.9830,16.5324,11.5382,12.6093,0.7437,0.4877,0.6713,0.7265,True,694.8000,-47.8269,True,Does not separate base and downside
+8200,8200,8750.4387,28.1767,24.4589,18.7947,16.9240,0.8645,0.5075,0.6841,0.7419,True,794.8000,-40.3178,True,Does not separate base and downside
+8300,8300,8857.1513,37.3465,37.4811,26.4940,21.2387,1.0761,0.4808,0.5967,0.8056,True,894.8000,-32.8087,True,Does not separate base and downside
+8400,8400,8963.8640,46.5164,50.9868,36.8073,26.1939,1.2191,0.4484,0.4805,0.9331,True,994.8000,-25.2996,True,Does not separate base and downside
+8500,8500,9070.5767,56.2553,66.0644,47.1205,35.5015,1.3540,0.3869,0.3366,1.1493,True,1094.8000,-17.7905,True,Does not separate base and downside
+8600,8600,9177.2893,66.3428,79.1771,57.6897,44.8091,1.5686,0.3089,0.2076,1.4881,True,1194.8000,-10.2814,True,Does not separate base and downside
+8700,8700,9284.0020,75.8625,89.4313,68.3581,55.0460,1.8210,0.2272,0.1056,2.1525,True,1294.8000,-2.7724,True,Does not separate base and downside
+8800,8800,9390.7147,81.9457,95.2482,77.4994,66.4545,1.8296,0.1738,0.0475,3.6587,True,1394.8000,4.7367,True,Favours the base (C2)
+8900,8900,9497.4273,88.0290,98.1239,84.1218,76.6533,1.9331,0.1167,0.0188,6.2212,True,1494.8000,12.2458,True,Favours the base (C2)
+9000,9000,9604.1400,92.7410,99.3625,90.5375,83.2417,2.3034,0.0713,0.0064,11.1909,False,1594.8000,19.7549,True,Beat: above the base's 90th percentile; revisit the upside
+9100,9100,9710.8527,95.6917,99.8142,94.4183,89.8301,2.3583,0.0426,0.0019,22.9275,False,1694.8000,27.2640,True,Beat: above the base's 90th percentile; revisit the upside
+9200,9200,9817.5653,97.5877,99.9537,96.9187,94.0735,2.4566,0.0239,0.0005,51.6992,False,1794.8000,34.7731,True,Beat: above the base's 90th percentile; revisit the upside
+9300,9300,9924.2780,98.7271,99.9901,98.4106,96.7684,2.5397,0.0127,0.0001,128.5047,False,1894.8000,42.2822,True,Beat: above the base's 90th percentile; revisit the upside
+9400,9400,10030.9907,99.3677,99.9982,99.2349,98.3604,2.5943,0.0063,0.0000,352.4863,False,1994.8000,49.7912,True,Beat: above the base's 90th percentile; revisit the upside
+9500,9500,10137.7033,99.7046,99.9997,99.6567,99.2271,2.6174,0.0029,0.0000,1067.8186,False,2094.8000,57.3003,True,Beat: above the base's 90th percentile; revisit the upside

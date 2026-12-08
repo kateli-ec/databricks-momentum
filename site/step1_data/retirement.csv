@@ -1,0 +1,8 @@
+cloud,compute_type,standard_usd,premium_usd,note,source_url,increase_pct
+AWS,All-Purpose Compute,0.4,0.55,Auto-upgrade Oct 1 2025,http://web.archive.org/web/20250418011725id_/https://docs.databricks.com/aws/en/admin/account-settings/standard-tier,37.5
+AWS,Jobs Compute,0.1,0.15,Databricks FAQ suggests existing Standard workspaces may keep $0.10 jobs rate,http://web.archive.org/web/20250418011725id_/https://docs.databricks.com/aws/en/admin/account-settings/standard-tier,50.0
+AWS,Jobs Light Compute,0.07,0.1,Jobs Light no longer listed today,http://web.archive.org/web/20250418011725id_/https://docs.databricks.com/aws/en/admin/account-settings/standard-tier,42.9
+GCP,All-Purpose Compute,0.4,0.55,Auto-upgrade after Oct 1 2025,https://docs.databricks.com/gcp/en/admin/account-settings/standard-tier,37.5
+Azure,All-Purpose Compute,0.4,0.55,Phased auto-upgrade from Oct 1 2026,https://learn.microsoft.com/en-us/azure/databricks/admin/account-settings/standard-tier,37.5
+Azure,Jobs Compute,0.15,0.3,FAQ suggests existing Standard workspaces may keep $0.15 jobs rate,https://learn.microsoft.com/en-us/azure/databricks/admin/account-settings/standard-tier,100.0
+Azure,Jobs Light Compute,0.07,0.22,,https://learn.microsoft.com/en-us/azure/databricks/admin/account-settings/standard-tier,214.3

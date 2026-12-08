@@ -1,0 +1,22 @@
+{
+  "documents_total": 3498,
+  "documents_fetched": 3492,
+  "documents_failed": 6,
+  "failure_reasons": {
+    "pdf not parsed": 4,
+    "http 504": 1,
+    "http 502": 1
+  },
+  "primary_rule": "DBX mean active 'customer' filers over quarter ends 2023-04-30..2026-10-31 < 10 -> relationship",
+  "dbx_mean_active_customer_fy24_fy27": 3.533,
+  "primary_definition": "relationship",
+  "hand_check": {
+    "n": 60,
+    "seed": 20261206,
+    "n_checked": 60,
+    "precision": 0.45,
+    "threshold": 0.7,
+    "customer_label_reported_as": "relationship"
+  },
+  "last_complete_quarter": "2026-10-31"
+}

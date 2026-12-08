@@ -1,0 +1,63 @@
+:root { --dark:#14213D; --light:#F7F5F0; --panel:#ECE7DC; --accent:#B83D0B; --blue:#2F5FD0; --orange:#D9480F; --body:#3B4658; --muted:#5D6676; --rule:#D6D0C4; }
+body { font-family:'Inter', Arial, sans-serif; color:var(--body); }
+section { padding:128px; box-sizing:border-box; display:flex; flex-direction:column; }
+section.foot { padding:112px 128px 160px; }
+section.light { background:var(--light); }
+section.dark { background:var(--dark); justify-content:center; }
+h1, h2, h3 { font-family:'Space Grotesk', Georgia, sans-serif; color:var(--dark); margin:0; }
+h2 { font-size:52px; font-weight:600; line-height:1.12; margin:0 0 40px; max-width:1600px; }
+h3 { font-size:30px; font-weight:600; margin:0 0 8px; }
+p { font-size:28px; line-height:1.4; margin:0; }
+.eyebrow { font-size:24px; font-weight:600; letter-spacing:1px; text-transform:uppercase; color:var(--accent); margin:0 0 16px; }
+.eyebrow.on-dark { color:#F2A27A; }
+.cover-title { font-size:96px; font-weight:600; line-height:1.05; color:var(--light); max-width:1500px; margin:0 0 40px; }
+.cover-sub { font-size:44px; color:#E4E1D8; line-height:1.25; max-width:1400px; margin:0 0 72px; }
+.cover-meta { font-size:24px; color:#BFC6D4; }
+.source { position:absolute; left:128px; bottom:64px; width:1664px; font-size:24px; color:var(--muted); }
+.note { font-size:24px; color:var(--muted); margin-top:16px; }
+.split { display:flex; gap:56px; align-items:flex-start; flex:1; }
+.col-wide { flex:1.6; min-width:0; }
+.col-narrow { flex:1; min-width:0; }
+.stack { display:flex; flex-direction:column; gap:20px; }
+.card { background:#FFFFFF; border:1px solid var(--rule); border-radius:16px; padding:24px 28px; }
+.card.dark { background:var(--dark); border-color:var(--dark); }
+.card.warn { border-left:8px solid var(--orange); }
+.card.tall { flex:1; display:flex; flex-direction:column; gap:16px; padding:40px 36px; }
+.card p { font-size:26px; }
+.kpi { font-family:'Space Grotesk', Georgia, sans-serif; font-size:72px; font-weight:600; color:var(--dark); line-height:1.05; }
+.card .kpi { font-size:72px; }
+.card .kpi.light { color:var(--light); }
+.card .on-dark { color:#D9DEE8; }
+.row3 { display:grid; grid-template-columns:1fr 1fr 1fr; gap:28px; }
+table { width:100%; color:var(--body); }
+table.t28 { font-size:28px; }
+table.t28 td, table.t28 th { padding:12px 14px; }
+table.t26 { font-size:26px; }
+table.t26 td, table.t26 th { padding:10px 12px; }
+table.t24 { font-size:24px; }
+table.t24 td, table.t24 th { padding:8px 10px; }
+th { text-align:left; font-weight:600; color:var(--dark); }
+tr.hl { background:#DCE5F8; }
+.chartbox { position:relative; flex:none; }
+.ax { position:absolute; font-size:24px; color:var(--muted); text-align:right; }
+.ax.lab { color:var(--dark); font-weight:600; text-align:left; }
+.eq { display:flex; align-items:center; gap:28px; margin:8px 0 48px; }
+.eqbox { background:#FFFFFF; border:1px solid var(--rule); border-radius:16px; padding:24px 32px; flex:1; }
+.eqbox.dark { background:var(--dark); border-color:var(--dark); }
+.eqbox.dark p { color:#D9DEE8; }
+.eqbox.dark .big { color:var(--light); }
+.eqbox.blue { background:#DCE5F8; border-color:#B9C9EE; }
+.eqbox .big { font-family:'Space Grotesk', Georgia, sans-serif; font-size:72px; font-weight:600; color:var(--dark); line-height:1.1; }
+.op { font-family:'Space Grotesk', Georgia, sans-serif; font-size:72px; color:var(--dark); }
+.lim { font-size:28px; line-height:1.5; margin:0; padding-left:36px; }
+.lim li { margin:0 0 12px; }
+.row5 { display:grid; grid-template-columns:repeat(5, 1fr); gap:24px; flex:1; }
+.step { background:#FFFFFF; border:1px solid var(--rule); border-radius:16px; padding:28px 24px; display:flex; flex-direction:column; gap:14px; position:relative; }
+.step:not(:last-child)::after { content:"→"; position:absolute; right:-22px; top:34px; font-size:28px; color:var(--accent); }
+.step h3 { font-size:30px; line-height:1.15; }
+.stepn { font-family:'Space Grotesk', Georgia, sans-serif; font-size:56px; font-weight:600; color:var(--accent); line-height:1; }
+.step p { font-size:23px; line-height:1.35; }
+.stepdo { color:var(--body); }
+.stepj { color:var(--body); }
+.stepout { margin-top:auto !important; padding-top:14px; border-top:1px solid var(--rule); color:var(--dark); font-weight:600; }
+table.dec td { vertical-align:top; }

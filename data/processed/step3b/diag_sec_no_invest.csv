@@ -1,0 +1,15 @@
+family,variant,lead,target,n_forecasts,n_comps_tested,mae_base_pp,mae_signal_pp,ratio,comps_better,per_comp,passes,test,max_train_gap_days,dbx_pairs,dbx_tests,dbx_share_improved,dbx_mae_base_pp,dbx_mae_signal_pp
+cust_sec_noinvest,share_peers_active,0.0,yoy,67.0,4.0,2.4764429160563077,2.537205514736601,1.0245362403818525,0.0,DDOG 2.1->2.1; ESTC 1.7->1.8; MDB 3.8->3.8; SNOW 2.3->2.3,False,panel,,,,,,
+cust_sec_noinvest,share_peers_active,1.0,yoy,67.0,4.0,2.5144243161362545,2.488355951727759,0.989632472036958,3.0,DDOG 2.1->2.1; ESTC 1.8->1.7; MDB 3.8->3.8; SNOW 2.3->2.3,False,panel,,,,,,
+cust_sec_noinvest,share_peers_active,2.0,yoy,67.0,4.0,2.552266865677502,2.5131981987260557,0.9846925619429394,3.0,DDOG 2.0->2.1; ESTC 1.8->1.7; MDB 3.9->3.8; SNOW 2.5->2.4,False,panel,,,,,,
+cust_sec_noinvest,share_peers_active,0.0,qoq,79.0,4.0,2.466265046935907,2.4563470475673332,0.995978534674975,2.0,DDOG 1.3->1.3; ESTC 1.8->1.8; MDB 3.5->3.5; SNOW 3.2->3.2,False,panel,,,,,,
+cust_sec_noinvest,share_peers_active,1.0,qoq,79.0,4.0,2.4684369439027782,2.515203034227508,1.018945628909114,0.0,DDOG 1.3->1.3; ESTC 1.8->1.9; MDB 3.5->3.5; SNOW 3.2->3.2,False,panel,,,,,,
+cust_sec_noinvest,share_peers_active,2.0,qoq,79.0,4.0,2.464809223408169,2.475827758120255,1.0044703397761754,1.0,DDOG 1.3->1.3; ESTC 1.9->1.9; MDB 3.5->3.5; SNOW 3.2->3.2,False,panel,,,,,,
+cust_sec_noinvest,share_peers_new,0.0,yoy,47.0,3.0,2.620958579736785,2.853591383708386,1.0887586724071632,0.0,DDOG 2.1->2.3; MDB 3.7->4.0; SNOW 2.2->2.4,False,panel,,,,,,
+cust_sec_noinvest,share_peers_new,1.0,yoy,49.0,4.0,2.6604407366240848,2.896646193596304,1.088784333257484,1.0,DDOG 2.2->2.5; ESTC 2.3->2.3; MDB 3.7->4.1; SNOW 2.1->2.3,False,panel,,,,,,
+cust_sec_noinvest,share_peers_new,2.0,yoy,46.0,4.0,2.6150907381514323,2.838910100122288,1.0855876083783884,2.0,DDOG 2.0->2.1; ESTC 1.7->1.7; MDB 3.8->4.5; SNOW 2.2->2.1,False,panel,,,,,,
+cust_sec_noinvest,share_peers_new,0.0,qoq,62.0,4.0,2.627528670399889,2.701643988273771,1.028207234695027,0.0,DDOG 1.2->1.3; ESTC 2.6->2.7; MDB 3.5->3.5; SNOW 3.2->3.3,False,panel,,,,,,
+cust_sec_noinvest,share_peers_new,1.0,qoq,63.0,4.0,2.608465555769326,2.695603847686964,1.0334059584282829,2.0,DDOG 1.3->1.7; ESTC 2.8->2.7; MDB 3.3->3.2; SNOW 3.2->3.3,False,panel,,,,,,
+cust_sec_noinvest,share_peers_new,2.0,qoq,64.0,4.0,2.5442602048766547,2.5553399598288666,1.004354804170963,1.0,DDOG 1.3->1.3; ESTC 2.6->2.6; MDB 3.2->3.2; SNOW 3.2->3.2,False,panel,,,,,,
+cust_sec_noinvest,share_peers_active,,,39.0,4.0,3.4101693096925976,3.9713999431050238,1.164575592131822,1.0,DDOG 1.7->1.6; ESTC 4.4->5.6; MDB 4.0->4.2; SNOW 3.4->4.2,False,horizon,0.0,18.0,7.0,0.44725,9.74650096877957,10.272568016492208
+cust_sec_noinvest,share_peers_new,,,28.0,3.0,2.7987981717231527,4.122369705392946,1.4729071024277904,1.0,DDOG 1.8->3.6; MDB 2.8->5.6; SNOW 3.7->3.3,False,horizon,0.0,14.0,3.0,0.20925,6.574199321820751,8.015143556538314

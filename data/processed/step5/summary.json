@@ -1,0 +1,228 @@
+{
+  "selection": {
+    "m1_beats_all_baselines_both_horizons": true,
+    "registered": {
+      "1": "M1",
+      "2": "M1",
+      "4": "M1"
+    },
+    "final": {
+      "1": "C2",
+      "2": "C2",
+      "4": "C2"
+    },
+    "deviation": "Step 5 rule picked M1; Kate chose B1 (M1 under-forecast Databricks at 20 of 21 origins); the registered direction contest then picked C2 (Kate confirmed 2026-12-06)",
+    "comps_mae_pp": {
+      "1": {
+        "B1": 2.86,
+        "B2": 3.28,
+        "B3": 3.43,
+        "M1": 2.56
+      },
+      "2": {
+        "B1": 4.01,
+        "B2": 4.85,
+        "B3": 5.37,
+        "M1": 3.38
+      }
+    }
+  },
+  "dbx_check_mae_pp": {
+    "1": {
+      "B1": 3.62,
+      "B2": 3.44,
+      "B3": 3.67,
+      "M1": 5.78
+    },
+    "2": {
+      "B1": 5.0,
+      "B2": 5.78,
+      "B3": 5.87,
+      "M1": 9.27
+    }
+  },
+  "jump_off": {
+    "date": "2026-07-31",
+    "rr_p50": 7405.2041015625,
+    "yoy_pct_p50": 82.68714904785156,
+    "peer_yoy_pct_jul26": 28.81223330666005,
+    "peer_yoy_pct_oct26": 29.56110576232105,
+    "rel_pts_p50": 34.94193233715675
+  },
+  "coefficients": {
+    "1": {
+      "a": -0.0053,
+      "b": 0.8504
+    },
+    "2": {
+      "a": -0.0096,
+      "b": 0.7427
+    },
+    "4": {
+      "a": -0.0156,
+      "b": 0.5373
+    }
+  },
+  "calibration": [
+    {
+      "model": "B1",
+      "h": 1,
+      "k": 1.26,
+      "cases": 57,
+      "cov80_before_pct": 70.18,
+      "cov80_after_pct": 80.7,
+      "reached_target": true,
+      "sample": "comps"
+    },
+    {
+      "model": "B1",
+      "h": 2,
+      "k": 1.35,
+      "cases": 47,
+      "cov80_before_pct": 65.96,
+      "cov80_after_pct": 80.85,
+      "reached_target": true,
+      "sample": "comps"
+    },
+    {
+      "model": "B1",
+      "h": 4,
+      "k": 1.84,
+      "cases": 27,
+      "cov80_before_pct": 33.33,
+      "cov80_after_pct": 81.48,
+      "reached_target": true,
+      "sample": "comps"
+    },
+    {
+      "model": "M1",
+      "h": 1,
+      "k": 1.0,
+      "cases": 57,
+      "cov80_before_pct": 82.46,
+      "cov80_after_pct": 82.46,
+      "reached_target": true,
+      "sample": "comps"
+    },
+    {
+      "model": "M1",
+      "h": 2,
+      "k": 1.0,
+      "cases": 47,
+      "cov80_before_pct": 80.85,
+      "cov80_after_pct": 80.85,
+      "reached_target": true,
+      "sample": "comps"
+    },
+    {
+      "model": "M1",
+      "h": 4,
+      "k": 2.3,
+      "cases": 27,
+      "cov80_before_pct": 44.44,
+      "cov80_after_pct": 81.48,
+      "reached_target": true,
+      "sample": "comps"
+    },
+    {
+      "model": "C2",
+      "h": 1,
+      "k": 1.26,
+      "cases": 57,
+      "cov80_before_pct": 70.18,
+      "cov80_after_pct": 80.7,
+      "reached_target": true,
+      "sample": "comps (B1 residuals)"
+    },
+    {
+      "model": "C2",
+      "h": 2,
+      "k": 1.35,
+      "cases": 47,
+      "cov80_before_pct": 65.96,
+      "cov80_after_pct": 80.85,
+      "reached_target": true,
+      "sample": "comps (B1 residuals)"
+    },
+    {
+      "model": "C2",
+      "h": 4,
+      "k": 1.84,
+      "cases": 27,
+      "cov80_before_pct": 33.33,
+      "cov80_after_pct": 81.48,
+      "reached_target": true,
+      "sample": "comps (B1 residuals)"
+    }
+  ],
+  "forecast_final": {
+    "Q3 FY27": {
+      "status": "nowcast",
+      "rr_p10": 7840,
+      "rr_p50": 8438,
+      "rr_p90": 8932,
+      "yoy_pct_p10": 63.7,
+      "yoy_pct_p50": 76.2,
+      "yoy_pct_p90": 86.7,
+      "net_new_p50": 1038
+    },
+    "Q4 FY27": {
+      "status": "forecast",
+      "rr_p10": 8277,
+      "rr_p50": 9498,
+      "rr_p90": 10254,
+      "yoy_pct_p10": 51.2,
+      "yoy_pct_p50": 73.4,
+      "yoy_pct_p90": 87.2,
+      "net_new_p50": 1002
+    },
+    "Q2 FY28": {
+      "status": "extrapolation",
+      "rr_p10": 9665,
+      "rr_p50": 12014,
+      "rr_p90": 13916,
+      "yoy_pct_p10": 31.7,
+      "yoy_pct_p50": 62.4,
+      "yoy_pct_p90": 86.7,
+      "net_new_p50": 4616
+    }
+  },
+  "forecast_registered": {
+    "Q3 FY27": {
+      "status": "nowcast",
+      "rr_p10": 8018,
+      "rr_p50": 8393,
+      "rr_p90": 8706,
+      "yoy_pct_p10": 67.9,
+      "yoy_pct_p50": 75.3,
+      "yoy_pct_p90": 81.3,
+      "net_new_p50": 989
+    },
+    "Q4 FY27": {
+      "status": "forecast",
+      "rr_p10": 8682,
+      "rr_p50": 9230,
+      "rr_p90": 9641,
+      "yoy_pct_p10": 58.9,
+      "yoy_pct_p50": 69.0,
+      "yoy_pct_p90": 75.4,
+      "net_new_p50": 806
+    },
+    "Q2 FY28": {
+      "status": "extrapolation",
+      "rr_p10": 10420,
+      "rr_p50": 11543,
+      "rr_p90": 13424,
+      "yoy_pct_p10": 41.8,
+      "yoy_pct_p50": 55.7,
+      "yoy_pct_p90": 80.6,
+      "net_new_p50": 4129
+    }
+  },
+  "signposts": {
+    "pypi_share": "Bull",
+    "ai_share": "Neutral",
+    "early_warning": "Bear",
+    "nrr": "Bull"
+  }
+}

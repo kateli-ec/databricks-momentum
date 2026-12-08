@@ -1,0 +1,13 @@
+package,first_month,last12m_downloads_m,proxies,cleanliness,role
+databricks-sql-connector,2021-08,974,SQL workloads from BI/ETL/apps,Mostly clean,Core
+databricks-sqlalchemy,2024-01,304,SQL from Python apps,"Clean, short history",Core
+dbt-databricks,2021-12,88,Analytics engineering on Databricks SQL,"Clean, rides dbt adoption",Core
+databricks-connect,2018-12,127,Developers running code on clusters,Clean; 2023 rewrite break,Core
+databricks-sdk,2023-03,1273,Platform automation,Contaminated: MLflow dependency,Net out or drop
+databricks-agents / -langchain / -vectorsearch / -openai / -mcp,2024-2025,167,AI products,"Clean, short history",Product mix
+databricks-cli,2017-06,171,Legacy CLI,Declining by design,Rejected
+mlflow / pyspark / delta-spark / deltalake,2017-2021,1724,Open-source ecosystem,Used widely off Databricks,Context only
+snowflake-connector-python,2016-01,1975,Snowflake SQL connector,Comp,Comps / share
+google-cloud-bigquery,2016-09,1969,BigQuery client,Comp,Comps / share
+dbt-snowflake,2019-02,110,dbt on Snowflake,Comp,Comps / share
+pymongo / ddtrace / elasticsearch,2016-2017,2234,Comps' client libraries,Comp,Comps panel

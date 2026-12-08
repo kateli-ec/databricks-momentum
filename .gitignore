@@ -1,0 +1,13 @@
+.env
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Confidential case brief: never commit
+project-description/
+site/deck/preview.html
+site/deck/shot_*.png
+tools/node_modules/

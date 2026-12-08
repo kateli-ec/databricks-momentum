@@ -1,0 +1,193 @@
+cloud,compute_type,date,tier,price_usd_per_dbu,source_url
+AWS,Jobs Light Compute,2020-04-08,Standard,0.07,http://web.archive.org/web/20200408140747id_/https://databricks.com/product/aws-pricing
+AWS,Jobs Light Compute,2020-04-08,Premium,0.1,http://web.archive.org/web/20200408140747id_/https://databricks.com/product/aws-pricing
+AWS,Jobs Light Compute,2020-04-08,Enterprise,0.13,http://web.archive.org/web/20200408140747id_/https://databricks.com/product/aws-pricing
+AWS,Jobs Compute,2020-04-08,Standard,0.15,http://web.archive.org/web/20200408140747id_/https://databricks.com/product/aws-pricing
+AWS,Jobs Compute,2020-04-08,Premium,0.2,http://web.archive.org/web/20200408140747id_/https://databricks.com/product/aws-pricing
+AWS,Jobs Compute,2020-04-08,Enterprise,0.25,http://web.archive.org/web/20200408140747id_/https://databricks.com/product/aws-pricing
+AWS,All-Purpose Compute,2020-04-08,Standard,0.4,http://web.archive.org/web/20200408140747id_/https://databricks.com/product/aws-pricing
+AWS,All-Purpose Compute,2020-04-08,Premium,0.55,http://web.archive.org/web/20200408140747id_/https://databricks.com/product/aws-pricing
+AWS,All-Purpose Compute,2020-04-08,Enterprise,0.65,http://web.archive.org/web/20200408140747id_/https://databricks.com/product/aws-pricing
+AWS,Jobs Light Compute,2020-09-28,Standard,0.07,http://web.archive.org/web/20200928094437id_/https://databricks.com/product/aws-pricing
+AWS,Jobs Light Compute,2020-09-28,Premium,0.1,http://web.archive.org/web/20200928094437id_/https://databricks.com/product/aws-pricing
+AWS,Jobs Light Compute,2020-09-28,Enterprise,0.13,http://web.archive.org/web/20200928094437id_/https://databricks.com/product/aws-pricing
+AWS,Jobs Compute,2020-09-28,Standard,0.1,http://web.archive.org/web/20200928094437id_/https://databricks.com/product/aws-pricing
+AWS,Jobs Compute,2020-09-28,Premium,0.15,http://web.archive.org/web/20200928094437id_/https://databricks.com/product/aws-pricing
+AWS,Jobs Compute,2020-09-28,Enterprise,0.2,http://web.archive.org/web/20200928094437id_/https://databricks.com/product/aws-pricing
+AWS,All-Purpose Compute,2020-09-28,Standard,0.4,http://web.archive.org/web/20200928094437id_/https://databricks.com/product/aws-pricing
+AWS,All-Purpose Compute,2020-09-28,Premium,0.55,http://web.archive.org/web/20200928094437id_/https://databricks.com/product/aws-pricing
+AWS,All-Purpose Compute,2020-09-28,Enterprise,0.65,http://web.archive.org/web/20200928094437id_/https://databricks.com/product/aws-pricing
+AWS,Jobs Light Compute,2021-05-06,Standard,0.07,http://web.archive.org/web/20210506133931id_/https://databricks.com/product/aws-pricing
+AWS,Jobs Light Compute,2021-05-06,Premium,0.1,http://web.archive.org/web/20210506133931id_/https://databricks.com/product/aws-pricing
+AWS,Jobs Light Compute,2021-05-06,Enterprise,0.13,http://web.archive.org/web/20210506133931id_/https://databricks.com/product/aws-pricing
+AWS,Jobs Compute,2021-05-06,Standard,0.1,http://web.archive.org/web/20210506133931id_/https://databricks.com/product/aws-pricing
+AWS,Jobs Compute,2021-05-06,Premium,0.15,http://web.archive.org/web/20210506133931id_/https://databricks.com/product/aws-pricing
+AWS,Jobs Compute,2021-05-06,Enterprise,0.2,http://web.archive.org/web/20210506133931id_/https://databricks.com/product/aws-pricing
+AWS,All-Purpose Compute,2021-05-06,Standard,0.4,http://web.archive.org/web/20210506133931id_/https://databricks.com/product/aws-pricing
+AWS,All-Purpose Compute,2021-05-06,Premium,0.55,http://web.archive.org/web/20210506133931id_/https://databricks.com/product/aws-pricing
+AWS,All-Purpose Compute,2021-05-06,Enterprise,0.65,http://web.archive.org/web/20210506133931id_/https://databricks.com/product/aws-pricing
+AWS,Jobs Light Compute,2022-05-23,Standard,0.07,http://web.archive.org/web/20220523200648id_/https://databricks.com/product/aws-pricing
+AWS,Jobs Light Compute,2022-05-23,Premium,0.1,http://web.archive.org/web/20220523200648id_/https://databricks.com/product/aws-pricing
+AWS,Jobs Light Compute,2022-05-23,Enterprise,0.13,http://web.archive.org/web/20220523200648id_/https://databricks.com/product/aws-pricing
+AWS,Jobs Compute,2022-05-23,Standard,0.1,http://web.archive.org/web/20220523200648id_/https://databricks.com/product/aws-pricing
+AWS,Jobs Compute,2022-05-23,Premium,0.15,http://web.archive.org/web/20220523200648id_/https://databricks.com/product/aws-pricing
+AWS,Jobs Compute,2022-05-23,Enterprise,0.2,http://web.archive.org/web/20220523200648id_/https://databricks.com/product/aws-pricing
+AWS,All-Purpose Compute,2022-05-23,Standard,0.4,http://web.archive.org/web/20220523200648id_/https://databricks.com/product/aws-pricing
+AWS,All-Purpose Compute,2022-05-23,Premium,0.55,http://web.archive.org/web/20220523200648id_/https://databricks.com/product/aws-pricing
+AWS,All-Purpose Compute,2022-05-23,Enterprise,0.65,http://web.archive.org/web/20220523200648id_/https://databricks.com/product/aws-pricing
+AWS,Jobs Light Compute,2022-12-03,Standard,0.07,http://web.archive.org/web/20221203144912id_/https://databricks.com/product/aws-pricing
+AWS,Jobs Light Compute,2022-12-03,Premium,0.1,http://web.archive.org/web/20221203144912id_/https://databricks.com/product/aws-pricing
+AWS,Jobs Light Compute,2022-12-03,Enterprise,0.13,http://web.archive.org/web/20221203144912id_/https://databricks.com/product/aws-pricing
+AWS,Jobs Compute,2022-12-03,Standard,0.1,http://web.archive.org/web/20221203144912id_/https://databricks.com/product/aws-pricing
+AWS,Jobs Compute,2022-12-03,Premium,0.15,http://web.archive.org/web/20221203144912id_/https://databricks.com/product/aws-pricing
+AWS,Jobs Compute,2022-12-03,Enterprise,0.2,http://web.archive.org/web/20221203144912id_/https://databricks.com/product/aws-pricing
+AWS,All-Purpose Compute,2022-12-03,Standard,0.4,http://web.archive.org/web/20221203144912id_/https://databricks.com/product/aws-pricing
+AWS,All-Purpose Compute,2022-12-03,Premium,0.55,http://web.archive.org/web/20221203144912id_/https://databricks.com/product/aws-pricing
+AWS,All-Purpose Compute,2022-12-03,Enterprise,0.65,http://web.archive.org/web/20221203144912id_/https://databricks.com/product/aws-pricing
+AWS,Jobs Light Compute,2023-02-06,Standard,0.07,http://web.archive.org/web/20230206220359id_/https://databricks.com/product/aws-pricing
+AWS,Jobs Light Compute,2023-02-06,Premium,0.1,http://web.archive.org/web/20230206220359id_/https://databricks.com/product/aws-pricing
+AWS,Jobs Light Compute,2023-02-06,Enterprise,0.13,http://web.archive.org/web/20230206220359id_/https://databricks.com/product/aws-pricing
+AWS,Jobs Compute,2023-02-06,Standard,0.1,http://web.archive.org/web/20230206220359id_/https://databricks.com/product/aws-pricing
+AWS,Jobs Compute,2023-02-06,Premium,0.15,http://web.archive.org/web/20230206220359id_/https://databricks.com/product/aws-pricing
+AWS,Jobs Compute,2023-02-06,Enterprise,0.2,http://web.archive.org/web/20230206220359id_/https://databricks.com/product/aws-pricing
+AWS,All-Purpose Compute,2023-02-06,Standard,0.4,http://web.archive.org/web/20230206220359id_/https://databricks.com/product/aws-pricing
+AWS,All-Purpose Compute,2023-02-06,Premium,0.55,http://web.archive.org/web/20230206220359id_/https://databricks.com/product/aws-pricing
+AWS,All-Purpose Compute,2023-02-06,Enterprise,0.65,http://web.archive.org/web/20230206220359id_/https://databricks.com/product/aws-pricing
+Azure,Jobs Light Compute,2020-04-22,Standard,0.07,http://web.archive.org/web/20200422213243id_/https://databricks.com/product/azure-pricing
+Azure,Jobs Light Compute,2020-04-22,Premium,0.22,http://web.archive.org/web/20200422213243id_/https://databricks.com/product/azure-pricing
+Azure,Jobs Compute,2022-04-10,Standard,0.15,http://web.archive.org/web/20220410153224id_/https://databricks.com/product/azure-pricing
+Azure,Jobs Compute,2022-04-10,Premium,0.3,http://web.archive.org/web/20220410153224id_/https://databricks.com/product/azure-pricing
+Azure,All-Purpose Compute,2022-04-10,Standard,0.4,http://web.archive.org/web/20220410153224id_/https://databricks.com/product/azure-pricing
+Azure,All-Purpose Compute,2022-04-10,Premium,0.55,http://web.archive.org/web/20220410153224id_/https://databricks.com/product/azure-pricing
+Azure,Jobs Compute,2022-10-03,Standard,0.15,http://web.archive.org/web/20221003174506id_/https://databricks.com/product/azure-pricing
+Azure,Jobs Compute,2022-10-03,Premium,0.3,http://web.archive.org/web/20221003174506id_/https://databricks.com/product/azure-pricing
+Azure,All-Purpose Compute,2022-10-03,Standard,0.4,http://web.archive.org/web/20221003174506id_/https://databricks.com/product/azure-pricing
+Azure,All-Purpose Compute,2022-10-03,Premium,0.55,http://web.archive.org/web/20221003174506id_/https://databricks.com/product/azure-pricing
+Azure,Jobs Compute,2023-03-06,Standard,0.15,http://web.archive.org/web/20230306205746id_/https://databricks.com/product/azure-pricing
+Azure,Jobs Compute,2023-03-06,Premium,0.3,http://web.archive.org/web/20230306205746id_/https://databricks.com/product/azure-pricing
+Azure,All-Purpose Compute,2023-03-06,Standard,0.4,http://web.archive.org/web/20230306205746id_/https://databricks.com/product/azure-pricing
+Azure,All-Purpose Compute,2023-03-06,Premium,0.55,http://web.archive.org/web/20230306205746id_/https://databricks.com/product/azure-pricing
+GCP,Jobs Compute,2021-11-06,Standard,0.15,http://web.archive.org/web/20211106051449id_/https://databricks.com/product/gcp-pricing
+GCP,Jobs Compute,2021-11-06,Premium,0.22,http://web.archive.org/web/20211106051449id_/https://databricks.com/product/gcp-pricing
+GCP,All-Purpose Compute,2021-11-06,Standard,0.4,http://web.archive.org/web/20211106051449id_/https://databricks.com/product/gcp-pricing
+GCP,All-Purpose Compute,2021-11-06,Premium,0.55,http://web.archive.org/web/20211106051449id_/https://databricks.com/product/gcp-pricing
+GCP,Jobs Compute,2022-05-23,Standard,0.15,http://web.archive.org/web/20220523200652id_/https://databricks.com/product/gcp-pricing
+GCP,Jobs Compute,2022-05-23,Premium,0.22,http://web.archive.org/web/20220523200652id_/https://databricks.com/product/gcp-pricing
+GCP,All-Purpose Compute,2022-05-23,Standard,0.4,http://web.archive.org/web/20220523200652id_/https://databricks.com/product/gcp-pricing
+GCP,All-Purpose Compute,2022-05-23,Premium,0.55,http://web.archive.org/web/20220523200652id_/https://databricks.com/product/gcp-pricing
+GCP,Jobs Compute,2022-11-27,Standard,0.15,http://web.archive.org/web/20221127122510id_/https://databricks.com/product/gcp-pricing
+GCP,Jobs Compute,2022-11-27,Premium,0.22,http://web.archive.org/web/20221127122510id_/https://databricks.com/product/gcp-pricing
+GCP,All-Purpose Compute,2022-11-27,Standard,0.4,http://web.archive.org/web/20221127122510id_/https://databricks.com/product/gcp-pricing
+GCP,All-Purpose Compute,2022-11-27,Premium,0.55,http://web.archive.org/web/20221127122510id_/https://databricks.com/product/gcp-pricing
+AWS,Jobs Compute,2024-07-16,Standard,0.1,http://web.archive.org/web/20240716210727id_/https://www.databricks.com/en-website-assets/data/pricing/AWS.json
+AWS,All-Purpose Compute,2024-07-16,Standard,0.4,http://web.archive.org/web/20240716210727id_/https://www.databricks.com/en-website-assets/data/pricing/AWS.json
+Azure,Jobs Compute,2024-07-25,Standard,0.15,http://web.archive.org/web/20240725130024id_/https://www.databricks.com/en-website-assets/data/pricing/cards.json
+Azure,All-Purpose Compute,2024-07-25,Standard,0.4,http://web.archive.org/web/20240725130024id_/https://www.databricks.com/en-website-assets/data/pricing/cards.json
+AWS,Jobs Compute,2024-07-25,Premium,0.15,http://web.archive.org/web/20240725130024id_/https://www.databricks.com/en-website-assets/data/pricing/cards.json
+AWS,All-Purpose Compute,2024-07-25,Premium,0.55,http://web.archive.org/web/20240725130024id_/https://www.databricks.com/en-website-assets/data/pricing/cards.json
+Azure,Jobs Compute,2024-07-25,Premium,0.3,http://web.archive.org/web/20240725130024id_/https://www.databricks.com/en-website-assets/data/pricing/cards.json
+Azure,All-Purpose Compute,2024-07-25,Premium,0.55,http://web.archive.org/web/20240725130024id_/https://www.databricks.com/en-website-assets/data/pricing/cards.json
+GCP,Jobs Compute,2024-07-25,Premium,0.15,http://web.archive.org/web/20240725130024id_/https://www.databricks.com/en-website-assets/data/pricing/cards.json
+GCP,All-Purpose Compute,2024-07-25,Premium,0.55,http://web.archive.org/web/20240725130024id_/https://www.databricks.com/en-website-assets/data/pricing/cards.json
+AWS,Jobs Compute,2024-07-25,Enterprise,0.2,http://web.archive.org/web/20240725130024id_/https://www.databricks.com/en-website-assets/data/pricing/cards.json
+AWS,All-Purpose Compute,2024-07-25,Enterprise,0.65,http://web.archive.org/web/20240725130024id_/https://www.databricks.com/en-website-assets/data/pricing/cards.json
+Azure,Jobs Compute,2024-10-06,Standard,0.15,http://web.archive.org/web/20241006142520id_/https://www.databricks.com/en-website-assets/data/pricing/cards.json
+Azure,All-Purpose Compute,2024-10-06,Standard,0.4,http://web.archive.org/web/20241006142520id_/https://www.databricks.com/en-website-assets/data/pricing/cards.json
+AWS,Jobs Compute,2024-10-06,Premium,0.15,http://web.archive.org/web/20241006142520id_/https://www.databricks.com/en-website-assets/data/pricing/cards.json
+AWS,All-Purpose Compute,2024-10-06,Premium,0.55,http://web.archive.org/web/20241006142520id_/https://www.databricks.com/en-website-assets/data/pricing/cards.json
+Azure,Jobs Compute,2024-10-06,Premium,0.3,http://web.archive.org/web/20241006142520id_/https://www.databricks.com/en-website-assets/data/pricing/cards.json
+Azure,All-Purpose Compute,2024-10-06,Premium,0.55,http://web.archive.org/web/20241006142520id_/https://www.databricks.com/en-website-assets/data/pricing/cards.json
+GCP,Jobs Compute,2024-10-06,Premium,0.15,http://web.archive.org/web/20241006142520id_/https://www.databricks.com/en-website-assets/data/pricing/cards.json
+GCP,All-Purpose Compute,2024-10-06,Premium,0.55,http://web.archive.org/web/20241006142520id_/https://www.databricks.com/en-website-assets/data/pricing/cards.json
+AWS,Jobs Compute,2024-10-06,Enterprise,0.2,http://web.archive.org/web/20241006142520id_/https://www.databricks.com/en-website-assets/data/pricing/cards.json
+AWS,All-Purpose Compute,2024-10-06,Enterprise,0.65,http://web.archive.org/web/20241006142520id_/https://www.databricks.com/en-website-assets/data/pricing/cards.json
+Azure,Jobs Compute,2024-11-14,Standard,0.15,http://web.archive.org/web/20241114162534id_/https://www.databricks.com/en-website-assets/data/pricing/cards.json
+Azure,All-Purpose Compute,2024-11-14,Standard,0.4,http://web.archive.org/web/20241114162534id_/https://www.databricks.com/en-website-assets/data/pricing/cards.json
+AWS,Jobs Compute,2024-11-14,Premium,0.15,http://web.archive.org/web/20241114162534id_/https://www.databricks.com/en-website-assets/data/pricing/cards.json
+AWS,All-Purpose Compute,2024-11-14,Premium,0.55,http://web.archive.org/web/20241114162534id_/https://www.databricks.com/en-website-assets/data/pricing/cards.json
+Azure,Jobs Compute,2024-11-14,Premium,0.3,http://web.archive.org/web/20241114162534id_/https://www.databricks.com/en-website-assets/data/pricing/cards.json
+Azure,All-Purpose Compute,2024-11-14,Premium,0.55,http://web.archive.org/web/20241114162534id_/https://www.databricks.com/en-website-assets/data/pricing/cards.json
+GCP,Jobs Compute,2024-11-14,Premium,0.15,http://web.archive.org/web/20241114162534id_/https://www.databricks.com/en-website-assets/data/pricing/cards.json
+GCP,All-Purpose Compute,2024-11-14,Premium,0.55,http://web.archive.org/web/20241114162534id_/https://www.databricks.com/en-website-assets/data/pricing/cards.json
+AWS,Jobs Compute,2024-11-14,Enterprise,0.2,http://web.archive.org/web/20241114162534id_/https://www.databricks.com/en-website-assets/data/pricing/cards.json
+AWS,All-Purpose Compute,2024-11-14,Enterprise,0.65,http://web.archive.org/web/20241114162534id_/https://www.databricks.com/en-website-assets/data/pricing/cards.json
+Azure,Jobs Compute,2025-01-28,Standard,0.15,http://web.archive.org/web/20250128110401id_/https://www.databricks.com/en-website-assets/data/pricing/cards.json
+Azure,All-Purpose Compute,2025-01-28,Standard,0.4,http://web.archive.org/web/20250128110401id_/https://www.databricks.com/en-website-assets/data/pricing/cards.json
+AWS,Jobs Compute,2025-01-28,Premium,0.15,http://web.archive.org/web/20250128110401id_/https://www.databricks.com/en-website-assets/data/pricing/cards.json
+AWS,All-Purpose Compute,2025-01-28,Premium,0.55,http://web.archive.org/web/20250128110401id_/https://www.databricks.com/en-website-assets/data/pricing/cards.json
+Azure,Jobs Compute,2025-01-28,Premium,0.3,http://web.archive.org/web/20250128110401id_/https://www.databricks.com/en-website-assets/data/pricing/cards.json
+Azure,All-Purpose Compute,2025-01-28,Premium,0.55,http://web.archive.org/web/20250128110401id_/https://www.databricks.com/en-website-assets/data/pricing/cards.json
+GCP,Jobs Compute,2025-01-28,Premium,0.15,http://web.archive.org/web/20250128110401id_/https://www.databricks.com/en-website-assets/data/pricing/cards.json
+GCP,All-Purpose Compute,2025-01-28,Premium,0.55,http://web.archive.org/web/20250128110401id_/https://www.databricks.com/en-website-assets/data/pricing/cards.json
+AWS,Jobs Compute,2025-01-28,Enterprise,0.2,http://web.archive.org/web/20250128110401id_/https://www.databricks.com/en-website-assets/data/pricing/cards.json
+AWS,All-Purpose Compute,2025-01-28,Enterprise,0.65,http://web.archive.org/web/20250128110401id_/https://www.databricks.com/en-website-assets/data/pricing/cards.json
+Azure,Jobs Compute,2025-03-27,Standard,0.15,http://web.archive.org/web/20250327002816id_/https://www.databricks.com/en-website-assets/data/pricing/cards.json
+Azure,All-Purpose Compute,2025-03-27,Standard,0.4,http://web.archive.org/web/20250327002816id_/https://www.databricks.com/en-website-assets/data/pricing/cards.json
+AWS,Jobs Compute,2025-03-27,Premium,0.15,http://web.archive.org/web/20250327002816id_/https://www.databricks.com/en-website-assets/data/pricing/cards.json
+AWS,All-Purpose Compute,2025-03-27,Premium,0.55,http://web.archive.org/web/20250327002816id_/https://www.databricks.com/en-website-assets/data/pricing/cards.json
+Azure,Jobs Compute,2025-03-27,Premium,0.3,http://web.archive.org/web/20250327002816id_/https://www.databricks.com/en-website-assets/data/pricing/cards.json
+Azure,All-Purpose Compute,2025-03-27,Premium,0.55,http://web.archive.org/web/20250327002816id_/https://www.databricks.com/en-website-assets/data/pricing/cards.json
+GCP,Jobs Compute,2025-03-27,Premium,0.15,http://web.archive.org/web/20250327002816id_/https://www.databricks.com/en-website-assets/data/pricing/cards.json
+GCP,All-Purpose Compute,2025-03-27,Premium,0.55,http://web.archive.org/web/20250327002816id_/https://www.databricks.com/en-website-assets/data/pricing/cards.json
+AWS,Jobs Compute,2025-03-27,Enterprise,0.2,http://web.archive.org/web/20250327002816id_/https://www.databricks.com/en-website-assets/data/pricing/cards.json
+AWS,All-Purpose Compute,2025-03-27,Enterprise,0.65,http://web.archive.org/web/20250327002816id_/https://www.databricks.com/en-website-assets/data/pricing/cards.json
+Azure,Jobs Compute,2025-11-03,Standard,0.15,http://web.archive.org/web/20251103033126id_/https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+Azure,All-Purpose Compute,2025-11-03,Standard,0.4,http://web.archive.org/web/20251103033126id_/https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+AWS,Jobs Compute,2025-11-03,Premium,0.15,http://web.archive.org/web/20251103033126id_/https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+AWS,All-Purpose Compute,2025-11-03,Premium,0.55,http://web.archive.org/web/20251103033126id_/https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+Azure,Jobs Compute,2025-11-03,Premium,0.3,http://web.archive.org/web/20251103033126id_/https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+Azure,All-Purpose Compute,2025-11-03,Premium,0.55,http://web.archive.org/web/20251103033126id_/https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+GCP,Jobs Compute,2025-11-03,Premium,0.15,http://web.archive.org/web/20251103033126id_/https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+GCP,All-Purpose Compute,2025-11-03,Premium,0.55,http://web.archive.org/web/20251103033126id_/https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+AWS,Jobs Compute,2025-11-03,Enterprise,0.2,http://web.archive.org/web/20251103033126id_/https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+AWS,All-Purpose Compute,2025-11-03,Enterprise,0.65,http://web.archive.org/web/20251103033126id_/https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+GCP,Jobs Compute,2025-11-03,Enterprise,0.2,http://web.archive.org/web/20251103033126id_/https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+GCP,All-Purpose Compute,2025-11-03,Enterprise,0.65,http://web.archive.org/web/20251103033126id_/https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+Azure,Jobs Compute,2026-06-12,Standard,0.15,http://web.archive.org/web/20260612064233id_/https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+Azure,All-Purpose Compute,2026-06-12,Standard,0.4,http://web.archive.org/web/20260612064233id_/https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+AWS,Jobs Compute,2026-06-12,Premium,0.15,http://web.archive.org/web/20260612064233id_/https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+AWS,All-Purpose Compute,2026-06-12,Premium,0.55,http://web.archive.org/web/20260612064233id_/https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+Azure,Jobs Compute,2026-06-12,Premium,0.3,http://web.archive.org/web/20260612064233id_/https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+Azure,All-Purpose Compute,2026-06-12,Premium,0.55,http://web.archive.org/web/20260612064233id_/https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+GCP,Jobs Compute,2026-06-12,Premium,0.15,http://web.archive.org/web/20260612064233id_/https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+GCP,All-Purpose Compute,2026-06-12,Premium,0.55,http://web.archive.org/web/20260612064233id_/https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+AWS,Jobs Compute,2026-06-12,Enterprise,0.2,http://web.archive.org/web/20260612064233id_/https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+AWS,All-Purpose Compute,2026-06-12,Enterprise,0.65,http://web.archive.org/web/20260612064233id_/https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+GCP,Jobs Compute,2026-06-12,Enterprise,0.2,http://web.archive.org/web/20260612064233id_/https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+GCP,All-Purpose Compute,2026-06-12,Enterprise,0.65,http://web.archive.org/web/20260612064233id_/https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+Azure,Jobs Compute,2026-08-24,Standard,0.15,http://web.archive.org/web/20260824205640id_/https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+Azure,All-Purpose Compute,2026-08-24,Standard,0.4,http://web.archive.org/web/20260824205640id_/https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+AWS,Jobs Compute,2026-08-24,Premium,0.15,http://web.archive.org/web/20260824205640id_/https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+AWS,All-Purpose Compute,2026-08-24,Premium,0.55,http://web.archive.org/web/20260824205640id_/https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+Azure,Jobs Compute,2026-08-24,Premium,0.3,http://web.archive.org/web/20260824205640id_/https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+Azure,All-Purpose Compute,2026-08-24,Premium,0.55,http://web.archive.org/web/20260824205640id_/https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+GCP,Jobs Compute,2026-08-24,Premium,0.15,http://web.archive.org/web/20260824205640id_/https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+GCP,All-Purpose Compute,2026-08-24,Premium,0.55,http://web.archive.org/web/20260824205640id_/https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+AWS,Jobs Compute,2026-08-24,Enterprise,0.2,http://web.archive.org/web/20260824205640id_/https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+AWS,All-Purpose Compute,2026-08-24,Enterprise,0.65,http://web.archive.org/web/20260824205640id_/https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+GCP,Jobs Compute,2026-08-24,Enterprise,0.2,http://web.archive.org/web/20260824205640id_/https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+GCP,All-Purpose Compute,2026-08-24,Enterprise,0.65,http://web.archive.org/web/20260824205640id_/https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+Azure,Jobs Compute,2026-11-15,Standard,0.15,http://web.archive.org/web/20261115090704id_/https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+Azure,All-Purpose Compute,2026-11-15,Standard,0.4,http://web.archive.org/web/20261115090704id_/https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+AWS,Jobs Compute,2026-11-15,Premium,0.15,http://web.archive.org/web/20261115090704id_/https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+AWS,All-Purpose Compute,2026-11-15,Premium,0.55,http://web.archive.org/web/20261115090704id_/https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+Azure,Jobs Compute,2026-11-15,Premium,0.3,http://web.archive.org/web/20261115090704id_/https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+Azure,All-Purpose Compute,2026-11-15,Premium,0.55,http://web.archive.org/web/20261115090704id_/https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+GCP,Jobs Compute,2026-11-15,Premium,0.15,http://web.archive.org/web/20261115090704id_/https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+GCP,All-Purpose Compute,2026-11-15,Premium,0.55,http://web.archive.org/web/20261115090704id_/https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+AWS,Jobs Compute,2026-11-15,Enterprise,0.2,http://web.archive.org/web/20261115090704id_/https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+AWS,All-Purpose Compute,2026-11-15,Enterprise,0.65,http://web.archive.org/web/20261115090704id_/https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+GCP,Jobs Compute,2026-11-15,Enterprise,0.2,http://web.archive.org/web/20261115090704id_/https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+GCP,All-Purpose Compute,2026-11-15,Enterprise,0.65,http://web.archive.org/web/20261115090704id_/https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+Azure,Jobs Compute,2026-12-05,Standard,0.15,https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+Azure,All-Purpose Compute,2026-12-05,Standard,0.4,https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+AWS,Jobs Compute,2026-12-05,Premium,0.15,https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+AWS,All-Purpose Compute,2026-12-05,Premium,0.55,https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+Azure,Jobs Compute,2026-12-05,Premium,0.3,https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+Azure,All-Purpose Compute,2026-12-05,Premium,0.55,https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+GCP,Jobs Compute,2026-12-05,Premium,0.15,https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+GCP,All-Purpose Compute,2026-12-05,Premium,0.55,https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+AWS,Jobs Compute,2026-12-05,Enterprise,0.2,https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+AWS,All-Purpose Compute,2026-12-05,Enterprise,0.65,https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+GCP,Jobs Compute,2026-12-05,Enterprise,0.2,https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+GCP,All-Purpose Compute,2026-12-05,Enterprise,0.65,https://www.databricks.com/en-pricing-assets/data/pricing/cards.json

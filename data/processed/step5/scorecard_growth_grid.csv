@@ -1,0 +1,10 @@
+id,growth_floor_pct,true_range_hi_pct,base_pct_rank,downside_pct_rank,evidence_ratio,verdict
+55,55,61.4300,1.4566,0.0215,6.3515,Miss: below the base's 10th percentile
+60,60,66.4300,4.7807,0.3975,1.9593,Does not separate
+65,65,71.4300,12.8660,3.6909,0.8350,Does not separate
+70,70,76.4300,24.2030,18.1577,0.6727,Does not separate
+75,75,81.4300,44.9604,47.7872,0.7123,Does not separate
+80,80,86.4300,68.6496,82.6335,1.2544,Does not separate
+85,85,91.4300,85.3410,98.0856,6.1183,Favours the base
+90,90,96.4300,95.4373,99.9160,46.5158,Beat: above the base's 90th percentile
+95,95,101.4300,98.9263,99.9987,765.8623,Beat: above the base's 90th percentile

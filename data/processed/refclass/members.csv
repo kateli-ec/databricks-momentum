@@ -1,0 +1,122 @@
+cik,name,ticker,sic,sic_description,first_qualifying,n_qualifying_quarters,keep,business,drop_reason
+935036,"ACI WORLDWIDE, INC.",ACIW,7372.0,Services-Prepackaged Software,CY2019Q3,2,True,payments software for banks,
+718877,"ACTIVISION BLIZZARD, INC.",ACTIVISION,7372.0,Services-Prepackaged Software,CY2010Q1,9,False,,consumer or games
+796343,ADOBE INC.,ADBE,7372.0,Services-Prepackaged Software,CY2010Q2,3,True,creative and document software,
+1124804,"ALLSCRIPTS HEALTHCARE SOLUTIONS, INC.",ALLSCRIPTS,7373.0,Services-Computer Integrated Systems Design,CY2011Q1,3,True,healthcare software,
+1013462,"ANSYS, Inc.",ANSS,7372.0,Services-Prepackaged Software,CY2024Q3,1,True,engineering simulation software,
+1897982,"ASPEN TECHNOLOGY, INC.",ASPEN,7371.0,Services-Computer Programming Services,CY2022Q3,1,True,industrial software,
+769397,"AUTODESK, INC.",ADSK,7372.0,Services-Prepackaged Software,CY2018Q4,3,True,design software,
+1652044,Alphabet Inc.,GOOGL,7370.0,"Services-Computer Programming, Data Processing, Etc.",CY2021Q1,3,False,,advertising or social
+1751008,AppLovin Corporation,APP,7370.0,"Services-Computer Programming, Data Processing, Etc.",CY2021Q1,8,False,,advertising or social
+1650372,Atlassian Corporation,TEAM,7372.0,Services-Prepackaged Software,CY2022Q3,2,True,collaboration software,
+2491,"BALLY TECHNOLOGIES, INC.",BALLY,7372.0,Services-Prepackaged Software,CY2014Q1,1,False,,consumer or games
+1786352,"BILL HOLDINGS, INC.",BILL,7372.0,Services-Prepackaged Software,CY2022Q4,3,True,SMB finance software,
+1512673,"BLOCK, INC.",XYZ,7372.0,Services-Prepackaged Software,CY2016Q1,15,False,,payments or commerce
+1070235,BlackBerry Limited,BB,7372.0,Services-Prepackaged Software,CY2023Q2,1,True,security software,
+16058,CACI International Inc,CACI,7373.0,Services-Computer Integrated Systems Design,CY2016Q3,1,False,,IT services or outsourcing
+1494259,"CARGURUS, INC.",CARG,7374.0,Services-Computer Processing & Data Preparation,CY2022Q1,3,False,,marketplace or travel
+877890,CITRIX SYSTEMS INC,CITRIX,7372.0,Services-Prepackaged Software,CY2010Q1,3,True,virtualisation software,
+1764046,CLARIVATE PLC,CLVT,7374.0,Services-Computer Processing & Data Preparation,CY2020Q4,7,False,,information or data services
+1058290,COGNIZANT TECHNOLOGY SOLUTIONS CORPORATION,CTSH,7371.0,Services-Computer Programming Services,CY2010Q2,6,False,,IT services or outsourcing
+1697152,"CONVERGEONE HOLDINGS, INC.",CONVERGEONE,7372.0,Services-Prepackaged Software,CY2018Q1,3,False,,IT services or outsourcing
+1062047,CONVERGYS CORP,CONVERGYS,7373.0,Services-Computer Integrated Systems Design,CY2014Q2,3,False,,IT services or outsourcing
+36047,"CORELOGIC, INC.",CORELOGIC,7374.0,Services-Computer Processing & Data Preparation,CY2020Q4,1,False,,information or data services
+1651562,"COURSERA, INC.",COUR,7372.0,Services-Prepackaged Software,CY2026Q2,1,False,,consumer or games
+1646383,CSRA INC.,CSRA,7373.0,Services-Computer Integrated Systems Design,CY2016Q2,2,False,,IT services or outsourcing
+1725057,Ceridian HCM Holding Inc.,CERIDIAN,7372.0,Services-Prepackaged Software,CY2021Q2,1,True,HR software,
+804753,Cerner Corporation,CERNER,7373.0,Services-Computer Integrated Systems Design,CY2012Q1,3,True,healthcare software,
+1477333,"Cloudflare, Inc.",NET,7372.0,Services-Prepackaged Software,CY2022Q3,8,True,cloud network services,
+1769628,"CoreWeave, Inc.",CRWV,7372.0,Services-Prepackaged Software,CY2025Q1,5,True,GPU cloud infrastructure,
+1333513,"DEALERTRACK TECHNOLOGIES, INC",DEALERTRACK,7373.0,Services-Computer Integrated Systems Design,CY2015Q1,1,True,auto dealer software,
+1261333,"DOCUSIGN, INC.",DOCU,7372.0,Services-Prepackaged Software,CY2020Q1,6,True,e-signature software,
+714603,DST SYSTEMS INC,DST,7374.0,Services-Computer Processing & Data Preparation,CY2017Q2,3,False,,IT services or outsourcing
+1688568,DXC TECHNOLOGY COMPANY,DXC,7374.0,Services-Computer Processing & Data Preparation,CY2017Q2,3,False,,IT services or outsourcing
+1561550,"Datadog, Inc.",DDOG,7372.0,Services-Prepackaged Software,CY2021Q3,7,True,observability software,
+1562088,"Duolingo, Inc.",DUOL,7372.0,Services-Prepackaged Software,CY2025Q2,2,False,,consumer or games
+1102541,EARTHLINK HOLDINGS CORP.,EARTHLINK,7370.0,"Services-Computer Programming, Data Processing, Etc.",CY2011Q2,4,False,,consumer or games
+814549,EBIX INC,EBIX,7373.0,Services-Computer Integrated Systems Design,CY2021Q1,2,True,insurance software,
+712515,ELECTRONIC ARTS INC.,ELECTRONIC,7372.0,Services-Prepackaged Software,CY2014Q3,4,False,,consumer or games
+1244937,ENERNOC INC,ENERNOC,7370.0,"Services-Computer Programming, Data Processing, Etc.",CY2013Q3,1,False,,"other (healthcare diagnostics, energy, aerospace, shell)"
+1352010,"EPAM SYSTEMS, INC.",EPAM,7371.0,Services-Computer Programming Services,CY2016Q1,7,False,,IT services or outsourcing
+1237746,"Endurance International Group Holdings, Inc.",ENDURANCE,7372.0,Services-Prepackaged Software,CY2016Q2,3,True,web hosting for small businesses,
+1579878,"FIGMA, INC.",FIG,7372.0,Services-Prepackaged Software,CY2025Q3,3,True,design software,
+1210677,First Advantage Corporation,FA,7374.0,Services-Computer Processing & Data Preparation,CY2025Q1,3,False,,information or data services
+1288776,GOOGLE INC.,GOOGLE,7370.0,"Services-Computer Programming, Data Processing, Etc.",CY2011Q2,4,False,,advertising or social
+849399,Gen Digital Inc.,GEN,7372.0,Services-Prepackaged Software,CY2017Q2,4,False,,consumer or games
+1404655,"HubSpot, Inc.",HUBS,7372.0,Services-Prepackaged Software,CY2020Q4,7,True,marketing and CRM software,
+1800227,IAC Inc.,PPLI,7370.0,"Services-Computer Programming, Data Processing, Etc.",CY2022Q1,3,False,,marketplace or travel
+1024732,IGATE CORP,IGATE,7371.0,Services-Computer Programming Services,CY2011Q3,3,False,,IT services or outsourcing
+1316360,IHS INC.,IHS_1316360,7370.0,"Services-Computer Programming, Data Processing, Etc.",CY2013Q4,2,False,,information or data services
+1598014,IHS MARKIT LTD.,IHS_1598014,7370.0,"Services-Computer Programming, Data Processing, Etc.",CY2016Q4,3,False,,information or data services
+896878,INTUIT INC.,INTU,7372.0,Services-Prepackaged Software,CY2017Q4,6,False,,consumer or games
+1835830,"Klaviyo, Inc.",KVYO,7372.0,Services-Prepackaged Software,CY2025Q1,3,True,marketing software,
+1336920,"LEIDOS HOLDINGS, INC.",LDOS,7373.0,Services-Computer Integrated Systems Design,CY2016Q3,5,False,,IT services or outsourcing
+1606745,"LIBERTY TRIPADVISOR HOLDINGS, INC.",LIBERTY,7374.0,Services-Computer Processing & Data Preparation,CY2014Q3,7,False,,marketplace or travel
+750004,"LIGHT & WONDER, INC.",LAWIL,7373.0,Services-Computer Integrated Systems Design,CY2013Q4,10,False,,consumer or games
+1271024,LINKEDIN CORP,LINKEDIN,7370.0,"Services-Computer Programming, Data Processing, Etc.",CY2012Q3,12,False,,advertising or social
+1420302,"LOGMEIN, INC.",LOGMEIN,7372.0,Services-Prepackaged Software,CY2017Q2,4,True,remote access software,
+1575189,"MATCH GROUP HOLDINGS II, LLC",MATCH,7370.0,"Services-Computer Programming, Data Processing, Etc.",CY2018Q1,2,False,,marketplace or travel
+891103,"MATCH GROUP, INC.",MTCH,7370.0,"Services-Computer Programming, Data Processing, Etc.",CY2011Q4,7,False,,marketplace or travel
+701811,MENTOR GRAPHICS CORP,MENTOR,7373.0,Services-Computer Integrated Systems Design,CY2016Q4,1,True,chip design software,
+1441816,"MONGODB, INC.",MDB,7372.0,Services-Prepackaged Software,CY2022Q1,5,True,database software,
+1326801,"Meta Platforms, Inc.",META,7370.0,"Services-Computer Programming, Data Processing, Etc.",CY2012Q2,24,False,,advertising or social
+1910139,Mobileye Global Inc.,MBLY,7372.0,Services-Prepackaged Software,CY2022Q3,2,False,,hardware or devices
+935494,NATIONAL INSTRUMENTS CORPORATION,NATIONAL,7372.0,Services-Prepackaged Software,CY2015Q1,2,False,,hardware or devices
+1078075,"NETSCOUT SYSTEMS, INC.",NTCT,7373.0,Services-Computer Integrated Systems Design,CY2015Q3,4,False,,hardware or devices
+1002517,"NUANCE COMMUNICATIONS, INC.",NUANCE,7372.0,Services-Prepackaged Software,CY2012Q2,2,True,speech software,
+1618732,"NUTANIX, INC.",NTNX,7372.0,Services-Prepackaged Software,CY2017Q2,4,True,hybrid cloud software,
+1002638,OPEN TEXT CORP,OTEX,7373.0,Services-Computer Integrated Systems Design,CY2011Q3,9,True,content management software,
+1660134,"Okta, Inc.",OKTA,7372.0,Services-Prepackaged Software,CY2021Q1,6,True,identity software,
+1341439,Oracle Corporation,ORCL,7372.0,Services-Prepackaged Software,CY2010Q3,3,True,database and cloud software,
+1454938,Outbrain Inc.,TEAD,7370.0,"Services-Computer Programming, Data Processing, Etc.",CY2021Q3,4,False,,advertising or social
+1591698,PAYLOCITY HOLDING CORPORATION,PCTY,7372.0,Services-Prepackaged Software,CY2022Q4,1,True,payroll software,
+1013857,PEGASYSTEMS INC.,PEGA,7374.0,Services-Computer Processing & Data Preparation,CY2017Q1,3,True,workflow software,
+1724670,PERSPECTA INC.,PERSPECTA,7374.0,Services-Computer Processing & Data Preparation,CY2018Q3,4,False,,IT services or outsourcing
+1321655,Palantir Technologies Inc.,PLTR,7372.0,Services-Prepackaged Software,CY2021Q1,9,True,data analytics software,
+275880,Parsons Corporation,PSN,7373.0,Services-Computer Integrated Systems Design,CY2023Q2,2,False,,IT services or outsourcing
+1590955,"Paycom Software, Inc.",PAYC,7372.0,Services-Prepackaged Software,CY2021Q3,3,True,payroll software,
+1506293,"Pinterest, Inc.",PINS,7370.0,"Services-Computer Programming, Data Processing, Etc.",CY2019Q2,7,False,,advertising or social
+1747748,QUALTRICS INTERNATIONAL INC.,QUALTRICS,7372.0,Services-Prepackaged Software,CY2021Q3,4,True,survey software,
+1943896,"RUBRIK, INC.",RBRK,7372.0,Services-Prepackaged Software,CY2025Q1,5,True,data security software,
+1713445,"Reddit, Inc.",RDDT,7374.0,Services-Computer Processing & Data Preparation,CY2024Q2,7,False,,advertising or social
+1384905,"RingCentral, Inc.",RNG,7374.0,Services-Computer Processing & Data Preparation,CY2019Q4,8,True,cloud communications,
+1315098,Roblox Corporation,RBLX,7372.0,Services-Prepackaged Software,CY2021Q1,10,False,,consumer or games
+1596961,"RumbleOn, Inc.",RDNW,7371.0,Services-Computer Programming Services,CY2019Q2,4,False,,marketplace or travel
+1642896,SAMSARA INC.,IOT,7373.0,Services-Computer Integrated Systems Design,CY2024Q1,6,True,IoT operations software,
+1373715,"SERVICENOW, INC.",NOW,7372.0,Services-Prepackaged Software,CY2015Q3,18,True,workflow software,
+1640147,SNOWFLAKE INC.,SNOW,7372.0,Services-Prepackaged Software,CY2021Q2,12,True,data cloud software,
+1104188,SOHU COM INC,SOHU,7374.0,Services-Computer Processing & Data Preparation,CY2013Q1,2,False,,advertising or social
+1402436,"SS&C TECHNOLOGIES HOLDINGS, INC.",SSNC,7372.0,Services-Prepackaged Software,CY2015Q3,10,True,financial services software,
+883241,"SYNOPSYS, INC.",SNPS,7372.0,Services-Prepackaged Software,CY2021Q4,4,True,chip design software,
+1597033,Sabre Corporation,SABR,7370.0,"Services-Computer Programming, Data Processing, Etc.",CY2021Q2,5,False,,marketplace or travel
+2030781,"SailPoint, Inc.",SAIL,7372.0,Services-Prepackaged Software,CY2025Q2,1,True,identity software,
+1571123,Science Applications International Corporation,SAIC,7373.0,Services-Computer Integrated Systems Design,CY2019Q1,3,False,,IT services or outsourcing
+1594805,Shopify Inc.,SHOP,7372.0,Services-Prepackaged Software,CY2025Q2,4,False,,payments or commerce
+1764925,"Slack Technologies, Inc.",SLACK,7372.0,Services-Prepackaged Software,CY2021Q1,1,True,collaboration software,
+1564408,Snap Inc,SNAP,7370.0,"Services-Computer Programming, Data Processing, Etc.",CY2018Q2,11,False,,advertising or social
+1181412,Space Exploration Technologies Corp.,SPCX,7370.0,"Services-Computer Programming, Data Processing, Etc.",CY2026Q2,1,False,,"other (healthcare diagnostics, energy, aerospace, shell)"
+1131903,Spectral Capital Corporation,FCCN,7374.0,Services-Computer Processing & Data Preparation,CY2026Q1,2,False,,"other (healthcare diagnostics, energy, aerospace, shell)"
+1353283,Splunk Inc.,SPLUNK,7372.0,Services-Prepackaged Software,CY2017Q2,11,True,data analytics software,
+946581,"TAKE-TWO INTERACTIVE SOFTWARE, INC.",TTWO,7372.0,Services-Prepackaged Software,CY2012Q3,18,False,,consumer or games
+1866550,"THOUGHTWORKS HOLDING, INC.",THOUGHTWORKS,7371.0,Services-Computer Programming Services,CY2021Q3,2,False,,IT services or outsourcing
+1671933,"TRADE DESK, INC.",TTD,7370.0,"Services-Computer Programming, Data Processing, Etc.",CY2021Q2,5,False,,advertising or social
+1526520,"TRIPADVISOR, INC.",TRIP,7370.0,"Services-Computer Programming, Data Processing, Etc.",CY2014Q2,8,False,,marketplace or travel
+1447669,TWILIO INC.,TWLO,7372.0,Services-Prepackaged Software,CY2019Q2,11,True,communications APIs,
+860731,"TYLER TECHNOLOGIES, INC.",TYL,7372.0,Services-Prepackaged Software,CY2021Q2,3,True,public sector software,
+1303652,Tableau Software Inc,TABLEAU,7372.0,Services-Prepackaged Software,CY2018Q2,3,True,analytics software,
+1717115,"Tempus AI, Inc.",TEM,7370.0,"Services-Computer Programming, Data Processing, Etc.",CY2025Q1,4,False,,"other (healthcare diagnostics, energy, aerospace, shell)"
+1650164,"Toast, Inc.",TOST,7374.0,Services-Computer Processing & Data Preparation,CY2021Q3,8,False,,payments or commerce
+1418091,"Twitter, Inc.",TWITTER,7370.0,"Services-Computer Programming, Data Processing, Etc.",CY2014Q1,9,False,,advertising or social
+746838,UNISYS CORP,UIS,7373.0,Services-Computer Integrated Systems Design,CY2023Q1,1,False,,IT services or outsourcing
+1810806,UNITY SOFTWARE INC.,U,7372.0,Services-Prepackaged Software,CY2021Q2,6,True,game engine software,
+1207074,VIRTUSA CORP,VIRTUSA,7371.0,Services-Computer Programming Services,CY2018Q2,1,False,,IT services or outsourcing
+1124610,"VMWARE, INC.",VMWARE,7372.0,Services-Prepackaged Software,CY2010Q2,5,True,virtualisation software,
+1393052,Veeva Systems Inc.,VEEV,7372.0,Services-Prepackaged Software,CY2019Q4,4,True,life sciences software,
+1327811,"WORKDAY, INC.",WDAY,7374.0,Services-Computer Processing & Data Preparation,CY2015Q1,16,True,HR and finance software,
+1463172,"ZENDESK, INC.",ZENDESK,7374.0,Services-Computer Processing & Data Preparation,CY2021Q3,2,True,customer service software,
+1851003,ZETA GLOBAL HOLDINGS CORP.,ZETA,7372.0,Services-Prepackaged Software,CY2024Q3,5,False,,advertising or social
+1713683,"ZSCALER, INC.",ZS,7371.0,Services-Computer Programming Services,CY2021Q4,8,True,security cloud,
+1585521,"Zoom Video Communications, Inc.",ZM,7370.0,"Services-Computer Programming, Data Processing, Etc.",CY2020Q1,7,True,video communications,
+1794515,ZoomInfo Technologies Inc.,GTM,7372.0,Services-Prepackaged Software,CY2022Q2,2,True,sales data software,
+1439404,Zynga Inc,ZYNGA,7374.0,Services-Computer Processing & Data Preparation,CY2012Q1,9,False,,consumer or games
+1108524,"salesforce.com, inc.",CRM,7372.0,Services-Prepackaged Software,CY2011Q1,16,True,CRM software,

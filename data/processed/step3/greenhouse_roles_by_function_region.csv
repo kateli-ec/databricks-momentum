@@ -1,0 +1,38 @@
+board,function,region,open_roles
+databricks,g_and_a,APAC,13
+databricks,g_and_a,EMEA,6
+databricks,g_and_a,LATAM,4
+databricks,g_and_a,USCA,44
+databricks,go_to_market,APAC,138
+databricks,go_to_market,EMEA,154
+databricks,go_to_market,LATAM,11
+databricks,go_to_market,USCA,244
+databricks,other,USCA,1
+databricks,r_and_d,APAC,24
+databricks,r_and_d,EMEA,42
+databricks,r_and_d,USCA,163
+databricks,r_and_d,,3
+datadog,go_to_market,APAC,51
+datadog,go_to_market,EMEA,36
+datadog,go_to_market,LATAM,12
+datadog,go_to_market,North America,81
+datadog,other,APAC,31
+datadog,other,EMEA,16
+datadog,other,LATAM,5
+datadog,other,North America,78
+datadog,r_and_d,EMEA,23
+datadog,r_and_d,North America,59
+elastic,go_to_market,AMER Parent,1
+elastic,go_to_market,APJ Parent,3
+elastic,go_to_market,EMEA Parent,1
+elastic,other,AMER Parent,153
+elastic,other,APJ Parent,31
+elastic,other,"Distributed, Global",37
+elastic,other,EMEA Parent,138
+mongodb,go_to_market,APAC,43
+mongodb,go_to_market,EMEA,64
+mongodb,go_to_market,North America,55
+mongodb,go_to_market,South America,3
+mongodb,other,APAC,70
+mongodb,other,EMEA,59
+mongodb,other,North America,138

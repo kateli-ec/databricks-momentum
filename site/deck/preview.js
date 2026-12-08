@@ -1,0 +1,8 @@
+const fs=require('fs'),path=require('path');
+const css=fs.readFileSync('project/deck.css','utf8');const deck=JSON.parse(fs.readFileSync('project/deck.json','utf8'));
+const secs=deck.order.map(id=>fs.readFileSync(`project/slides/${id}.html`,'utf8').replace(/<aside>[\s\S]*?<\/aside>/,'')).join('\n');
+const page=`<!doctype html><html><head><meta charset=utf-8><link rel=stylesheet href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300..700&family=Inter:wght@400;600&display=swap"><style>html,body{margin:0}section{width:1920px;height:1080px;position:relative;overflow:hidden;margin-bottom:20px}${css}</style></head><body>${secs}</body></html>`;
+fs.writeFileSync('preview.html',page);
+(async()=>{const p2=require(process.env.PUPPETEER||'puppeteer-core');const b=await p2.launch({executablePath:process.env.CHROME||'/Applications/Google Chrome.app/Contents/MacOS/Google Chrome',headless:'new'});const p=await b.newPage();await p.setViewport({width:1920,height:1080});await p.goto('file://'+path.resolve('preview.html'),{waitUntil:'networkidle0'});
+const over=await p.evaluate(()=>Array.from(document.querySelectorAll('section')).map(s=>{const r=s.getBoundingClientRect();const bad=Array.from(s.querySelectorAll('*')).filter(e=>{const q=e.getBoundingClientRect();return q.bottom>r.top+1080-150&&!e.classList.contains('source')&&!e.closest('.source')&&e.tagName!=='svg'&&!e.closest('svg')&&q.height>0}).map(e=>e.tagName+'.'+e.className+':'+Math.round(e.getBoundingClientRect().bottom-r.top));return s.id+' '+bad.slice(0,4).join(' | ')}));console.log(over.join('\n'));
+const secsEl=await p.$$('section');for(const [i,s] of secsEl.entries()){await s.screenshot({path:`shot_${i}.png`});}await b.close();})();

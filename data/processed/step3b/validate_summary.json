@@ -1,0 +1,15 @@
+{
+  "tests_4a": 16,
+  "passes_4a": [
+    "hn: Active companies vs customer growth"
+  ],
+  "panel_tests": 48,
+  "panel_passes": 7,
+  "dbx_tests": 4,
+  "dbx_passes": [
+    "cust_sec/share_peers_active/lead2/yoy",
+    "cust_sec/share_peers_new/lead2/yoy"
+  ],
+  "horizon_tests": 8,
+  "horizon_passes": []
+}

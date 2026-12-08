@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Step 3 signals review</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: a research desk's review note: finding first, measured, precise terms.
+   IDEA: an analyst's signal scorecard, like a transit authority's service board.
+   PICTURE: Databricks vs peer growth with the widening gap, drawn large on the green band.
+   COLOUR and TYPE: deep green ground, lime-white figures, coral for fails; Inter Tight + Inter.
+   LAYOUT: finding across the top, wide chart, ruled figure row; then ruled sections. */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0b1512);--ink:light-dark(#10201b,#e8f0ec);--mute:light-dark(#4d5e58,#9fb2aa);--rule:light-dark(#d9e2de,#24352f);--green:#00463c;--lime:#e6f5c8;--coral:#ff6f59;--card:light-dark(#f4f8f6,#12201b);--line1:light-dark(#00463c,#7fd6b8);--line2:light-dark(#8a9a94,#7d8f88);--ok:light-dark(#0a7a55,#5fd3a3)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Inter Tight",Inter,sans-serif;line-height:1.08;text-wrap:balance;margin:0}
+h1{font-size:clamp(28px,4vw,46px)}h2{font-size:clamp(22px,2.6vw,30px);margin-bottom:12px}h3{font-size:18px;margin:18px 0 6px}
+.band{padding:clamp(28px,4vw,56px) max(5vw,16px)}.wrap{max-width:1240px;margin:0 auto}
+.hero{background:var(--green);color:#fff}.hero p{color:#cfe6dc;max-width:70ch}
+.kick{color:var(--lime);font-weight:600;font-size:14px;margin-bottom:10px}
+.figs{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:0;border-top:1px solid #2f6b5f;margin-top:22px}
+.figs div{padding:14px 16px 4px 0;border-right:1px solid #2f6b5f}.figs div:last-child{border-right:0}
+.figs b{display:block;font:700 clamp(26px,3vw,36px)/1.05 "Inter Tight",sans-serif;color:var(--lime)}.figs span{font-size:13px;color:#cfe6dc}
+.fig{position:relative;min-height:340px;margin-top:20px}.fig>svg{position:absolute;inset:0;width:100%;height:100%}
+.hero .fig{min-height:360px}
+.legend{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:13px;margin-top:8px}.legend i{display:inline-block;width:18px;height:3px;vertical-align:middle;margin-right:6px}
+.hero .legend{color:#cfe6dc}
+section{border-top:1px solid var(--rule)}
+.arc{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:12px 28px;margin:6px 0 4px}
+.arc p{margin:0}.arc b{font-family:"Inter Tight",sans-serif}
+.lead{font-size:17px;max-width:75ch}
+.caveat{background:var(--card);border-left:4px solid var(--coral);padding:14px 18px;margin:0;max-width:90ch}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:28px}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:14px;margin-top:10px}th,td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--rule);vertical-align:top}
+th{font-weight:600;font-size:13px;color:var(--mute)}td.r,th.r{text-align:right;white-space:nowrap}
+.pill{display:inline-block;padding:2px 9px;border-radius:999px;font-size:12px;font-weight:600;white-space:nowrap}
+.p-sel{background:var(--ok);color:#fff}.p-fail{background:light-dark(#ffe3dd,#4a1f18);color:light-dark(#9b2a17,#ffb4a6)}.p-mid{background:light-dark(#eef2f0,#22312c);color:var(--ink)}
+.bars{display:grid;gap:6px;margin-top:10px}.bar{display:grid;grid-template-columns:3.2em 1fr 5.5em;gap:10px;align-items:center;font-size:13px}
+.bar .t{background:var(--card);height:16px;border-radius:2px;overflow:hidden}.bar .t i{display:block;height:100%;background:var(--line1)}
+.bar .v{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.muted{color:var(--mute);font-size:13px}.small{font-size:13px}
+ul{padding-left:20px}li{margin:4px 0}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--mute)}.stack td:empty{display:none}.figs div{border-right:0;border-bottom:1px solid #2f6b5f}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+<header class="band hero"><div class="wrap">
+<div class="kick">Databricks alternative data · Step 3 review · signals, cleaning and selection</div>
+<h1>Databricks' growth is mostly existing customers spending more; free alternative data adds little beyond revenue momentum</h1>
+<p>Databricks' rebuilt run-rate grew about {{dbx_last}}% YoY in {{q_last}}, against {{peer_last}}% for Snowflake, MongoDB, Datadog and Elastic, so the acceleration is company-specific. Most of it comes from existing customers: in January 2026, retention above 140% supplied at least {{dbx_exist_jan26}} of {{dbx_growth_jan26}} points of growth, and $1M+ customers grew {{dbx_large_g}}% in the year to July 2026 against {{snow_large_g}}% at Snowflake. We grouped every signal by the growth driver it reflects and tested company-level groups built from SEC filings, job posts, federal contracts and customer stories. Across {{t_used_total}} tests used to choose, two expansion signals pass at the margin (npm SQL-client share, QoQ; PyPI client-library share, YoY) and one acquisition signal has year-ahead evidence on comps (desktop installs). The forecast will rest on momentum and peer growth, with these at the margin.</p>
+<div class="fig" id="g-target" role="img" aria-label="Databricks YoY growth versus peer average, with the growth gap and its 80% interval"></div>
+<div class="legend"><span><i style="background:var(--lime)"></i>Databricks YoY (rebuilt run-rate, median)</span><span><i style="background:#8fb5a9"></i>Peer average revenue YoY</span><span><i style="background:var(--coral)"></i>Growth gap, log points (band: 80% interval)</span></div>
+<div class="figs">
+<div><b>≥ {{dbx_exist_jan26}} of {{dbx_growth_jan26}}</b><span>Points of Databricks' YoY growth from existing customers, January 2026 (retention above 140%)</span></div>
+<div><b>+{{dbx_large_g}}%</b><span>Databricks' $1M+ customers, year to July 2026 (Snowflake: +{{snow_large_g}}%)</span></div>
+<div><b>{{npm_share}}%</b><span>Of 4,000 draws where npm share lowers Databricks' QoQ forecast error (50% required; comps error ratio {{npm_ratio}})</span></div>
+<div><b>2 of {{t_used_total}}</b><span>Specifications passing every one-quarter rule robustly, out of the tests used to choose (plus diagnostics: {{t_total}} in all)</span></div>
+</div>
+</div></header>
+
+<div class="band" style="padding-bottom:0"><div class="wrap">
+<p class="caveat"><b>Free data only.</b> Every input is public and free. That excludes the sources an investor would normally buy for a private software company: card-transaction panels, cloud-spend panels, technographics, job-post panels and secondary-market prices. We cannot see which accounts pay, churn or convert, so we segment signals by the growth driver they reflect, not customers by account. Section 9 lists what was tried and set aside.</p>
+</div></div>
+
+<section class="band"><div class="wrap">
+<h2>1 · The target: Databricks' growth relative to its peers</h2>
+<div class="arc">
+<p><b>Approach.</b> Databricks' growth is split into peer-group revenue growth (Snowflake, MongoDB, Datadog, Elastic, from SEC filings, exact) plus a relative term. The relative term is the YoY log growth of the rebuilt quarter-end run-rate minus the peer average, computed for each of the 4,000 posterior draws from Step 2, through Q2 FY27. Q3 FY27 is the forecast quarter and is never fitted.</p>
+<p><b>Result.</b> The gap was about {{prem_fy23}} log points in FY23 and {{prem_last}} in {{q_last}}. Peer growth slowed until FY24 and has been flat since.</p>
+<p><b>Conclusion.</b> Databricks is taking share from the public data-platform peers at an increasing rate. The question for the forecast is whether the gap keeps widening, holds or narrows.</p>
+</div>
+</div></section>
+
+<section class="band"><div class="wrap"><h2>2 · What drives growth: existing customers more than new ones</h2>
+<div class="arc">
+<p><b>Conclusion.</b> Most growth comes from existing customers at every comp with exact or near-exact disclosures, and within its bounds at Databricks. Expansion signals therefore matter most, and a slowdown would most likely show first as customers optimising spend.</p>
+<p><b>Approach.</b> Growth ≈ (net revenue retention − 1) + revenue from customers added in the last year; the second term is the residual. Comps' retention and customer counts come from all 143 of their 10-Qs and 10-Ks, kept as stated (exact, approximately, floor or ceiling). Databricks has said only "above 140%" since FY24, so its existing-customer part is a floor and its new-customer part a ceiling.</p>
+<p><b>Result.</b> Since 2024, new customers added a median of 3–6 points at Snowflake, MongoDB, Elastic and Confluent; Datadog's bound allows up to 15. Databricks' new-customer part is at most 14 points in July 2025 and at most 28 in January 2026. Its $1M+ customers grew faster than any comp's large-customer tier, and its $10M+ customers rose from about 50 (April 2025) to more than 100 (July 2026).</p>
+<p><b>Inference.</b> If new customers add a peer-like 5–15 points, Databricks' retention in mid-2026 would be about 168–178%. The acceleration looks driven by existing customers spending more, including on AI products. This is an inference, not a disclosure.</p>
+</div>
+<div class="scroll"><table class="stack" id="t-decsum"><thead><tr><th>Company</th><th class="r">Quarters</th><th class="r">YoY growth</th><th class="r">From existing customers</th><th class="r">From new customers</th><th class="r">New share of growth</th><th>Retention basis</th></tr></thead><tbody></tbody></table></div>
+<p class="muted">Medians since January 2024. Retention definitions differ: Snowflake uses product revenue; MongoDB, Datadog and Confluent use ARR; Elastic uses annualized spend.</p>
+<div class="scroll"><table class="stack" id="t-large"><thead><tr><th>Company</th><th>Year to</th><th>Large-customer tier</th><th class="r">A year earlier → now</th><th class="r">Large customers</th><th class="r">All customers</th><th class="r">Revenue</th><th>Basis</th></tr></thead><tbody></tbody></table></div>
+</div></section>
+
+<section class="band"><div class="wrap">
+<h2>3 · Cost structure: what the growth costs</h2>
+<div class="arc">
+<p><b>Conclusion.</b> Databricks grows about twice as fast as Snowflake, the only comp at its scale, while reporting positive free cash flow. Its gross margin, about 74% in FY26 by press reports, sits in the comps' 67–80% range and is falling as AI products grow. The comps spend 27–51% of revenue on sales and marketing; Databricks does not disclose its own.</p>
+<p><b>Approach.</b> Comps' income and cash-flow statements from SEC XBRL filings, values as filed, for the trailing 12 months to the latest quarter (Confluent: FY2025, its last 10-K). Operating margin excluding stock compensation approximates the companies' non-GAAP figure. Databricks is shown only through its own statements and press reports of its investor materials.</p>
+<p><b>Result.</b> Every comp has cut sales and marketing as a share of revenue as growth slowed. Datadog combines the highest gross margin (80%) with the lowest sales and marketing (27%).</p>
+</div>
+<div class="scroll"><table class="stack" id="t-costs"><thead><tr><th>Company</th><th>Period</th><th class="r">Revenue</th><th class="r">Growth</th><th class="r">Gross margin</th><th class="r">S&amp;M</th><th class="r">R&amp;D</th><th class="r">G&amp;A</th><th class="r">Op. margin (GAAP)</th><th class="r">Stock comp.</th><th class="r">Op. margin ex SBC</th><th class="r">FCF margin</th></tr></thead><tbody></tbody></table></div>
+<h3>What Databricks has said</h3>
+<div class="scroll"><table class="stack" id="t-dbxcosts"><thead><tr><th>Date</th><th>Measure</th><th>Value</th><th>Period</th><th>Source</th></tr></thead><tbody></tbody></table></div>
+</div></section>
+
+<section class="band"><div class="wrap">
+<h2>4 · Signals mapped to the growth driver they reflect</h2>
+<div class="arc">
+<p><b>Conclusion.</b> The signals that help the forecast reflect expansion (client and pipeline downloads). Acquisition signals track share-taking but do not improve the forecast. Contraction has no direct free signal; the peers' retention trend is the watch item.</p>
+<p><b>Approach.</b> Growth = new customers + expansion − contraction − churn. Each signal is assigned to the driver it most plausibly reflects. PyPI downloads are split by operating system as a proxy: Linux (servers and pipelines) for expansion, Windows and macOS (individuals trying a product) for acquisition. "Left and came back" and "likely to convert" groups are dropped as unobservable.</p>
+<p><b>Free tier.</b> Databricks launched a Free Edition in June 2025, so downloads after that include users who do not pay, desktop installs most of all.</p>
+</div>
+<div class="scroll"><table class="stack" id="t-drivers"><thead><tr><th>Driver</th><th>Signal</th><th>Role</th><th>Evidence</th><th>Caveat</th></tr></thead><tbody></tbody></table></div>
+</div></section>
+
+<section class="band"><div class="wrap">
+<h2>5 · Expansion signals: the two that pass, both at the margin</h2>
+<div class="arc">
+<p><b>Conclusion.</b> Two developer-download shares pass, each under one protocol and each near its bar. They enter the step 5 forecast at the margin, labelled by the evidence behind them, and the forecast is also shown without them.</p>
+<p><b>npm (extended protocol, QoQ target).</b> Databricks' <code>@databricks/sql</code> downloads as a share of seven peer packages, same quarter. On comps it cuts pooled one-quarter-ahead error to {{npm_ratio}}× the baseline ({{npm_n}} forecasts; better at {{npm_better}} comps). On Databricks it lowers error in {{npm_share}}% of draws ({{npm_base}} → {{npm_sig}} pp, {{npm_ntest}} test quarters). Provisional: npm history starts in 2022 for most packages, so it rests on few points.</p>
+<p><b>PyPI (original protocol, YoY target).</b> Monthly pip downloads of <code>databricks-sql-connector</code> divided by pip downloads of seven data-platform client libraries (Databricks, Snowflake, BigQuery, MongoDB, Datadog, Elastic, Confluent), summed to fiscal quarters. A share cancels platform-wide shocks that hit every library alike.</p>
+<p><b>Result.</b> Added to a baseline of last quarter's relative growth, it lowers rolling one-quarter-ahead error in {{share}}% of draws (median {{base}} → {{sig}} pp, {{ntest}} test quarters). Other pip-based peer definitions give 67–83%. On comps the evidence is weak: expected sign at 4 of 5, pooled correlation +0.07.</p>
+<p><b>Conclusion.</b> The signal adds information at the margin and enters the model; it does not drive the forecast. One extra test quarter moved the result from 84% to 72%, so it is reported as fragile. In the extended comps panel test it does not beat the baseline (error ratio {{pypi_ratio_yoy}} YoY, {{pypi_ratio_qoq}} QoQ), so its support is Databricks-only.</p>
+</div>
+<div class="two">
+<div><h3>Databricks' share of seven npm SQL packages</h3><div class="fig" id="g-npm" style="min-height:260px" role="img" aria-label="Databricks share of npm SQL package downloads by quarter"></div></div>
+<div><h3>Databricks' share of the seven PyPI client libraries (pip)</h3><div class="fig" id="g-sel" style="min-height:260px" role="img" aria-label="Databricks share of seven client libraries by quarter"></div></div>
+<div><h3>Shares among the three SQL-warehouse connectors (context)</h3><div class="fig" id="g-sql" style="min-height:260px" role="img" aria-label="Databricks, Snowflake and BigQuery shares of SQL connector downloads"></div>
+<div class="legend"><span><i style="background:var(--line1)"></i>Databricks</span><span><i style="background:#c47a2c"></i>Snowflake</span><span><i style="background:var(--line2)"></i>BigQuery</span></div></div>
+</div>
+<p class="muted">pip installs only: the uv installer's share of downloads swung from 40% to 77% and back in 2026 and distorts all-installer counts.</p>
+</div></section>
+
+<section class="band"><div class="wrap"><h2>6 · Company groups from public records: built, validated, not used</h2>
+<div class="arc">
+<p><b>Conclusion.</b> Databricks is winning a growing share of public companies, employers and published customer stories, but none of these groups improves the Databricks forecast robustly. Only HN employers track the comps' disclosed customer growth.</p>
+<p><b>Approach.</b> Groups of public records, not accounts: companies whose SEC filings name a relationship with the platform (3,492 documents, sentence-level rules), employers in HN "Who is hiring" posts, federal agencies awarding contracts that name it, and named customers in each vendor's case studies (Internet Archive). Each unit is active for a year after a record; new, retained and lapsed follow. Tested first against the comps' customer counts and retention, then under the Step 3 revenue protocols, all fixed in advance.</p>
+<p><b>Result.</b> {{t3b_used}} tests used to choose. The SEC shares pass as registered (Databricks: 76% and 62% of draws), but without sentences matched only by the word "invest" (funds, SPACs and holding companies reporting stakes) no SEC specification passes (best ratio {{diag_ratio}}). Customer stories pass on comps but worsen the Databricks forecast; Databricks roughly tripled story output from 2024. The SEC "customer" label scored 45% in a hand check, so customer and partner are combined.</p>
+</div>
+<h3>Does each source track the comps' customer metrics?</h3>
+<div class="scroll"><table class="stack" id="t-4a"><thead><tr><th>Source</th><th>Signal vs yardstick</th><th class="r">Rank correlation</th><th class="r">Comps positive</th><th class="r">Points</th><th>Result</th></tr></thead><tbody></tbody></table></div>
+<h3>Does it improve the revenue forecast?</h3>
+<div class="scroll"><table class="stack" id="t-4b"><thead><tr><th>Source</th><th>Signal</th><th>Best spec</th><th class="r">Comps ratio</th><th class="r">Comps better</th><th class="r">Databricks draws improved</th><th class="r">4 quarters ahead</th><th>Result</th></tr></thead><tbody></tbody></table></div>
+</div></section>
+
+<section class="band"><div class="wrap">
+<h2>7 · Original protocol: every signal family</h2>
+<div class="arc">
+<p><b>Approach.</b> Rules fixed before any data was compared. Stage 1 (comps, exact revenue): expected sign in at least 75% of at least 3 comps; the best variant and lead (0–2 quarters) is frozen. Stage 2 (Databricks): the frozen signal must lower out-of-sample error in at least 70% of draws and have at least 12 quarters of history.</p>
+<p><b>Result.</b> One family passes both stages: PyPI client-library share. Hacker News mentions and SEC filing mentions have the strongest comps evidence but do not improve the Databricks forecast.</p>
+<p><b>Conclusion.</b> Under the original protocol one signal qualifies. Because that test was underpowered (8–13 Databricks test quarters, an overlapping YoY target), a stronger test was written and run (7b).</p>
+</div>
+<div class="scroll"><table class="stack" id="t-score"><thead><tr><th>Family</th><th>Kind</th><th>Frozen variant</th><th class="r">Lead</th><th class="r">Comps with expected sign</th><th class="r">Pooled r</th><th class="r">Draws improved</th><th class="r">MAE, pp</th><th>Status</th><th>Reason</th></tr></thead><tbody></tbody></table></div>
+<p class="muted">Kind: relative = a share of peers, tested against growth relative to peers; absolute = a share of the whole platform, tested against own growth. MAE: baseline → with signal, median across draws. Not tested before stage 1: <code>databricks-sqlalchemy</code> (7 quarters of history), <code>databricks-connect</code> (no comp analogue).</p>
+</div></section>
+
+<section class="band"><div class="wrap">
+<h2>7b · Extended protocol: a stronger test, written before it ran</h2>
+<div class="arc" id="ext-arc"><p><b>Conclusion.</b> One more specification passes: npm share of peers on the sequential (QoQ) target. The PyPI signal from the original protocol is not confirmed on comps. The four new families (PyPI desktop installs, SEC filing mentions, PyPI package baskets, new GitHub repositories) and the equal-weight composite all fail.</p>
+<p><b>Approach.</b> Written and committed before it ran. It adds a QoQ target next to YoY, and a panel forecast test on five comps with exact revenue as the primary evidence: a rolling one-quarter-ahead forecast pooled across comps, against a baseline of a company intercept plus last quarter's value. To pass, the signal must cut pooled error to 0.98× or less and help at 60% or more of at least 3 comps, then not hurt on Databricks (at least 50% of draws). Four new families and a composite of all signals were added.</p>
+<p><b>Result.</b> {{t_panel}} panel tests; {{t_panel_pass}} pass on comps; one passes on Databricks too (npm QoQ, {{npm_share}}% of draws). PyPI desktop installs miss by a hair (0.9805). The composite is worse than the baseline: averaging weak signals adds noise faster than information.</p>
+<p><b>Reading.</b> Mindshare is not momentum. The families with the clearest Databricks trends (SEC mentions, GitHub repositories, HN mentions) describe a level of adoption that revenue already reflects. With {{t_used_total}} tests used to choose across Steps 3 and 3b, two passes near the bar is about what chance could produce, which is why both signals get a marginal role.</p></div>
+<div class="scroll"><table class="stack" id="t-ext"><thead><tr><th>Family</th><th>Target</th><th>Best variant</th><th class="r">Lead</th><th class="r">Forecasts</th><th class="r">Error ratio</th><th class="r">Comps better</th><th class="r">Databricks draws improved</th><th>Status</th><th>Reason</th></tr></thead><tbody></tbody></table></div>
+<p class="muted">Relative variants only (share of peers vs growth relative to peers). Error ratio: pooled mean absolute error with the signal ÷ without it, across all comps' one-quarter-ahead forecasts; pass requires 0.98 or lower and better at 60% or more of at least 3 comps, then at least 50% of Databricks draws improved. Databricks column shown only for the frozen choice of a family that passed on comps.</p>
+</div></section>
+
+<section class="band"><div class="wrap">
+<h2>8 · Monitored exhibits: mindshare and product mix</h2>
+<div class="arc">
+<p><b>Approach.</b> Signals that failed selection but describe the business: Databricks' share of Databricks + Snowflake mentions on Hacker News and pageviews on Wikipedia; its share of pip downloads of the three dbt adapters; its share of new GitHub repositories among the seven platforms; and the number of companies whose SEC filings mention it.</p>
+<p><b>Result.</b> All show Databricks gaining since 2020. The dbt share rose from about 15% to about 40%; the GitHub share from 5% to 22% since FY24. Raw SEC mention counts are superseded by the relationship groups in section 6; they are kept here as context.</p>
+<p><b>Conclusion.</b> Consistent with the widening growth gap, but none adds forecasting power once last quarter's growth is known. They are shown as context, not used in the model.</p>
+</div>
+<div class="two">
+<div><h3>Databricks share of Databricks + Snowflake, by year</h3><div class="fig" id="g-mind" style="min-height:240px" role="img" aria-label="Databricks share of Hacker News mentions and Wikipedia views versus Snowflake"></div>
+<div class="legend"><span><i style="background:var(--line1)"></i>Hacker News mentions</span><span><i style="background:#c47a2c"></i>Wikipedia views</span></div></div>
+<div><h3>Databricks share of dbt adapter downloads (pip)</h3><div class="fig" id="g-dbt" style="min-height:240px" role="img" aria-label="Databricks share of dbt adapter downloads by quarter"></div><p class="muted">Versus dbt-snowflake and dbt-bigquery. 2026 Hacker News and Wikipedia figures run to November.</p></div>
+</div>
+<div class="two">
+<div><h3>Databricks share of new GitHub repositories, seven platforms</h3><div class="fig" id="g-gh" style="min-height:240px" role="img" aria-label="Databricks share of new GitHub repositories by quarter"></div><p class="muted">Repositories created each quarter whose name or description mentions the platform, excluding each company's own organisations.</p></div>
+<div><h3>Companies mentioning each platform in SEC filings, trailing 12 months to October</h3><div class="fig" id="g-sec" style="min-height:240px" role="img" aria-label="Distinct companies mentioning Databricks, Snowflake, MongoDB and Datadog in SEC filings by year"></div>
+<div class="legend"><span><i style="background:var(--line1)"></i>Databricks</span><span><i style="background:#c47a2c"></i>Snowflake</span><span><i style="background:var(--line2)"></i>MongoDB</span><span><i style="background:#8a8a8a"></i>Datadog</span></div><p class="muted">"Snowflake" also matches unrelated uses (e.g. Snowflake, Arizona); not filtered, as pre-registered.</p></div>
+</div>
+</div></section>
+
+<section class="band"><div class="wrap"><h2>9 · Archive: tried, not used, and why</h2>
+<p class="lead">Built and tested, then set aside for the reason given; kept so the record is complete.</p>
+<div class="scroll"><table class="stack" id="t-archive"><thead><tr><th>Item</th><th>Driver</th><th>Step</th><th>Why it was set aside</th></tr></thead><tbody></tbody></table></div>
+</div></section>
+
+<section class="band"><div class="wrap">
+<h2>9b · Archive: why absolute activity counts are not used</h2>
+<div class="arc">
+<p><b>Approach.</b> Each platform's total activity per year, and Snowflake's connector downloads as a share of all PyPI against Snowflake's reported revenue.</p>
+<p><b>Result.</b> PyPI downloads grew several-fold from automation (CI pipelines, the uv installer, likely AI coding agents). Stack Overflow questions collapsed, very likely because developers now ask LLM chatbots and coding assistants instead; the decline accelerates from 2023, right after ChatGPT's launch. Wikipedia views fell as AI answers reduce click-throughs.</p>
+<p><b>Conclusion.</b> Absolute counts measure the platform, not the company: they show Snowflake's downloads falling while its revenue grows. Their cycle information is already in peer revenue growth. Shares cancel the platform effect. The absolute PyPI variant passes stage 2 (76%) and is kept only as a sensitivity.</p>
+</div>
+<div class="two">
+<div><h3>Platform totals by year</h3><div id="b-plat"></div><p class="muted">PyPI 2026 runs to November. Stack Overflow: Databricks fiscal years. Wikipedia: average monthly views, English.</p></div>
+<div><h3>Snowflake: downloads as a share of all PyPI vs revenue, YoY</h3><div class="scroll"><table id="t-snow"><thead><tr><th>Quarter ended</th><th class="r">Download share YoY</th><th class="r">Revenue YoY</th></tr></thead><tbody></tbody></table></div></div>
+</div>
+</div></section>
+
+<section class="band"><div class="wrap">
+<h2>9c · Sources left out, and why</h2>
+<p class="lead">Ideas considered and not used. "Paid only" ✓ means no free source with history exists; ✗ means a free source exists but failed for the reason given.</p>
+<div class="scroll"><table class="stack" id="t-left"><thead><tr><th>Idea</th><th>What it could tell us</th><th>Paid only</th><th>Reason besides cost</th></tr></thead><tbody></tbody></table></div>
+<p class="muted">Also moved from model to dashboard: YouTube upload counts (the API's count is an estimate 9–25× the listable results, and most results do not mention Databricks).</p>
+</div></section>
+
+<section class="band"><div class="wrap">
+<h2>10 · Limitations and next steps</h2>
+<ul>
+<li><b>Few test points.</b> The PyPI signal is scored on {{ntest}} Databricks quarters, the npm signal on {{npm_ntest}} (and {{npm_n}} comps forecasts); one quarter can change a verdict.</li>
+<li><b>Many tests.</b> {{t_used_total}} tests were used to choose ({{t_total}} including diagnostics). Two passes near the bar could be chance, so neither signal drives the forecast.</li>
+<li><b>No account-level data.</b> Free sources cannot show which customers pay, expand, cut back or leave. Retention at Databricks is a floor ("above 140%"), so its growth split is a bound, and the 168–178% retention figure is an inference.</li>
+<li><b>Free tier.</b> The Free Edition (June 2025) adds non-paying users to download counts, desktop installs most of all.</li>
+<li><b>The target is a rebuilt path.</b> Each quarter is smoothed with later disclosures, which flatters baseline and signal equally; the comparison between them stays fair.</li>
+<li><b>Peers are analogues, not twins.</b> BigQuery reports no revenue; Confluent stopped filing in 2026 and is used on comps only.</li>
+<li><b>Watch items.</b> Any Databricks retention disclosure below 140%; a slowdown in its share of server and pipeline (Linux) downloads; the comps' retention trend. <b>Step 5:</b> forecast relative growth from momentum, with the two passing signals at the margin and a version without them, add peer growth back, and score against the pre-registered trend-only nowcast for Q3 FY27.</li>
+</ul>
+<p class="muted">Built from data/processed/step3/ and step3b/ by src/site/review_step3.py; notes in research/step3_candidates.md, step3_cleaning.md, step3_screening.md, step3b_customer_plan.md and step3b_results.md.</p>
+</div></section>
+
+<script>
+{
+const D=/*DATA*/;
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const css=v=>getComputedStyle(document.documentElement).getPropertyValue(v).trim()||v;
+function chart(el,{series,labels,band,yfmt=v=>v.toFixed(0),zero=false,dark=false}){
+  const svg=document.createElementNS('http://www.w3.org/2000/svg','svg');el.appendChild(svg);
+  const draw=()=>{
+    const W=el.clientWidth,H=el.clientHeight,narrow=W<520,m={l:narrow?34:44,r:12,t:10,b:28};
+    const vals=series.flatMap(s=>s.pts.filter(v=>v!=null&&isFinite(v))).concat(band?band.flatMap(b=>[b.lo,b.hi]):[]);
+    let lo=Math.min(...vals),hi=Math.max(...vals);if(zero)lo=Math.min(0,lo);const nonneg=lo>=0,pad=(hi-lo)*.08||1;lo-=pad;hi+=pad;if(nonneg)lo=Math.max(0,lo);
+    const n=labels.length,x=i=>m.l+(n<2?0:i*(W-m.l-m.r)/(n-1)),y=v=>m.t+(hi-v)*(H-m.t-m.b)/(hi-lo);
+    const grid=dark?'#2f6b5f':css('--rule'),txt=dark?'#cfe6dc':css('--mute');
+    let g='';const step=(hi-lo)/4;
+    for(let k=0;k<=4;k++){const v=lo+step*k;g+=`<line x1="${m.l}" x2="${W-m.r}" y1="${y(v)}" y2="${y(v)}" stroke="${grid}"/><text x="${m.l-6}" y="${y(v)+4}" text-anchor="end" font-size="11" fill="${txt}">${esc(yfmt(v))}</text>`}
+    const every=Math.ceil(n/(narrow?4:8));
+    labels.forEach((l,i)=>{if(i%every===0||i===n-1)g+=`<text x="${x(i)}" y="${H-8}" text-anchor="${i===n-1?'end':i===0?'start':'middle'}" font-size="11" fill="${txt}">${esc(l)}</text>`});
+    if(band){const top=band.map((b,i)=>`${x(i)},${y(b.hi)}`),bot=band.map((b,i)=>`${x(i)},${y(b.lo)}`).reverse();g+=`<polygon points="${top.concat(bot).join(' ')}" fill="${band[0].color}" opacity=".22"/>`}
+    for(const s of series){const p=s.pts.map((v,i)=>v==null||!isFinite(v)?null:`${x(i)},${y(v)}`).filter(Boolean);g+=`<polyline points="${p.join(' ')}" fill="none" stroke="${s.color}" stroke-width="${s.w||2.4}" ${s.dash?'stroke-dasharray="5 4"':''}/>`;
+      const li=s.pts.length-1;if(s.end&&s.pts[li]!=null)g+=`<circle cx="${x(li)}" cy="${y(s.pts[li])}" r="3.5" fill="${s.color}"/><text x="${x(li)-6}" y="${y(s.pts[li])+(s.below?18:-8)}" text-anchor="end" font-size="12" font-weight="600" fill="${s.color}">${esc((s.fmt||yfmt)(s.pts[li]))}</text>`}
+    svg.setAttribute('viewBox',`0 0 ${W} ${H}`);svg.innerHTML=g};
+  const ro=new ResizeObserver(draw);ro.observe(el);
+}
+const T=D.target;
+chart(document.getElementById('g-target'),{labels:T.map(r=>r.q),dark:true,zero:true,yfmt:v=>v.toFixed(0)+'%',
+  band:T.map(r=>({lo:r.lo,hi:r.hi,color:'#ff6f59'})),
+  series:[{pts:T.map(r=>r.dbx),color:'#e6f5c8',end:true,w:3},{pts:T.map(r=>r.peer),color:'#8fb5a9',end:true},{pts:T.map(r=>r.mid),color:'#ff6f59',end:true,fmt:v=>v.toFixed(0)+' pts'}]});
+const sel=D.signal.sel;
+chart(document.getElementById('g-sel'),{labels:sel.map(r=>r.q),yfmt:v=>v.toFixed(1)+'%',series:[{pts:sel.map(r=>r.v),color:css('--line1'),end:true}]});
+const NP=D.npm;
+chart(document.getElementById('g-npm'),{labels:NP.map(r=>r.q),zero:true,yfmt:v=>v.toFixed(1)+'%',series:[{pts:NP.map(r=>r.v),color:css('--line1'),end:true}]});
+const sq=D.signal.sql;
+chart(document.getElementById('g-sql'),{labels:sq.map(r=>r.q),zero:true,yfmt:v=>v.toFixed(0)+'%',series:[{pts:sq.map(r=>r.DBX),color:css('--line1'),end:true},{pts:sq.map(r=>r.SNOW),color:'#c47a2c',end:true},{pts:sq.map(r=>r.BQ),color:css('--line2'),end:true}]});
+const pill=s=>`<span class="pill ${s==='Selected'?'p-sel':s==='Fails'?'p-fail':'p-mid'}">${esc(s)}</span>`;
+document.querySelector('#t-score tbody').innerHTML=D.score.map(r=>`<tr><td>${esc(r.family)}</td><td>${esc(r.kind)}</td><td>${esc(r.variant)}</td><td class="r">${esc(r.lead)}</td><td class="r">${esc(r.s1)}</td><td class="r">${esc(r.r)}</td><td class="r">${esc(r.s2)}</td><td class="r">${esc(r.mae)}</td><td>${pill(r.status)}</td><td>${esc(r.why)}</td></tr>`).join('');
+const P=D.plat,bars=(key,fmt,label)=>{const mx=Math.max(...P.map(r=>r[key]||0));return `<h3 class="small" style="margin-top:14px">${esc(label)}</h3><div class="bars">`+P.filter(r=>r[key]!=null).map(r=>`<div class="bar"><span>${r.y}${key==='py'&&r.py_partial?'*':''}</span><span class="t"><i style="width:${(100*r[key]/mx).toFixed(1)}%"></i></span><span class="v">${esc(fmt(r[key]))}</span></div>`).join('')+'</div>'};
+document.getElementById('b-plat').innerHTML=bars('py',v=>(v/1e9).toFixed(0)+'B','PyPI downloads, all packages')+bars('so',v=>(v/1e3).toFixed(0)+'k','Stack Overflow questions, all tags')+bars('wk',v=>(v/1e9).toFixed(1)+'B','English Wikipedia views per month');
+document.querySelector('#t-snow tbody').innerHTML=D.snow.map(r=>`<tr><td>${esc(r.q)}</td><td class="r">${r.dl>=0?'+':''}${r.dl.toFixed(0)}%</td><td class="r">+${r.rev.toFixed(0)}%</td></tr>`).join('');
+const M=D.mind;
+chart(document.getElementById('g-mind'),{labels:M.hn.map(r=>String(r.y)),yfmt:v=>v.toFixed(0)+'%',series:[{pts:M.hn.map(r=>r.v),color:css('--line1'),end:true},{pts:M.wk.map(r=>r.v),color:'#c47a2c',end:true}]});
+chart(document.getElementById('g-gh'),{labels:M.gh.map(r=>r.q),zero:true,yfmt:v=>v.toFixed(0)+'%',series:[{pts:M.gh.map(r=>r.v),color:css('--line1'),end:true}]});
+chart(document.getElementById('g-sec'),{labels:M.sec.map(r=>String(r.y)),zero:true,yfmt:v=>v.toFixed(0),series:[{pts:M.sec.map(r=>r.DBX),color:css('--line1'),end:true,below:true},{pts:M.sec.map(r=>r.SNOW),color:'#c47a2c',end:true},{pts:M.sec.map(r=>r.MDB),color:css('--line2')},{pts:M.sec.map(r=>r.DDOG),color:'#8a8a8a'}]});
+chart(document.getElementById('g-dbt'),{labels:M.dbt.map(r=>r.q),zero:true,yfmt:v=>v.toFixed(0)+'%',series:[{pts:M.dbt.map(r=>r.v),color:css('--line1'),end:true}]});
+document.querySelector('#t-ext tbody').innerHTML=D.ext.map(r=>`<tr><td>${esc(r.family)}</td><td>${esc(r.target)}</td><td>${esc(r.variant)}</td><td class="r">${esc(r.lead)}</td><td class="r">${esc(r.n)}</td><td class="r">${esc(r.ratio)}</td><td class="r">${esc(r.better)}</td><td class="r">${esc(r.dbx)}</td><td>${pill(r.status==='Passes'?'Selected':r.status)}</td><td>${esc(r.why)}</td></tr>`).join('');
+const B=D.b,f0=v=>v==null||isNaN(v)?'–':Math.round(v).toString(),pc=v=>v==null||isNaN(v)?'–':(Math.round(v)<0?'−':'')+Math.abs(Math.round(v))+'%',sg=v=>v==null||isNaN(v)?'–':(v>=0?'+':'−')+Math.abs(Math.round(v))+'%';
+const tb=(id,rows,fn)=>{document.querySelector('#'+id+' tbody').innerHTML=rows.map(fn).join('')};
+tb('t-decsum',B.decsum,r=>{const bd=/bound/.test(r.nrr_basis);return `<tr><td><b>${esc(r.company)}</b></td><td class="r">${r.quarters}</td><td class="r">${pc(r.growth_pct)}</td><td class="r">${bd?'≥ ':''}${f0(r.existing_pts)} pts</td><td class="r">${bd?'≤ ':''}${f0(r.new_pts)} pts</td><td class="r">${bd?'≤ ':''}${pc(r.new_share_pct)}</td><td>${esc(r.nrr_basis)}</td></tr>`});
+tb('t-large',B.large,r=>`<tr><td><b>${esc(r.company)}</b></td><td>${esc(r.period)}</td><td>${esc(r.large_threshold)}</td><td class="r">${f0(r.large_then)} → ${f0(r.large_now)}</td><td class="r">${sg(r.large_growth_pct)}</td><td class="r">${sg(r.total_growth_pct)}</td><td class="r">${sg(r.revenue_growth_pct)}</td><td>${esc(r.basis)}</td></tr>`);
+tb('t-costs',B.costs,r=>`<tr><td><b>${esc(r.company)}</b></td><td>${esc(r.label)}</td><td class="r">$${Math.round(r.revenue_usd_m).toLocaleString('en-US')}M</td><td class="r">${pc(r.revenue_growth_pct)}</td><td class="r">${pc(r.gross_margin_pct)}</td><td class="r">${pc(r.snm_pct)}</td><td class="r">${pc(r.rnd_pct)}</td><td class="r">${pc(r.gna_pct)}</td><td class="r">${pc(r.op_margin_gaap_pct)}</td><td class="r">${pc(r.sbc_pct)}</td><td class="r">${pc(r.op_margin_ex_sbc_pct)}</td><td class="r">${pc(r.fcf_margin_pct)}</td></tr>`);
+tb('t-dbxcosts',B.dbxcosts,r=>`<tr><td style="white-space:nowrap">${esc(r.statement_date)}</td><td>${esc(r.measure)}</td><td><b>${esc(r.shown)}</b></td><td>${esc(r.period)}</td><td><a href="${esc(r.source_url)}" target="_blank" rel="noopener">${esc(r.speaker)}</a></td></tr>`);
+tb('t-drivers',B.drivers,r=>`<tr><td><b>${esc(r.driver)}</b></td><td>${esc(r.signal)}</td><td>${esc(r.role)}</td><td>${esc(r.evidence)}</td><td>${esc(r.caveat)}</td></tr>`);
+tb('t-4a',B.v4a,r=>`<tr><td>${esc(r.source)}</td><td>${esc(r.pair)}</td><td class="r">${r.pooled_spearman==null||isNaN(r.pooled_spearman)?'–':(Math.abs(r.pooled_spearman)<0.005?'0.00':(+r.pooled_spearman).toFixed(2).replace('-','−'))}</td><td class="r">${esc(r.comps_positive)}</td><td class="r">${r.points}</td><td>${pill(r.result)}</td></tr>`);
+tb('t-4b',B.v4b,r=>`<tr><td>${esc(r.source)}</td><td>${esc(r.signal)}</td><td>${esc(r.best_spec)}</td><td class="r">${(+r.best_ratio).toFixed(3)}</td><td class="r">${esc(r.best_comps_better)}</td><td class="r">${r.dbx_draws_improved_pct==null?'not reached':Math.round(r.dbx_draws_improved_pct)+'% ('+r.dbx_test_quarters+' qtrs)'}</td><td class="r">${r.horizon_ratio==null?'–':(+r.horizon_ratio).toFixed(3)}</td><td>${pill(r.result)}</td></tr>`);
+tb('t-archive',B.archive,r=>`<tr><td><b>${esc(r.item)}</b></td><td>${esc(r.driver||'')}</td><td>${esc(r.step||'')}</td><td>${esc(r.why)}</td></tr>`);
+document.querySelector('#t-left tbody').innerHTML=D.left.map(r=>`<tr><td><b>${esc(r.idea)}</b></td><td>${esc(r.tells)}</td><td>${esc(r.paid)}</td><td>${esc(r.why.replace(/`/g,''))}</td></tr>`).join('');
+}
+</script>
+</body>
+</html>

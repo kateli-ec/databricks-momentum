@@ -1,0 +1,737 @@
+capture_date,cloud,tier,compute_type,price_usd_per_dbu,source_url
+2020-04-08,AWS,Standard,Jobs Light Compute,0.07,http://web.archive.org/web/20200408140747id_/https://databricks.com/product/aws-pricing
+2020-04-08,AWS,Premium,Jobs Light Compute,0.10,http://web.archive.org/web/20200408140747id_/https://databricks.com/product/aws-pricing
+2020-04-08,AWS,Enterprise,Jobs Light Compute,0.13,http://web.archive.org/web/20200408140747id_/https://databricks.com/product/aws-pricing
+2020-04-08,AWS,Standard,Jobs Compute,0.15,http://web.archive.org/web/20200408140747id_/https://databricks.com/product/aws-pricing
+2020-04-08,AWS,Premium,Jobs Compute,0.20,http://web.archive.org/web/20200408140747id_/https://databricks.com/product/aws-pricing
+2020-04-08,AWS,Enterprise,Jobs Compute,0.25,http://web.archive.org/web/20200408140747id_/https://databricks.com/product/aws-pricing
+2020-04-08,AWS,Standard,All-Purpose Compute,0.40,http://web.archive.org/web/20200408140747id_/https://databricks.com/product/aws-pricing
+2020-04-08,AWS,Premium,All-Purpose Compute,0.55,http://web.archive.org/web/20200408140747id_/https://databricks.com/product/aws-pricing
+2020-04-08,AWS,Enterprise,All-Purpose Compute,0.65,http://web.archive.org/web/20200408140747id_/https://databricks.com/product/aws-pricing
+2020-09-28,AWS,Standard,Jobs Light Compute,0.07,http://web.archive.org/web/20200928094437id_/https://databricks.com/product/aws-pricing
+2020-09-28,AWS,Premium,Jobs Light Compute,0.10,http://web.archive.org/web/20200928094437id_/https://databricks.com/product/aws-pricing
+2020-09-28,AWS,Enterprise,Jobs Light Compute,0.13,http://web.archive.org/web/20200928094437id_/https://databricks.com/product/aws-pricing
+2020-09-28,AWS,Standard,Jobs Compute,0.10,http://web.archive.org/web/20200928094437id_/https://databricks.com/product/aws-pricing
+2020-09-28,AWS,Premium,Jobs Compute,0.15,http://web.archive.org/web/20200928094437id_/https://databricks.com/product/aws-pricing
+2020-09-28,AWS,Enterprise,Jobs Compute,0.20,http://web.archive.org/web/20200928094437id_/https://databricks.com/product/aws-pricing
+2020-09-28,AWS,Standard,All-Purpose Compute,0.40,http://web.archive.org/web/20200928094437id_/https://databricks.com/product/aws-pricing
+2020-09-28,AWS,Premium,All-Purpose Compute,0.55,http://web.archive.org/web/20200928094437id_/https://databricks.com/product/aws-pricing
+2020-09-28,AWS,Enterprise,All-Purpose Compute,0.65,http://web.archive.org/web/20200928094437id_/https://databricks.com/product/aws-pricing
+2021-05-06,AWS,Standard,Jobs Light Compute,0.07,http://web.archive.org/web/20210506133931id_/https://databricks.com/product/aws-pricing
+2021-05-06,AWS,Premium,Jobs Light Compute,0.10,http://web.archive.org/web/20210506133931id_/https://databricks.com/product/aws-pricing
+2021-05-06,AWS,Enterprise,Jobs Light Compute,0.13,http://web.archive.org/web/20210506133931id_/https://databricks.com/product/aws-pricing
+2021-05-06,AWS,Standard,Jobs Compute,0.10,http://web.archive.org/web/20210506133931id_/https://databricks.com/product/aws-pricing
+2021-05-06,AWS,Premium,Jobs Compute,0.15,http://web.archive.org/web/20210506133931id_/https://databricks.com/product/aws-pricing
+2021-05-06,AWS,Enterprise,Jobs Compute,0.20,http://web.archive.org/web/20210506133931id_/https://databricks.com/product/aws-pricing
+2021-05-06,AWS,Premium,SQL Compute (preview),0.15,http://web.archive.org/web/20210506133931id_/https://databricks.com/product/aws-pricing
+2021-05-06,AWS,Enterprise,SQL Compute (preview),0.15,http://web.archive.org/web/20210506133931id_/https://databricks.com/product/aws-pricing
+2021-05-06,AWS,Standard,All-Purpose Compute,0.40,http://web.archive.org/web/20210506133931id_/https://databricks.com/product/aws-pricing
+2021-05-06,AWS,Premium,All-Purpose Compute,0.55,http://web.archive.org/web/20210506133931id_/https://databricks.com/product/aws-pricing
+2021-05-06,AWS,Enterprise,All-Purpose Compute,0.65,http://web.archive.org/web/20210506133931id_/https://databricks.com/product/aws-pricing
+2022-05-23,AWS,Standard,Jobs Light Compute,0.07,http://web.archive.org/web/20220523200648id_/https://databricks.com/product/aws-pricing
+2022-05-23,AWS,Premium,Jobs Light Compute,0.10,http://web.archive.org/web/20220523200648id_/https://databricks.com/product/aws-pricing
+2022-05-23,AWS,Enterprise,Jobs Light Compute,0.13,http://web.archive.org/web/20220523200648id_/https://databricks.com/product/aws-pricing
+2022-05-23,AWS,Standard,Jobs Compute,0.10,http://web.archive.org/web/20220523200648id_/https://databricks.com/product/aws-pricing
+2022-05-23,AWS,Premium,Jobs Compute,0.15,http://web.archive.org/web/20220523200648id_/https://databricks.com/product/aws-pricing
+2022-05-23,AWS,Enterprise,Jobs Compute,0.20,http://web.archive.org/web/20220523200648id_/https://databricks.com/product/aws-pricing
+2022-05-23,AWS,Standard,DLT (Core-Advanced range low),0.20,http://web.archive.org/web/20220523200648id_/https://databricks.com/product/aws-pricing
+2022-05-23,AWS,Premium,DLT (Core-Advanced range low),0.20,http://web.archive.org/web/20220523200648id_/https://databricks.com/product/aws-pricing
+2022-05-23,AWS,Enterprise,DLT (Core-Advanced range low),0.20,http://web.archive.org/web/20220523200648id_/https://databricks.com/product/aws-pricing
+2022-05-23,AWS,Standard,DLT (Core-Advanced range high),0.36,http://web.archive.org/web/20220523200648id_/https://databricks.com/product/aws-pricing
+2022-05-23,AWS,Premium,DLT (Core-Advanced range high),0.36,http://web.archive.org/web/20220523200648id_/https://databricks.com/product/aws-pricing
+2022-05-23,AWS,Enterprise,DLT (Core-Advanced range high),0.36,http://web.archive.org/web/20220523200648id_/https://databricks.com/product/aws-pricing
+2022-05-23,AWS,Premium,SQL Compute,0.22,http://web.archive.org/web/20220523200648id_/https://databricks.com/product/aws-pricing
+2022-05-23,AWS,Enterprise,SQL Compute,0.22,http://web.archive.org/web/20220523200648id_/https://databricks.com/product/aws-pricing
+2022-05-23,AWS,Standard,All-Purpose Compute,0.40,http://web.archive.org/web/20220523200648id_/https://databricks.com/product/aws-pricing
+2022-05-23,AWS,Premium,All-Purpose Compute,0.55,http://web.archive.org/web/20220523200648id_/https://databricks.com/product/aws-pricing
+2022-05-23,AWS,Enterprise,All-Purpose Compute,0.65,http://web.archive.org/web/20220523200648id_/https://databricks.com/product/aws-pricing
+2022-05-23,AWS,Premium,Serverless SQL (preview; $0.55 promo until 2022-06-01),0.70,http://web.archive.org/web/20220523200648id_/https://databricks.com/product/aws-pricing
+2022-05-23,AWS,Enterprise,Serverless SQL (preview; $0.55 promo until 2022-06-01),0.70,http://web.archive.org/web/20220523200648id_/https://databricks.com/product/aws-pricing
+2022-12-03,AWS,Standard,Jobs Light Compute,0.07,http://web.archive.org/web/20221203144912id_/https://databricks.com/product/aws-pricing
+2022-12-03,AWS,Premium,Jobs Light Compute,0.10,http://web.archive.org/web/20221203144912id_/https://databricks.com/product/aws-pricing
+2022-12-03,AWS,Enterprise,Jobs Light Compute,0.13,http://web.archive.org/web/20221203144912id_/https://databricks.com/product/aws-pricing
+2022-12-03,AWS,Standard,Jobs Compute / Jobs Compute Photon,0.10,http://web.archive.org/web/20221203144912id_/https://databricks.com/product/aws-pricing
+2022-12-03,AWS,Premium,Jobs Compute / Jobs Compute Photon,0.15,http://web.archive.org/web/20221203144912id_/https://databricks.com/product/aws-pricing
+2022-12-03,AWS,Enterprise,Jobs Compute / Jobs Compute Photon,0.20,http://web.archive.org/web/20221203144912id_/https://databricks.com/product/aws-pricing
+2022-12-03,AWS,Standard,DLT (starting at),0.20,http://web.archive.org/web/20221203144912id_/https://databricks.com/product/aws-pricing
+2022-12-03,AWS,Premium,DLT (starting at),0.20,http://web.archive.org/web/20221203144912id_/https://databricks.com/product/aws-pricing
+2022-12-03,AWS,Enterprise,DLT (starting at),0.20,http://web.archive.org/web/20221203144912id_/https://databricks.com/product/aws-pricing
+2022-12-03,AWS,Premium,SQL Classic/Pro/Serverless (starting at),0.22,http://web.archive.org/web/20221203144912id_/https://databricks.com/product/aws-pricing
+2022-12-03,AWS,Enterprise,SQL Classic/Pro/Serverless (starting at),0.22,http://web.archive.org/web/20221203144912id_/https://databricks.com/product/aws-pricing
+2022-12-03,AWS,Standard,All-Purpose Compute / Photon,0.40,http://web.archive.org/web/20221203144912id_/https://databricks.com/product/aws-pricing
+2022-12-03,AWS,Premium,All-Purpose Compute / Photon,0.55,http://web.archive.org/web/20221203144912id_/https://databricks.com/product/aws-pricing
+2022-12-03,AWS,Enterprise,All-Purpose Compute / Photon,0.65,http://web.archive.org/web/20221203144912id_/https://databricks.com/product/aws-pricing
+2023-02-06,AWS,Standard,Jobs Light Compute,0.07,http://web.archive.org/web/20230206220359id_/https://databricks.com/product/aws-pricing
+2023-02-06,AWS,Premium,Jobs Light Compute,0.10,http://web.archive.org/web/20230206220359id_/https://databricks.com/product/aws-pricing
+2023-02-06,AWS,Enterprise,Jobs Light Compute,0.13,http://web.archive.org/web/20230206220359id_/https://databricks.com/product/aws-pricing
+2023-02-06,AWS,Standard,Jobs Compute / Jobs Compute Photon,0.10,http://web.archive.org/web/20230206220359id_/https://databricks.com/product/aws-pricing
+2023-02-06,AWS,Premium,Jobs Compute / Jobs Compute Photon,0.15,http://web.archive.org/web/20230206220359id_/https://databricks.com/product/aws-pricing
+2023-02-06,AWS,Enterprise,Jobs Compute / Jobs Compute Photon,0.20,http://web.archive.org/web/20230206220359id_/https://databricks.com/product/aws-pricing
+2023-02-06,AWS,Standard,DLT (starting at),0.20,http://web.archive.org/web/20230206220359id_/https://databricks.com/product/aws-pricing
+2023-02-06,AWS,Premium,DLT (starting at),0.20,http://web.archive.org/web/20230206220359id_/https://databricks.com/product/aws-pricing
+2023-02-06,AWS,Enterprise,DLT (starting at),0.20,http://web.archive.org/web/20230206220359id_/https://databricks.com/product/aws-pricing
+2023-02-06,AWS,Premium,SQL Classic/Pro/Serverless (starting at),0.22,http://web.archive.org/web/20230206220359id_/https://databricks.com/product/aws-pricing
+2023-02-06,AWS,Enterprise,SQL Classic/Pro/Serverless (starting at),0.22,http://web.archive.org/web/20230206220359id_/https://databricks.com/product/aws-pricing
+2023-02-06,AWS,Standard,All-Purpose Compute / Photon,0.40,http://web.archive.org/web/20230206220359id_/https://databricks.com/product/aws-pricing
+2023-02-06,AWS,Premium,All-Purpose Compute / Photon,0.55,http://web.archive.org/web/20230206220359id_/https://databricks.com/product/aws-pricing
+2023-02-06,AWS,Enterprise,All-Purpose Compute / Photon,0.65,http://web.archive.org/web/20230206220359id_/https://databricks.com/product/aws-pricing
+2020-04-22,Azure,Standard,Jobs Light Compute (Data Engineering Light),0.07,http://web.archive.org/web/20200422213243id_/https://databricks.com/product/azure-pricing
+2020-04-22,Azure,Premium,Jobs Light Compute (Data Engineering Light),0.22,http://web.archive.org/web/20200422213243id_/https://databricks.com/product/azure-pricing
+2020-04-22,Azure,Standard,Jobs Compute (Data Engineering),0.15,http://web.archive.org/web/20200422213243id_/https://databricks.com/product/azure-pricing
+2020-04-22,Azure,Premium,Jobs Compute (Data Engineering),0.30,http://web.archive.org/web/20200422213243id_/https://databricks.com/product/azure-pricing
+2020-04-22,Azure,Standard,All-Purpose Compute (Data Analytics),0.40,http://web.archive.org/web/20200422213243id_/https://databricks.com/product/azure-pricing
+2020-04-22,Azure,Premium,All-Purpose Compute (Data Analytics),0.55,http://web.archive.org/web/20200422213243id_/https://databricks.com/product/azure-pricing
+2022-04-10,Azure,Standard,Jobs Compute,0.15,http://web.archive.org/web/20220410153224id_/https://databricks.com/product/azure-pricing
+2022-04-10,Azure,Premium,Jobs Compute,0.30,http://web.archive.org/web/20220410153224id_/https://databricks.com/product/azure-pricing
+2022-04-10,Azure,Premium,DLT (range low),0.30,http://web.archive.org/web/20220410153224id_/https://databricks.com/product/azure-pricing
+2022-04-10,Azure,Premium,DLT (range high),0.54,http://web.archive.org/web/20220410153224id_/https://databricks.com/product/azure-pricing
+2022-04-10,Azure,Premium,SQL Compute,0.22,http://web.archive.org/web/20220410153224id_/https://databricks.com/product/azure-pricing
+2022-04-10,Azure,Standard,All-Purpose Compute,0.40,http://web.archive.org/web/20220410153224id_/https://databricks.com/product/azure-pricing
+2022-04-10,Azure,Premium,All-Purpose Compute,0.55,http://web.archive.org/web/20220410153224id_/https://databricks.com/product/azure-pricing
+2022-10-03,Azure,Standard,Jobs Compute,0.15,http://web.archive.org/web/20221003174506id_/https://databricks.com/product/azure-pricing
+2022-10-03,Azure,Premium,Jobs Compute,0.30,http://web.archive.org/web/20221003174506id_/https://databricks.com/product/azure-pricing
+2022-10-03,Azure,Premium,DLT (range low),0.30,http://web.archive.org/web/20221003174506id_/https://databricks.com/product/azure-pricing
+2022-10-03,Azure,Premium,DLT (range high),0.54,http://web.archive.org/web/20221003174506id_/https://databricks.com/product/azure-pricing
+2022-10-03,Azure,Premium,SQL Compute,0.22,http://web.archive.org/web/20221003174506id_/https://databricks.com/product/azure-pricing
+2022-10-03,Azure,Standard,All-Purpose Compute,0.40,http://web.archive.org/web/20221003174506id_/https://databricks.com/product/azure-pricing
+2022-10-03,Azure,Premium,All-Purpose Compute,0.55,http://web.archive.org/web/20221003174506id_/https://databricks.com/product/azure-pricing
+2022-10-03,Azure,Premium,Serverless SQL (preview),0.70,http://web.archive.org/web/20221003174506id_/https://databricks.com/product/azure-pricing
+2023-03-06,Azure,Standard,Jobs Compute / Jobs Compute Photon,0.15,http://web.archive.org/web/20230306205746id_/https://databricks.com/product/azure-pricing
+2023-03-06,Azure,Premium,Jobs Compute / Jobs Compute Photon,0.30,http://web.archive.org/web/20230306205746id_/https://databricks.com/product/azure-pricing
+2023-03-06,Azure,Premium,DLT (starting at),0.30,http://web.archive.org/web/20230306205746id_/https://databricks.com/product/azure-pricing
+2023-03-06,Azure,Premium,SQL Classic/Pro/Serverless (starting at),0.22,http://web.archive.org/web/20230306205746id_/https://databricks.com/product/azure-pricing
+2023-03-06,Azure,Standard,All-Purpose Compute / Photon,0.40,http://web.archive.org/web/20230306205746id_/https://databricks.com/product/azure-pricing
+2023-03-06,Azure,Premium,All-Purpose Compute / Photon,0.55,http://web.archive.org/web/20230306205746id_/https://databricks.com/product/azure-pricing
+2021-11-06,GCP,Standard,Jobs Compute,0.15,http://web.archive.org/web/20211106051449id_/https://databricks.com/product/gcp-pricing
+2021-11-06,GCP,Premium,Jobs Compute,0.22,http://web.archive.org/web/20211106051449id_/https://databricks.com/product/gcp-pricing
+2021-11-06,GCP,Standard,All-Purpose Compute,0.40,http://web.archive.org/web/20211106051449id_/https://databricks.com/product/gcp-pricing
+2021-11-06,GCP,Premium,All-Purpose Compute,0.55,http://web.archive.org/web/20211106051449id_/https://databricks.com/product/gcp-pricing
+2022-05-23,GCP,Standard,Jobs Compute,0.15,http://web.archive.org/web/20220523200652id_/https://databricks.com/product/gcp-pricing
+2022-05-23,GCP,Premium,Jobs Compute,0.22,http://web.archive.org/web/20220523200652id_/https://databricks.com/product/gcp-pricing
+2022-05-23,GCP,Premium,SQL Compute (preview),0.22,http://web.archive.org/web/20220523200652id_/https://databricks.com/product/gcp-pricing
+2022-05-23,GCP,Standard,DLT Advanced Compute,0.40,http://web.archive.org/web/20220523200652id_/https://databricks.com/product/gcp-pricing
+2022-05-23,GCP,Premium,DLT Advanced Compute,0.40,http://web.archive.org/web/20220523200652id_/https://databricks.com/product/gcp-pricing
+2022-05-23,GCP,Standard,All-Purpose Compute,0.40,http://web.archive.org/web/20220523200652id_/https://databricks.com/product/gcp-pricing
+2022-05-23,GCP,Premium,All-Purpose Compute,0.55,http://web.archive.org/web/20220523200652id_/https://databricks.com/product/gcp-pricing
+2022-11-27,GCP,Standard,Jobs Compute,0.15,http://web.archive.org/web/20221127122510id_/https://databricks.com/product/gcp-pricing
+2022-11-27,GCP,Premium,Jobs Compute,0.22,http://web.archive.org/web/20221127122510id_/https://databricks.com/product/gcp-pricing
+2022-11-27,GCP,Premium,SQL Compute (preview),0.22,http://web.archive.org/web/20221127122510id_/https://databricks.com/product/gcp-pricing
+2022-11-27,GCP,Standard,DLT Advanced Compute,0.40,http://web.archive.org/web/20221127122510id_/https://databricks.com/product/gcp-pricing
+2022-11-27,GCP,Premium,DLT Advanced Compute,0.40,http://web.archive.org/web/20221127122510id_/https://databricks.com/product/gcp-pricing
+2022-11-27,GCP,Standard,All-Purpose Compute,0.40,http://web.archive.org/web/20221127122510id_/https://databricks.com/product/gcp-pricing
+2022-11-27,GCP,Premium,All-Purpose Compute,0.55,http://web.archive.org/web/20221127122510id_/https://databricks.com/product/gcp-pricing
+2024-07-16,AWS,Standard,Jobs Compute,0.10,http://web.archive.org/web/20240716210727id_/https://www.databricks.com/en-website-assets/data/pricing/AWS.json
+2024-07-16,AWS,Standard,Jobs Compute Photon,0.10,http://web.archive.org/web/20240716210727id_/https://www.databricks.com/en-website-assets/data/pricing/AWS.json
+2024-07-16,AWS,Standard,All-Purpose Compute,0.40,http://web.archive.org/web/20240716210727id_/https://www.databricks.com/en-website-assets/data/pricing/AWS.json
+2024-07-16,AWS,Standard,All-Purpose Compute Photon,0.40,http://web.archive.org/web/20240716210727id_/https://www.databricks.com/en-website-assets/data/pricing/AWS.json
+2024-07-16,AWS,Standard,DLT Core,0.20,http://web.archive.org/web/20240716210727id_/https://www.databricks.com/en-website-assets/data/pricing/AWS.json
+2024-07-16,AWS,Standard,DLT Pro,0.25,http://web.archive.org/web/20240716210727id_/https://www.databricks.com/en-website-assets/data/pricing/AWS.json
+2024-07-16,AWS,Standard,DLT Advanced,0.36,http://web.archive.org/web/20240716210727id_/https://www.databricks.com/en-website-assets/data/pricing/AWS.json
+2024-07-25,Azure,Standard,Jobs Compute / Jobs Compute Photon,0.15,http://web.archive.org/web/20240725130024id_/https://www.databricks.com/en-website-assets/data/pricing/cards.json
+2024-07-25,Azure,Standard,All-Purpose Compute / Photon,0.40,http://web.archive.org/web/20240725130024id_/https://www.databricks.com/en-website-assets/data/pricing/cards.json
+2024-07-25,AWS,Premium,Jobs Compute / Jobs Compute Photon,0.15,http://web.archive.org/web/20240725130024id_/https://www.databricks.com/en-website-assets/data/pricing/cards.json
+2024-07-25,AWS,Premium,Jobs Serverless,0.35,http://web.archive.org/web/20240725130024id_/https://www.databricks.com/en-website-assets/data/pricing/cards.json
+2024-07-25,AWS,Premium,All-Purpose Compute / Photon,0.55,http://web.archive.org/web/20240725130024id_/https://www.databricks.com/en-website-assets/data/pricing/cards.json
+2024-07-25,AWS,Premium,Serverless (interactive/notebooks),0.75,http://web.archive.org/web/20240725130024id_/https://www.databricks.com/en-website-assets/data/pricing/cards.json
+2024-07-25,AWS,Premium,SQL Classic,0.22,http://web.archive.org/web/20240725130024id_/https://www.databricks.com/en-website-assets/data/pricing/cards.json
+2024-07-25,AWS,Premium,SQL Pro,0.55,http://web.archive.org/web/20240725130024id_/https://www.databricks.com/en-website-assets/data/pricing/cards.json
+2024-07-25,AWS,Premium,SQL Serverless,0.70,http://web.archive.org/web/20240725130024id_/https://www.databricks.com/en-website-assets/data/pricing/cards.json
+2024-07-25,AWS,Premium,DLT Core,0.20,http://web.archive.org/web/20240725130024id_/https://www.databricks.com/en-website-assets/data/pricing/cards.json
+2024-07-25,AWS,Premium,DLT Pro,0.25,http://web.archive.org/web/20240725130024id_/https://www.databricks.com/en-website-assets/data/pricing/cards.json
+2024-07-25,AWS,Premium,DLT Advanced,0.36,http://web.archive.org/web/20240725130024id_/https://www.databricks.com/en-website-assets/data/pricing/cards.json
+2024-07-25,AWS,Premium,DLT/Lakeflow Pipelines Serverless,0.35,http://web.archive.org/web/20240725130024id_/https://www.databricks.com/en-website-assets/data/pricing/cards.json
+2024-07-25,AWS,Premium,Model Serving (Serverless Real-Time Inference),0.070,http://web.archive.org/web/20240725130024id_/https://www.databricks.com/en-website-assets/data/pricing/cards.json
+2024-07-25,Azure,Premium,Jobs Compute / Jobs Compute Photon,0.30,http://web.archive.org/web/20240725130024id_/https://www.databricks.com/en-website-assets/data/pricing/cards.json
+2024-07-25,Azure,Premium,Jobs Serverless,0.45,http://web.archive.org/web/20240725130024id_/https://www.databricks.com/en-website-assets/data/pricing/cards.json
+2024-07-25,Azure,Premium,All-Purpose Compute / Photon,0.55,http://web.archive.org/web/20240725130024id_/https://www.databricks.com/en-website-assets/data/pricing/cards.json
+2024-07-25,Azure,Premium,Serverless (interactive/notebooks),0.95,http://web.archive.org/web/20240725130024id_/https://www.databricks.com/en-website-assets/data/pricing/cards.json
+2024-07-25,Azure,Premium,SQL Classic,0.22,http://web.archive.org/web/20240725130024id_/https://www.databricks.com/en-website-assets/data/pricing/cards.json
+2024-07-25,Azure,Premium,SQL Pro,0.55,http://web.archive.org/web/20240725130024id_/https://www.databricks.com/en-website-assets/data/pricing/cards.json
+2024-07-25,Azure,Premium,SQL Serverless,0.70,http://web.archive.org/web/20240725130024id_/https://www.databricks.com/en-website-assets/data/pricing/cards.json
+2024-07-25,Azure,Premium,DLT Core,0.30,http://web.archive.org/web/20240725130024id_/https://www.databricks.com/en-website-assets/data/pricing/cards.json
+2024-07-25,Azure,Premium,DLT Pro,0.38,http://web.archive.org/web/20240725130024id_/https://www.databricks.com/en-website-assets/data/pricing/cards.json
+2024-07-25,Azure,Premium,DLT Advanced,0.54,http://web.archive.org/web/20240725130024id_/https://www.databricks.com/en-website-assets/data/pricing/cards.json
+2024-07-25,Azure,Premium,DLT/Lakeflow Pipelines Serverless,0.45,http://web.archive.org/web/20240725130024id_/https://www.databricks.com/en-website-assets/data/pricing/cards.json
+2024-07-25,Azure,Premium,Model Serving (Serverless Real-Time Inference),0.07,http://web.archive.org/web/20240725130024id_/https://www.databricks.com/en-website-assets/data/pricing/cards.json
+2024-07-25,GCP,Premium,Jobs Compute / Jobs Compute Photon,0.15,http://web.archive.org/web/20240725130024id_/https://www.databricks.com/en-website-assets/data/pricing/cards.json
+2024-07-25,GCP,Premium,All-Purpose Compute / Photon,0.55,http://web.archive.org/web/20240725130024id_/https://www.databricks.com/en-website-assets/data/pricing/cards.json
+2024-07-25,GCP,Premium,SQL Classic,0.22,http://web.archive.org/web/20240725130024id_/https://www.databricks.com/en-website-assets/data/pricing/cards.json
+2024-07-25,GCP,Premium,SQL Pro,0.55,http://web.archive.org/web/20240725130024id_/https://www.databricks.com/en-website-assets/data/pricing/cards.json
+2024-07-25,GCP,Premium,SQL Serverless,0.70,http://web.archive.org/web/20240725130024id_/https://www.databricks.com/en-website-assets/data/pricing/cards.json
+2024-07-25,GCP,Premium,DLT Core,0.20,http://web.archive.org/web/20240725130024id_/https://www.databricks.com/en-website-assets/data/pricing/cards.json
+2024-07-25,GCP,Premium,DLT Pro,0.25,http://web.archive.org/web/20240725130024id_/https://www.databricks.com/en-website-assets/data/pricing/cards.json
+2024-07-25,GCP,Premium,DLT Advanced,0.36,http://web.archive.org/web/20240725130024id_/https://www.databricks.com/en-website-assets/data/pricing/cards.json
+2024-07-25,GCP,Premium,Model Serving (Serverless Real-Time Inference),0.07,http://web.archive.org/web/20240725130024id_/https://www.databricks.com/en-website-assets/data/pricing/cards.json
+2024-07-25,AWS,Enterprise,Jobs Compute / Jobs Compute Photon,0.20,http://web.archive.org/web/20240725130024id_/https://www.databricks.com/en-website-assets/data/pricing/cards.json
+2024-07-25,AWS,Enterprise,Jobs Serverless,0.45,http://web.archive.org/web/20240725130024id_/https://www.databricks.com/en-website-assets/data/pricing/cards.json
+2024-07-25,AWS,Enterprise,All-Purpose Compute / Photon,0.65,http://web.archive.org/web/20240725130024id_/https://www.databricks.com/en-website-assets/data/pricing/cards.json
+2024-07-25,AWS,Enterprise,Serverless (interactive/notebooks),0.95,http://web.archive.org/web/20240725130024id_/https://www.databricks.com/en-website-assets/data/pricing/cards.json
+2024-07-25,AWS,Enterprise,SQL Classic,0.22,http://web.archive.org/web/20240725130024id_/https://www.databricks.com/en-website-assets/data/pricing/cards.json
+2024-07-25,AWS,Enterprise,SQL Pro,0.55,http://web.archive.org/web/20240725130024id_/https://www.databricks.com/en-website-assets/data/pricing/cards.json
+2024-07-25,AWS,Enterprise,SQL Serverless,0.70,http://web.archive.org/web/20240725130024id_/https://www.databricks.com/en-website-assets/data/pricing/cards.json
+2024-07-25,AWS,Enterprise,DLT Core,0.20,http://web.archive.org/web/20240725130024id_/https://www.databricks.com/en-website-assets/data/pricing/cards.json
+2024-07-25,AWS,Enterprise,DLT Pro,0.25,http://web.archive.org/web/20240725130024id_/https://www.databricks.com/en-website-assets/data/pricing/cards.json
+2024-07-25,AWS,Enterprise,DLT Advanced,0.36,http://web.archive.org/web/20240725130024id_/https://www.databricks.com/en-website-assets/data/pricing/cards.json
+2024-07-25,AWS,Enterprise,DLT/Lakeflow Pipelines Serverless,0.45,http://web.archive.org/web/20240725130024id_/https://www.databricks.com/en-website-assets/data/pricing/cards.json
+2024-07-25,AWS,Enterprise,Model Serving (Serverless Real-Time Inference),0.07,http://web.archive.org/web/20240725130024id_/https://www.databricks.com/en-website-assets/data/pricing/cards.json
+2024-10-06,Azure,Standard,Jobs Compute / Jobs Compute Photon,0.15,http://web.archive.org/web/20241006142520id_/https://www.databricks.com/en-website-assets/data/pricing/cards.json
+2024-10-06,Azure,Standard,All-Purpose Compute / Photon,0.40,http://web.archive.org/web/20241006142520id_/https://www.databricks.com/en-website-assets/data/pricing/cards.json
+2024-10-06,AWS,Premium,Jobs Compute / Jobs Compute Photon,0.15,http://web.archive.org/web/20241006142520id_/https://www.databricks.com/en-website-assets/data/pricing/cards.json
+2024-10-06,AWS,Premium,Jobs Serverless,0.35,http://web.archive.org/web/20241006142520id_/https://www.databricks.com/en-website-assets/data/pricing/cards.json
+2024-10-06,AWS,Premium,All-Purpose Compute / Photon,0.55,http://web.archive.org/web/20241006142520id_/https://www.databricks.com/en-website-assets/data/pricing/cards.json
+2024-10-06,AWS,Premium,Serverless (interactive/notebooks),0.75,http://web.archive.org/web/20241006142520id_/https://www.databricks.com/en-website-assets/data/pricing/cards.json
+2024-10-06,AWS,Premium,SQL Classic,0.22,http://web.archive.org/web/20241006142520id_/https://www.databricks.com/en-website-assets/data/pricing/cards.json
+2024-10-06,AWS,Premium,SQL Pro,0.55,http://web.archive.org/web/20241006142520id_/https://www.databricks.com/en-website-assets/data/pricing/cards.json
+2024-10-06,AWS,Premium,SQL Serverless,0.70,http://web.archive.org/web/20241006142520id_/https://www.databricks.com/en-website-assets/data/pricing/cards.json
+2024-10-06,AWS,Premium,DLT Core,0.20,http://web.archive.org/web/20241006142520id_/https://www.databricks.com/en-website-assets/data/pricing/cards.json
+2024-10-06,AWS,Premium,DLT Pro,0.25,http://web.archive.org/web/20241006142520id_/https://www.databricks.com/en-website-assets/data/pricing/cards.json
+2024-10-06,AWS,Premium,DLT Advanced,0.36,http://web.archive.org/web/20241006142520id_/https://www.databricks.com/en-website-assets/data/pricing/cards.json
+2024-10-06,AWS,Premium,DLT/Lakeflow Pipelines Serverless,0.35,http://web.archive.org/web/20241006142520id_/https://www.databricks.com/en-website-assets/data/pricing/cards.json
+2024-10-06,AWS,Premium,Model Serving (Serverless Real-Time Inference),0.070,http://web.archive.org/web/20241006142520id_/https://www.databricks.com/en-website-assets/data/pricing/cards.json
+2024-10-06,Azure,Premium,Jobs Compute / Jobs Compute Photon,0.30,http://web.archive.org/web/20241006142520id_/https://www.databricks.com/en-website-assets/data/pricing/cards.json
+2024-10-06,Azure,Premium,Jobs Serverless,0.45,http://web.archive.org/web/20241006142520id_/https://www.databricks.com/en-website-assets/data/pricing/cards.json
+2024-10-06,Azure,Premium,All-Purpose Compute / Photon,0.55,http://web.archive.org/web/20241006142520id_/https://www.databricks.com/en-website-assets/data/pricing/cards.json
+2024-10-06,Azure,Premium,Serverless (interactive/notebooks),0.95,http://web.archive.org/web/20241006142520id_/https://www.databricks.com/en-website-assets/data/pricing/cards.json
+2024-10-06,Azure,Premium,SQL Classic,0.22,http://web.archive.org/web/20241006142520id_/https://www.databricks.com/en-website-assets/data/pricing/cards.json
+2024-10-06,Azure,Premium,SQL Pro,0.55,http://web.archive.org/web/20241006142520id_/https://www.databricks.com/en-website-assets/data/pricing/cards.json
+2024-10-06,Azure,Premium,SQL Serverless,0.70,http://web.archive.org/web/20241006142520id_/https://www.databricks.com/en-website-assets/data/pricing/cards.json
+2024-10-06,Azure,Premium,DLT Core,0.30,http://web.archive.org/web/20241006142520id_/https://www.databricks.com/en-website-assets/data/pricing/cards.json
+2024-10-06,Azure,Premium,DLT Pro,0.38,http://web.archive.org/web/20241006142520id_/https://www.databricks.com/en-website-assets/data/pricing/cards.json
+2024-10-06,Azure,Premium,DLT Advanced,0.54,http://web.archive.org/web/20241006142520id_/https://www.databricks.com/en-website-assets/data/pricing/cards.json
+2024-10-06,Azure,Premium,DLT/Lakeflow Pipelines Serverless,0.45,http://web.archive.org/web/20241006142520id_/https://www.databricks.com/en-website-assets/data/pricing/cards.json
+2024-10-06,Azure,Premium,Model Serving (Serverless Real-Time Inference),0.07,http://web.archive.org/web/20241006142520id_/https://www.databricks.com/en-website-assets/data/pricing/cards.json
+2024-10-06,GCP,Premium,Jobs Compute / Jobs Compute Photon,0.15,http://web.archive.org/web/20241006142520id_/https://www.databricks.com/en-website-assets/data/pricing/cards.json
+2024-10-06,GCP,Premium,All-Purpose Compute / Photon,0.55,http://web.archive.org/web/20241006142520id_/https://www.databricks.com/en-website-assets/data/pricing/cards.json
+2024-10-06,GCP,Premium,SQL Classic,0.22,http://web.archive.org/web/20241006142520id_/https://www.databricks.com/en-website-assets/data/pricing/cards.json
+2024-10-06,GCP,Premium,SQL Pro,0.55,http://web.archive.org/web/20241006142520id_/https://www.databricks.com/en-website-assets/data/pricing/cards.json
+2024-10-06,GCP,Premium,SQL Serverless,0.70,http://web.archive.org/web/20241006142520id_/https://www.databricks.com/en-website-assets/data/pricing/cards.json
+2024-10-06,GCP,Premium,DLT Core,0.20,http://web.archive.org/web/20241006142520id_/https://www.databricks.com/en-website-assets/data/pricing/cards.json
+2024-10-06,GCP,Premium,DLT Pro,0.25,http://web.archive.org/web/20241006142520id_/https://www.databricks.com/en-website-assets/data/pricing/cards.json
+2024-10-06,GCP,Premium,DLT Advanced,0.36,http://web.archive.org/web/20241006142520id_/https://www.databricks.com/en-website-assets/data/pricing/cards.json
+2024-10-06,GCP,Premium,Model Serving (Serverless Real-Time Inference),0.07,http://web.archive.org/web/20241006142520id_/https://www.databricks.com/en-website-assets/data/pricing/cards.json
+2024-10-06,AWS,Enterprise,Jobs Compute / Jobs Compute Photon,0.20,http://web.archive.org/web/20241006142520id_/https://www.databricks.com/en-website-assets/data/pricing/cards.json
+2024-10-06,AWS,Enterprise,Jobs Serverless,0.45,http://web.archive.org/web/20241006142520id_/https://www.databricks.com/en-website-assets/data/pricing/cards.json
+2024-10-06,AWS,Enterprise,All-Purpose Compute / Photon,0.65,http://web.archive.org/web/20241006142520id_/https://www.databricks.com/en-website-assets/data/pricing/cards.json
+2024-10-06,AWS,Enterprise,Serverless (interactive/notebooks),0.95,http://web.archive.org/web/20241006142520id_/https://www.databricks.com/en-website-assets/data/pricing/cards.json
+2024-10-06,AWS,Enterprise,SQL Classic,0.22,http://web.archive.org/web/20241006142520id_/https://www.databricks.com/en-website-assets/data/pricing/cards.json
+2024-10-06,AWS,Enterprise,SQL Pro,0.55,http://web.archive.org/web/20241006142520id_/https://www.databricks.com/en-website-assets/data/pricing/cards.json
+2024-10-06,AWS,Enterprise,SQL Serverless,0.70,http://web.archive.org/web/20241006142520id_/https://www.databricks.com/en-website-assets/data/pricing/cards.json
+2024-10-06,AWS,Enterprise,DLT Core,0.20,http://web.archive.org/web/20241006142520id_/https://www.databricks.com/en-website-assets/data/pricing/cards.json
+2024-10-06,AWS,Enterprise,DLT Pro,0.25,http://web.archive.org/web/20241006142520id_/https://www.databricks.com/en-website-assets/data/pricing/cards.json
+2024-10-06,AWS,Enterprise,DLT Advanced,0.36,http://web.archive.org/web/20241006142520id_/https://www.databricks.com/en-website-assets/data/pricing/cards.json
+2024-10-06,AWS,Enterprise,DLT/Lakeflow Pipelines Serverless,0.45,http://web.archive.org/web/20241006142520id_/https://www.databricks.com/en-website-assets/data/pricing/cards.json
+2024-10-06,AWS,Enterprise,Model Serving (Serverless Real-Time Inference),0.07,http://web.archive.org/web/20241006142520id_/https://www.databricks.com/en-website-assets/data/pricing/cards.json
+2024-11-14,Azure,Standard,Jobs Compute / Jobs Compute Photon,0.15,http://web.archive.org/web/20241114162534id_/https://www.databricks.com/en-website-assets/data/pricing/cards.json
+2024-11-14,Azure,Standard,All-Purpose Compute / Photon,0.40,http://web.archive.org/web/20241114162534id_/https://www.databricks.com/en-website-assets/data/pricing/cards.json
+2024-11-14,AWS,Premium,Jobs Compute / Jobs Compute Photon,0.15,http://web.archive.org/web/20241114162534id_/https://www.databricks.com/en-website-assets/data/pricing/cards.json
+2024-11-14,AWS,Premium,Jobs Serverless,0.35,http://web.archive.org/web/20241114162534id_/https://www.databricks.com/en-website-assets/data/pricing/cards.json
+2024-11-14,AWS,Premium,All-Purpose Compute / Photon,0.55,http://web.archive.org/web/20241114162534id_/https://www.databricks.com/en-website-assets/data/pricing/cards.json
+2024-11-14,AWS,Premium,Serverless (interactive/notebooks),0.75,http://web.archive.org/web/20241114162534id_/https://www.databricks.com/en-website-assets/data/pricing/cards.json
+2024-11-14,AWS,Premium,SQL Classic,0.22,http://web.archive.org/web/20241114162534id_/https://www.databricks.com/en-website-assets/data/pricing/cards.json
+2024-11-14,AWS,Premium,SQL Pro,0.55,http://web.archive.org/web/20241114162534id_/https://www.databricks.com/en-website-assets/data/pricing/cards.json
+2024-11-14,AWS,Premium,SQL Serverless,0.70,http://web.archive.org/web/20241114162534id_/https://www.databricks.com/en-website-assets/data/pricing/cards.json
+2024-11-14,AWS,Premium,DLT Core,0.20,http://web.archive.org/web/20241114162534id_/https://www.databricks.com/en-website-assets/data/pricing/cards.json
+2024-11-14,AWS,Premium,DLT Pro,0.25,http://web.archive.org/web/20241114162534id_/https://www.databricks.com/en-website-assets/data/pricing/cards.json
+2024-11-14,AWS,Premium,DLT Advanced,0.36,http://web.archive.org/web/20241114162534id_/https://www.databricks.com/en-website-assets/data/pricing/cards.json
+2024-11-14,AWS,Premium,DLT/Lakeflow Pipelines Serverless,0.35,http://web.archive.org/web/20241114162534id_/https://www.databricks.com/en-website-assets/data/pricing/cards.json
+2024-11-14,AWS,Premium,Model Serving (Serverless Real-Time Inference),0.070,http://web.archive.org/web/20241114162534id_/https://www.databricks.com/en-website-assets/data/pricing/cards.json
+2024-11-14,AWS,Premium,Databricks Apps (App Capacity),0.375,http://web.archive.org/web/20241114162534id_/https://www.databricks.com/en-website-assets/data/pricing/cards.json
+2024-11-14,Azure,Premium,Jobs Compute / Jobs Compute Photon,0.30,http://web.archive.org/web/20241114162534id_/https://www.databricks.com/en-website-assets/data/pricing/cards.json
+2024-11-14,Azure,Premium,Jobs Serverless,0.45,http://web.archive.org/web/20241114162534id_/https://www.databricks.com/en-website-assets/data/pricing/cards.json
+2024-11-14,Azure,Premium,All-Purpose Compute / Photon,0.55,http://web.archive.org/web/20241114162534id_/https://www.databricks.com/en-website-assets/data/pricing/cards.json
+2024-11-14,Azure,Premium,Serverless (interactive/notebooks),0.95,http://web.archive.org/web/20241114162534id_/https://www.databricks.com/en-website-assets/data/pricing/cards.json
+2024-11-14,Azure,Premium,SQL Classic,0.22,http://web.archive.org/web/20241114162534id_/https://www.databricks.com/en-website-assets/data/pricing/cards.json
+2024-11-14,Azure,Premium,SQL Pro,0.55,http://web.archive.org/web/20241114162534id_/https://www.databricks.com/en-website-assets/data/pricing/cards.json
+2024-11-14,Azure,Premium,SQL Serverless,0.70,http://web.archive.org/web/20241114162534id_/https://www.databricks.com/en-website-assets/data/pricing/cards.json
+2024-11-14,Azure,Premium,DLT Core,0.30,http://web.archive.org/web/20241114162534id_/https://www.databricks.com/en-website-assets/data/pricing/cards.json
+2024-11-14,Azure,Premium,DLT Pro,0.38,http://web.archive.org/web/20241114162534id_/https://www.databricks.com/en-website-assets/data/pricing/cards.json
+2024-11-14,Azure,Premium,DLT Advanced,0.54,http://web.archive.org/web/20241114162534id_/https://www.databricks.com/en-website-assets/data/pricing/cards.json
+2024-11-14,Azure,Premium,DLT/Lakeflow Pipelines Serverless,0.45,http://web.archive.org/web/20241114162534id_/https://www.databricks.com/en-website-assets/data/pricing/cards.json
+2024-11-14,Azure,Premium,Model Serving (Serverless Real-Time Inference),0.070,http://web.archive.org/web/20241114162534id_/https://www.databricks.com/en-website-assets/data/pricing/cards.json
+2024-11-14,Azure,Premium,Databricks Apps (App Capacity),0.475,http://web.archive.org/web/20241114162534id_/https://www.databricks.com/en-website-assets/data/pricing/cards.json
+2024-11-14,GCP,Premium,Jobs Compute / Jobs Compute Photon,0.15,http://web.archive.org/web/20241114162534id_/https://www.databricks.com/en-website-assets/data/pricing/cards.json
+2024-11-14,GCP,Premium,Jobs Serverless,0.35,http://web.archive.org/web/20241114162534id_/https://www.databricks.com/en-website-assets/data/pricing/cards.json
+2024-11-14,GCP,Premium,All-Purpose Compute / Photon,0.55,http://web.archive.org/web/20241114162534id_/https://www.databricks.com/en-website-assets/data/pricing/cards.json
+2024-11-14,GCP,Premium,Serverless (interactive/notebooks),0.75,http://web.archive.org/web/20241114162534id_/https://www.databricks.com/en-website-assets/data/pricing/cards.json
+2024-11-14,GCP,Premium,SQL Classic,0.22,http://web.archive.org/web/20241114162534id_/https://www.databricks.com/en-website-assets/data/pricing/cards.json
+2024-11-14,GCP,Premium,SQL Pro,0.55,http://web.archive.org/web/20241114162534id_/https://www.databricks.com/en-website-assets/data/pricing/cards.json
+2024-11-14,GCP,Premium,SQL Serverless,0.70,http://web.archive.org/web/20241114162534id_/https://www.databricks.com/en-website-assets/data/pricing/cards.json
+2024-11-14,GCP,Premium,DLT Core,0.20,http://web.archive.org/web/20241114162534id_/https://www.databricks.com/en-website-assets/data/pricing/cards.json
+2024-11-14,GCP,Premium,DLT Pro,0.25,http://web.archive.org/web/20241114162534id_/https://www.databricks.com/en-website-assets/data/pricing/cards.json
+2024-11-14,GCP,Premium,DLT Advanced,0.36,http://web.archive.org/web/20241114162534id_/https://www.databricks.com/en-website-assets/data/pricing/cards.json
+2024-11-14,GCP,Premium,DLT/Lakeflow Pipelines Serverless,0.35,http://web.archive.org/web/20241114162534id_/https://www.databricks.com/en-website-assets/data/pricing/cards.json
+2024-11-14,GCP,Premium,Model Serving (Serverless Real-Time Inference),0.070,http://web.archive.org/web/20241114162534id_/https://www.databricks.com/en-website-assets/data/pricing/cards.json
+2024-11-14,GCP,Premium,Databricks Apps (App Capacity),0.375,http://web.archive.org/web/20241114162534id_/https://www.databricks.com/en-website-assets/data/pricing/cards.json
+2024-11-14,AWS,Enterprise,Jobs Compute / Jobs Compute Photon,0.20,http://web.archive.org/web/20241114162534id_/https://www.databricks.com/en-website-assets/data/pricing/cards.json
+2024-11-14,AWS,Enterprise,Jobs Serverless,0.45,http://web.archive.org/web/20241114162534id_/https://www.databricks.com/en-website-assets/data/pricing/cards.json
+2024-11-14,AWS,Enterprise,All-Purpose Compute / Photon,0.65,http://web.archive.org/web/20241114162534id_/https://www.databricks.com/en-website-assets/data/pricing/cards.json
+2024-11-14,AWS,Enterprise,Serverless (interactive/notebooks),0.95,http://web.archive.org/web/20241114162534id_/https://www.databricks.com/en-website-assets/data/pricing/cards.json
+2024-11-14,AWS,Enterprise,SQL Classic,0.22,http://web.archive.org/web/20241114162534id_/https://www.databricks.com/en-website-assets/data/pricing/cards.json
+2024-11-14,AWS,Enterprise,SQL Pro,0.55,http://web.archive.org/web/20241114162534id_/https://www.databricks.com/en-website-assets/data/pricing/cards.json
+2024-11-14,AWS,Enterprise,SQL Serverless,0.70,http://web.archive.org/web/20241114162534id_/https://www.databricks.com/en-website-assets/data/pricing/cards.json
+2024-11-14,AWS,Enterprise,DLT Core,0.20,http://web.archive.org/web/20241114162534id_/https://www.databricks.com/en-website-assets/data/pricing/cards.json
+2024-11-14,AWS,Enterprise,DLT Pro,0.25,http://web.archive.org/web/20241114162534id_/https://www.databricks.com/en-website-assets/data/pricing/cards.json
+2024-11-14,AWS,Enterprise,DLT Advanced,0.36,http://web.archive.org/web/20241114162534id_/https://www.databricks.com/en-website-assets/data/pricing/cards.json
+2024-11-14,AWS,Enterprise,DLT/Lakeflow Pipelines Serverless,0.45,http://web.archive.org/web/20241114162534id_/https://www.databricks.com/en-website-assets/data/pricing/cards.json
+2024-11-14,AWS,Enterprise,Model Serving (Serverless Real-Time Inference),0.070,http://web.archive.org/web/20241114162534id_/https://www.databricks.com/en-website-assets/data/pricing/cards.json
+2024-11-14,AWS,Enterprise,Databricks Apps (App Capacity),0.475,http://web.archive.org/web/20241114162534id_/https://www.databricks.com/en-website-assets/data/pricing/cards.json
+2025-01-28,Azure,Standard,Jobs Compute / Jobs Compute Photon,0.15,http://web.archive.org/web/20250128110401id_/https://www.databricks.com/en-website-assets/data/pricing/cards.json
+2025-01-28,Azure,Standard,All-Purpose Compute / Photon,0.40,http://web.archive.org/web/20250128110401id_/https://www.databricks.com/en-website-assets/data/pricing/cards.json
+2025-01-28,AWS,Premium,Jobs Compute / Jobs Compute Photon,0.15,http://web.archive.org/web/20250128110401id_/https://www.databricks.com/en-website-assets/data/pricing/cards.json
+2025-01-28,AWS,Premium,Jobs Serverless,0.35,http://web.archive.org/web/20250128110401id_/https://www.databricks.com/en-website-assets/data/pricing/cards.json
+2025-01-28,AWS,Premium,All-Purpose Compute / Photon,0.55,http://web.archive.org/web/20250128110401id_/https://www.databricks.com/en-website-assets/data/pricing/cards.json
+2025-01-28,AWS,Premium,Serverless (interactive/notebooks),0.75,http://web.archive.org/web/20250128110401id_/https://www.databricks.com/en-website-assets/data/pricing/cards.json
+2025-01-28,AWS,Premium,SQL Classic,0.22,http://web.archive.org/web/20250128110401id_/https://www.databricks.com/en-website-assets/data/pricing/cards.json
+2025-01-28,AWS,Premium,SQL Pro,0.55,http://web.archive.org/web/20250128110401id_/https://www.databricks.com/en-website-assets/data/pricing/cards.json
+2025-01-28,AWS,Premium,SQL Serverless,0.70,http://web.archive.org/web/20250128110401id_/https://www.databricks.com/en-website-assets/data/pricing/cards.json
+2025-01-28,AWS,Premium,DLT Core,0.20,http://web.archive.org/web/20250128110401id_/https://www.databricks.com/en-website-assets/data/pricing/cards.json
+2025-01-28,AWS,Premium,DLT Pro,0.25,http://web.archive.org/web/20250128110401id_/https://www.databricks.com/en-website-assets/data/pricing/cards.json
+2025-01-28,AWS,Premium,DLT Advanced,0.36,http://web.archive.org/web/20250128110401id_/https://www.databricks.com/en-website-assets/data/pricing/cards.json
+2025-01-28,AWS,Premium,DLT/Lakeflow Pipelines Serverless,0.35,http://web.archive.org/web/20250128110401id_/https://www.databricks.com/en-website-assets/data/pricing/cards.json
+2025-01-28,AWS,Premium,Model Serving (Serverless Real-Time Inference),0.070,http://web.archive.org/web/20250128110401id_/https://www.databricks.com/en-website-assets/data/pricing/cards.json
+2025-01-28,AWS,Premium,Databricks Apps (App Capacity),0.375,http://web.archive.org/web/20250128110401id_/https://www.databricks.com/en-website-assets/data/pricing/cards.json
+2025-01-28,Azure,Premium,Jobs Compute / Jobs Compute Photon,0.30,http://web.archive.org/web/20250128110401id_/https://www.databricks.com/en-website-assets/data/pricing/cards.json
+2025-01-28,Azure,Premium,Jobs Serverless,0.45,http://web.archive.org/web/20250128110401id_/https://www.databricks.com/en-website-assets/data/pricing/cards.json
+2025-01-28,Azure,Premium,All-Purpose Compute / Photon,0.55,http://web.archive.org/web/20250128110401id_/https://www.databricks.com/en-website-assets/data/pricing/cards.json
+2025-01-28,Azure,Premium,Serverless (interactive/notebooks),0.95,http://web.archive.org/web/20250128110401id_/https://www.databricks.com/en-website-assets/data/pricing/cards.json
+2025-01-28,Azure,Premium,SQL Classic,0.22,http://web.archive.org/web/20250128110401id_/https://www.databricks.com/en-website-assets/data/pricing/cards.json
+2025-01-28,Azure,Premium,SQL Pro,0.55,http://web.archive.org/web/20250128110401id_/https://www.databricks.com/en-website-assets/data/pricing/cards.json
+2025-01-28,Azure,Premium,SQL Serverless,0.70,http://web.archive.org/web/20250128110401id_/https://www.databricks.com/en-website-assets/data/pricing/cards.json
+2025-01-28,Azure,Premium,DLT Core,0.30,http://web.archive.org/web/20250128110401id_/https://www.databricks.com/en-website-assets/data/pricing/cards.json
+2025-01-28,Azure,Premium,DLT Pro,0.38,http://web.archive.org/web/20250128110401id_/https://www.databricks.com/en-website-assets/data/pricing/cards.json
+2025-01-28,Azure,Premium,DLT Advanced,0.54,http://web.archive.org/web/20250128110401id_/https://www.databricks.com/en-website-assets/data/pricing/cards.json
+2025-01-28,Azure,Premium,DLT/Lakeflow Pipelines Serverless,0.45,http://web.archive.org/web/20250128110401id_/https://www.databricks.com/en-website-assets/data/pricing/cards.json
+2025-01-28,Azure,Premium,Model Serving (Serverless Real-Time Inference),0.070,http://web.archive.org/web/20250128110401id_/https://www.databricks.com/en-website-assets/data/pricing/cards.json
+2025-01-28,Azure,Premium,Databricks Apps (App Capacity),0.475,http://web.archive.org/web/20250128110401id_/https://www.databricks.com/en-website-assets/data/pricing/cards.json
+2025-01-28,GCP,Premium,Jobs Compute / Jobs Compute Photon,0.15,http://web.archive.org/web/20250128110401id_/https://www.databricks.com/en-website-assets/data/pricing/cards.json
+2025-01-28,GCP,Premium,Jobs Serverless,0.35,http://web.archive.org/web/20250128110401id_/https://www.databricks.com/en-website-assets/data/pricing/cards.json
+2025-01-28,GCP,Premium,All-Purpose Compute / Photon,0.55,http://web.archive.org/web/20250128110401id_/https://www.databricks.com/en-website-assets/data/pricing/cards.json
+2025-01-28,GCP,Premium,Serverless (interactive/notebooks),0.75,http://web.archive.org/web/20250128110401id_/https://www.databricks.com/en-website-assets/data/pricing/cards.json
+2025-01-28,GCP,Premium,SQL Classic,0.22,http://web.archive.org/web/20250128110401id_/https://www.databricks.com/en-website-assets/data/pricing/cards.json
+2025-01-28,GCP,Premium,SQL Pro,0.55,http://web.archive.org/web/20250128110401id_/https://www.databricks.com/en-website-assets/data/pricing/cards.json
+2025-01-28,GCP,Premium,SQL Serverless,0.70,http://web.archive.org/web/20250128110401id_/https://www.databricks.com/en-website-assets/data/pricing/cards.json
+2025-01-28,GCP,Premium,DLT Core,0.20,http://web.archive.org/web/20250128110401id_/https://www.databricks.com/en-website-assets/data/pricing/cards.json
+2025-01-28,GCP,Premium,DLT Pro,0.25,http://web.archive.org/web/20250128110401id_/https://www.databricks.com/en-website-assets/data/pricing/cards.json
+2025-01-28,GCP,Premium,DLT Advanced,0.36,http://web.archive.org/web/20250128110401id_/https://www.databricks.com/en-website-assets/data/pricing/cards.json
+2025-01-28,GCP,Premium,DLT/Lakeflow Pipelines Serverless,0.35,http://web.archive.org/web/20250128110401id_/https://www.databricks.com/en-website-assets/data/pricing/cards.json
+2025-01-28,GCP,Premium,Model Serving (Serverless Real-Time Inference),0.070,http://web.archive.org/web/20250128110401id_/https://www.databricks.com/en-website-assets/data/pricing/cards.json
+2025-01-28,GCP,Premium,Databricks Apps (App Capacity),0.375,http://web.archive.org/web/20250128110401id_/https://www.databricks.com/en-website-assets/data/pricing/cards.json
+2025-01-28,AWS,Enterprise,Jobs Compute / Jobs Compute Photon,0.20,http://web.archive.org/web/20250128110401id_/https://www.databricks.com/en-website-assets/data/pricing/cards.json
+2025-01-28,AWS,Enterprise,Jobs Serverless,0.45,http://web.archive.org/web/20250128110401id_/https://www.databricks.com/en-website-assets/data/pricing/cards.json
+2025-01-28,AWS,Enterprise,All-Purpose Compute / Photon,0.65,http://web.archive.org/web/20250128110401id_/https://www.databricks.com/en-website-assets/data/pricing/cards.json
+2025-01-28,AWS,Enterprise,Serverless (interactive/notebooks),0.95,http://web.archive.org/web/20250128110401id_/https://www.databricks.com/en-website-assets/data/pricing/cards.json
+2025-01-28,AWS,Enterprise,SQL Classic,0.22,http://web.archive.org/web/20250128110401id_/https://www.databricks.com/en-website-assets/data/pricing/cards.json
+2025-01-28,AWS,Enterprise,SQL Pro,0.55,http://web.archive.org/web/20250128110401id_/https://www.databricks.com/en-website-assets/data/pricing/cards.json
+2025-01-28,AWS,Enterprise,SQL Serverless,0.70,http://web.archive.org/web/20250128110401id_/https://www.databricks.com/en-website-assets/data/pricing/cards.json
+2025-01-28,AWS,Enterprise,DLT Core,0.20,http://web.archive.org/web/20250128110401id_/https://www.databricks.com/en-website-assets/data/pricing/cards.json
+2025-01-28,AWS,Enterprise,DLT Pro,0.25,http://web.archive.org/web/20250128110401id_/https://www.databricks.com/en-website-assets/data/pricing/cards.json
+2025-01-28,AWS,Enterprise,DLT Advanced,0.36,http://web.archive.org/web/20250128110401id_/https://www.databricks.com/en-website-assets/data/pricing/cards.json
+2025-01-28,AWS,Enterprise,DLT/Lakeflow Pipelines Serverless,0.45,http://web.archive.org/web/20250128110401id_/https://www.databricks.com/en-website-assets/data/pricing/cards.json
+2025-01-28,AWS,Enterprise,Model Serving (Serverless Real-Time Inference),0.070,http://web.archive.org/web/20250128110401id_/https://www.databricks.com/en-website-assets/data/pricing/cards.json
+2025-01-28,AWS,Enterprise,Databricks Apps (App Capacity),0.475,http://web.archive.org/web/20250128110401id_/https://www.databricks.com/en-website-assets/data/pricing/cards.json
+2025-03-27,Azure,Standard,Jobs Compute / Jobs Compute Photon,0.15,http://web.archive.org/web/20250327002816id_/https://www.databricks.com/en-website-assets/data/pricing/cards.json
+2025-03-27,Azure,Standard,All-Purpose Compute / Photon,0.40,http://web.archive.org/web/20250327002816id_/https://www.databricks.com/en-website-assets/data/pricing/cards.json
+2025-03-27,AWS,Premium,Jobs Compute / Jobs Compute Photon,0.15,http://web.archive.org/web/20250327002816id_/https://www.databricks.com/en-website-assets/data/pricing/cards.json
+2025-03-27,AWS,Premium,Jobs Serverless,0.35,http://web.archive.org/web/20250327002816id_/https://www.databricks.com/en-website-assets/data/pricing/cards.json
+2025-03-27,AWS,Premium,All-Purpose Compute / Photon,0.55,http://web.archive.org/web/20250327002816id_/https://www.databricks.com/en-website-assets/data/pricing/cards.json
+2025-03-27,AWS,Premium,Serverless (interactive/notebooks),0.75,http://web.archive.org/web/20250327002816id_/https://www.databricks.com/en-website-assets/data/pricing/cards.json
+2025-03-27,AWS,Premium,SQL Classic,0.22,http://web.archive.org/web/20250327002816id_/https://www.databricks.com/en-website-assets/data/pricing/cards.json
+2025-03-27,AWS,Premium,SQL Pro,0.55,http://web.archive.org/web/20250327002816id_/https://www.databricks.com/en-website-assets/data/pricing/cards.json
+2025-03-27,AWS,Premium,SQL Serverless,0.70,http://web.archive.org/web/20250327002816id_/https://www.databricks.com/en-website-assets/data/pricing/cards.json
+2025-03-27,AWS,Premium,DLT Core,0.20,http://web.archive.org/web/20250327002816id_/https://www.databricks.com/en-website-assets/data/pricing/cards.json
+2025-03-27,AWS,Premium,DLT Pro,0.25,http://web.archive.org/web/20250327002816id_/https://www.databricks.com/en-website-assets/data/pricing/cards.json
+2025-03-27,AWS,Premium,DLT Advanced,0.36,http://web.archive.org/web/20250327002816id_/https://www.databricks.com/en-website-assets/data/pricing/cards.json
+2025-03-27,AWS,Premium,DLT/Lakeflow Pipelines Serverless,0.35,http://web.archive.org/web/20250327002816id_/https://www.databricks.com/en-website-assets/data/pricing/cards.json
+2025-03-27,AWS,Premium,Model Serving (Serverless Real-Time Inference),0.070,http://web.archive.org/web/20250327002816id_/https://www.databricks.com/en-website-assets/data/pricing/cards.json
+2025-03-27,AWS,Premium,Databricks Apps (App Capacity),0.375,http://web.archive.org/web/20250327002816id_/https://www.databricks.com/en-website-assets/data/pricing/cards.json
+2025-03-27,Azure,Premium,Jobs Compute / Jobs Compute Photon,0.30,http://web.archive.org/web/20250327002816id_/https://www.databricks.com/en-website-assets/data/pricing/cards.json
+2025-03-27,Azure,Premium,Jobs Serverless,0.45,http://web.archive.org/web/20250327002816id_/https://www.databricks.com/en-website-assets/data/pricing/cards.json
+2025-03-27,Azure,Premium,All-Purpose Compute / Photon,0.55,http://web.archive.org/web/20250327002816id_/https://www.databricks.com/en-website-assets/data/pricing/cards.json
+2025-03-27,Azure,Premium,Serverless (interactive/notebooks),0.95,http://web.archive.org/web/20250327002816id_/https://www.databricks.com/en-website-assets/data/pricing/cards.json
+2025-03-27,Azure,Premium,SQL Classic,0.22,http://web.archive.org/web/20250327002816id_/https://www.databricks.com/en-website-assets/data/pricing/cards.json
+2025-03-27,Azure,Premium,SQL Pro,0.55,http://web.archive.org/web/20250327002816id_/https://www.databricks.com/en-website-assets/data/pricing/cards.json
+2025-03-27,Azure,Premium,SQL Serverless,0.70,http://web.archive.org/web/20250327002816id_/https://www.databricks.com/en-website-assets/data/pricing/cards.json
+2025-03-27,Azure,Premium,DLT Core,0.30,http://web.archive.org/web/20250327002816id_/https://www.databricks.com/en-website-assets/data/pricing/cards.json
+2025-03-27,Azure,Premium,DLT Pro,0.38,http://web.archive.org/web/20250327002816id_/https://www.databricks.com/en-website-assets/data/pricing/cards.json
+2025-03-27,Azure,Premium,DLT Advanced,0.54,http://web.archive.org/web/20250327002816id_/https://www.databricks.com/en-website-assets/data/pricing/cards.json
+2025-03-27,Azure,Premium,DLT/Lakeflow Pipelines Serverless,0.45,http://web.archive.org/web/20250327002816id_/https://www.databricks.com/en-website-assets/data/pricing/cards.json
+2025-03-27,Azure,Premium,Model Serving (Serverless Real-Time Inference),0.070,http://web.archive.org/web/20250327002816id_/https://www.databricks.com/en-website-assets/data/pricing/cards.json
+2025-03-27,Azure,Premium,Databricks Apps (App Capacity),0.475,http://web.archive.org/web/20250327002816id_/https://www.databricks.com/en-website-assets/data/pricing/cards.json
+2025-03-27,GCP,Premium,Jobs Compute / Jobs Compute Photon,0.15,http://web.archive.org/web/20250327002816id_/https://www.databricks.com/en-website-assets/data/pricing/cards.json
+2025-03-27,GCP,Premium,Jobs Serverless,0.35,http://web.archive.org/web/20250327002816id_/https://www.databricks.com/en-website-assets/data/pricing/cards.json
+2025-03-27,GCP,Premium,All-Purpose Compute / Photon,0.55,http://web.archive.org/web/20250327002816id_/https://www.databricks.com/en-website-assets/data/pricing/cards.json
+2025-03-27,GCP,Premium,Serverless (interactive/notebooks),0.75,http://web.archive.org/web/20250327002816id_/https://www.databricks.com/en-website-assets/data/pricing/cards.json
+2025-03-27,GCP,Premium,SQL Classic,0.22,http://web.archive.org/web/20250327002816id_/https://www.databricks.com/en-website-assets/data/pricing/cards.json
+2025-03-27,GCP,Premium,SQL Pro,0.55,http://web.archive.org/web/20250327002816id_/https://www.databricks.com/en-website-assets/data/pricing/cards.json
+2025-03-27,GCP,Premium,SQL Serverless,0.70,http://web.archive.org/web/20250327002816id_/https://www.databricks.com/en-website-assets/data/pricing/cards.json
+2025-03-27,GCP,Premium,DLT Core,0.20,http://web.archive.org/web/20250327002816id_/https://www.databricks.com/en-website-assets/data/pricing/cards.json
+2025-03-27,GCP,Premium,DLT Pro,0.25,http://web.archive.org/web/20250327002816id_/https://www.databricks.com/en-website-assets/data/pricing/cards.json
+2025-03-27,GCP,Premium,DLT Advanced,0.36,http://web.archive.org/web/20250327002816id_/https://www.databricks.com/en-website-assets/data/pricing/cards.json
+2025-03-27,GCP,Premium,DLT/Lakeflow Pipelines Serverless,0.35,http://web.archive.org/web/20250327002816id_/https://www.databricks.com/en-website-assets/data/pricing/cards.json
+2025-03-27,GCP,Premium,Model Serving (Serverless Real-Time Inference),0.070,http://web.archive.org/web/20250327002816id_/https://www.databricks.com/en-website-assets/data/pricing/cards.json
+2025-03-27,GCP,Premium,Databricks Apps (App Capacity),0.375,http://web.archive.org/web/20250327002816id_/https://www.databricks.com/en-website-assets/data/pricing/cards.json
+2025-03-27,AWS,Enterprise,Jobs Compute / Jobs Compute Photon,0.20,http://web.archive.org/web/20250327002816id_/https://www.databricks.com/en-website-assets/data/pricing/cards.json
+2025-03-27,AWS,Enterprise,Jobs Serverless,0.45,http://web.archive.org/web/20250327002816id_/https://www.databricks.com/en-website-assets/data/pricing/cards.json
+2025-03-27,AWS,Enterprise,All-Purpose Compute / Photon,0.65,http://web.archive.org/web/20250327002816id_/https://www.databricks.com/en-website-assets/data/pricing/cards.json
+2025-03-27,AWS,Enterprise,Serverless (interactive/notebooks),0.95,http://web.archive.org/web/20250327002816id_/https://www.databricks.com/en-website-assets/data/pricing/cards.json
+2025-03-27,AWS,Enterprise,SQL Classic,0.22,http://web.archive.org/web/20250327002816id_/https://www.databricks.com/en-website-assets/data/pricing/cards.json
+2025-03-27,AWS,Enterprise,SQL Pro,0.55,http://web.archive.org/web/20250327002816id_/https://www.databricks.com/en-website-assets/data/pricing/cards.json
+2025-03-27,AWS,Enterprise,SQL Serverless,0.70,http://web.archive.org/web/20250327002816id_/https://www.databricks.com/en-website-assets/data/pricing/cards.json
+2025-03-27,AWS,Enterprise,DLT Core,0.20,http://web.archive.org/web/20250327002816id_/https://www.databricks.com/en-website-assets/data/pricing/cards.json
+2025-03-27,AWS,Enterprise,DLT Pro,0.25,http://web.archive.org/web/20250327002816id_/https://www.databricks.com/en-website-assets/data/pricing/cards.json
+2025-03-27,AWS,Enterprise,DLT Advanced,0.36,http://web.archive.org/web/20250327002816id_/https://www.databricks.com/en-website-assets/data/pricing/cards.json
+2025-03-27,AWS,Enterprise,DLT/Lakeflow Pipelines Serverless,0.45,http://web.archive.org/web/20250327002816id_/https://www.databricks.com/en-website-assets/data/pricing/cards.json
+2025-03-27,AWS,Enterprise,Model Serving (Serverless Real-Time Inference),0.070,http://web.archive.org/web/20250327002816id_/https://www.databricks.com/en-website-assets/data/pricing/cards.json
+2025-03-27,AWS,Enterprise,Databricks Apps (App Capacity),0.475,http://web.archive.org/web/20250327002816id_/https://www.databricks.com/en-website-assets/data/pricing/cards.json
+2025-11-03,Azure,Standard,Jobs Compute / Jobs Compute Photon,0.15,http://web.archive.org/web/20251103033126id_/https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2025-11-03,Azure,Standard,All-Purpose Compute / Photon,0.40,http://web.archive.org/web/20251103033126id_/https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2025-11-03,AWS,Premium,Jobs Compute / Jobs Compute Photon,0.15,http://web.archive.org/web/20251103033126id_/https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2025-11-03,AWS,Premium,Jobs Serverless,0.35,http://web.archive.org/web/20251103033126id_/https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2025-11-03,AWS,Premium,All-Purpose Compute / Photon,0.55,http://web.archive.org/web/20251103033126id_/https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2025-11-03,AWS,Premium,Serverless (interactive/notebooks),0.75,http://web.archive.org/web/20251103033126id_/https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2025-11-03,AWS,Premium,SQL Classic,0.22,http://web.archive.org/web/20251103033126id_/https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2025-11-03,AWS,Premium,SQL Pro,0.55,http://web.archive.org/web/20251103033126id_/https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2025-11-03,AWS,Premium,SQL Serverless,0.70,http://web.archive.org/web/20251103033126id_/https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2025-11-03,AWS,Premium,DLT Core,0.20,http://web.archive.org/web/20251103033126id_/https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2025-11-03,AWS,Premium,DLT Pro,0.25,http://web.archive.org/web/20251103033126id_/https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2025-11-03,AWS,Premium,DLT Advanced,0.36,http://web.archive.org/web/20251103033126id_/https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2025-11-03,AWS,Premium,DLT/Lakeflow Pipelines Serverless,0.35,http://web.archive.org/web/20251103033126id_/https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2025-11-03,AWS,Premium,Model Serving (Serverless Real-Time Inference),0.070,http://web.archive.org/web/20251103033126id_/https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2025-11-03,AWS,Premium,Databricks Apps (App Capacity),0.75,http://web.archive.org/web/20251103033126id_/https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2025-11-03,Azure,Premium,Jobs Compute / Jobs Compute Photon,0.30,http://web.archive.org/web/20251103033126id_/https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2025-11-03,Azure,Premium,Jobs Serverless,0.45,http://web.archive.org/web/20251103033126id_/https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2025-11-03,Azure,Premium,All-Purpose Compute / Photon,0.55,http://web.archive.org/web/20251103033126id_/https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2025-11-03,Azure,Premium,Serverless (interactive/notebooks),0.95,http://web.archive.org/web/20251103033126id_/https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2025-11-03,Azure,Premium,SQL Classic,0.22,http://web.archive.org/web/20251103033126id_/https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2025-11-03,Azure,Premium,SQL Pro,0.55,http://web.archive.org/web/20251103033126id_/https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2025-11-03,Azure,Premium,SQL Serverless,0.70,http://web.archive.org/web/20251103033126id_/https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2025-11-03,Azure,Premium,DLT Core,0.30,http://web.archive.org/web/20251103033126id_/https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2025-11-03,Azure,Premium,DLT Pro,0.38,http://web.archive.org/web/20251103033126id_/https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2025-11-03,Azure,Premium,DLT Advanced,0.54,http://web.archive.org/web/20251103033126id_/https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2025-11-03,Azure,Premium,DLT/Lakeflow Pipelines Serverless,0.45,http://web.archive.org/web/20251103033126id_/https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2025-11-03,Azure,Premium,Model Serving (Serverless Real-Time Inference),0.070,http://web.archive.org/web/20251103033126id_/https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2025-11-03,Azure,Premium,Databricks Apps (App Capacity),0.95,http://web.archive.org/web/20251103033126id_/https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2025-11-03,GCP,Premium,Jobs Compute / Jobs Compute Photon,0.15,http://web.archive.org/web/20251103033126id_/https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2025-11-03,GCP,Premium,Jobs Serverless,0.35,http://web.archive.org/web/20251103033126id_/https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2025-11-03,GCP,Premium,All-Purpose Compute / Photon,0.55,http://web.archive.org/web/20251103033126id_/https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2025-11-03,GCP,Premium,Serverless (interactive/notebooks),0.75,http://web.archive.org/web/20251103033126id_/https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2025-11-03,GCP,Premium,SQL Classic,0.22,http://web.archive.org/web/20251103033126id_/https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2025-11-03,GCP,Premium,SQL Pro,0.55,http://web.archive.org/web/20251103033126id_/https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2025-11-03,GCP,Premium,SQL Serverless,0.70,http://web.archive.org/web/20251103033126id_/https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2025-11-03,GCP,Premium,DLT Core,0.20,http://web.archive.org/web/20251103033126id_/https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2025-11-03,GCP,Premium,DLT Pro,0.25,http://web.archive.org/web/20251103033126id_/https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2025-11-03,GCP,Premium,DLT Advanced,0.36,http://web.archive.org/web/20251103033126id_/https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2025-11-03,GCP,Premium,DLT/Lakeflow Pipelines Serverless,0.35,http://web.archive.org/web/20251103033126id_/https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2025-11-03,GCP,Premium,Model Serving (Serverless Real-Time Inference),0.070,http://web.archive.org/web/20251103033126id_/https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2025-11-03,GCP,Premium,Databricks Apps (App Capacity),0.75,http://web.archive.org/web/20251103033126id_/https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2025-11-03,AWS,Enterprise,Jobs Compute / Jobs Compute Photon,0.20,http://web.archive.org/web/20251103033126id_/https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2025-11-03,AWS,Enterprise,Jobs Serverless,0.45,http://web.archive.org/web/20251103033126id_/https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2025-11-03,AWS,Enterprise,All-Purpose Compute / Photon,0.65,http://web.archive.org/web/20251103033126id_/https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2025-11-03,AWS,Enterprise,Serverless (interactive/notebooks),0.95,http://web.archive.org/web/20251103033126id_/https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2025-11-03,AWS,Enterprise,SQL Classic,0.22,http://web.archive.org/web/20251103033126id_/https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2025-11-03,AWS,Enterprise,SQL Pro,0.55,http://web.archive.org/web/20251103033126id_/https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2025-11-03,AWS,Enterprise,SQL Serverless,0.70,http://web.archive.org/web/20251103033126id_/https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2025-11-03,AWS,Enterprise,DLT Core,0.20,http://web.archive.org/web/20251103033126id_/https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2025-11-03,AWS,Enterprise,DLT Pro,0.25,http://web.archive.org/web/20251103033126id_/https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2025-11-03,AWS,Enterprise,DLT Advanced,0.36,http://web.archive.org/web/20251103033126id_/https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2025-11-03,AWS,Enterprise,DLT/Lakeflow Pipelines Serverless,0.45,http://web.archive.org/web/20251103033126id_/https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2025-11-03,AWS,Enterprise,Model Serving (Serverless Real-Time Inference),0.070,http://web.archive.org/web/20251103033126id_/https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2025-11-03,AWS,Enterprise,Databricks Apps (App Capacity),0.95,http://web.archive.org/web/20251103033126id_/https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2025-11-03,GCP,Enterprise,Jobs Compute / Jobs Compute Photon,0.20,http://web.archive.org/web/20251103033126id_/https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2025-11-03,GCP,Enterprise,Jobs Serverless,0.45,http://web.archive.org/web/20251103033126id_/https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2025-11-03,GCP,Enterprise,All-Purpose Compute / Photon,0.65,http://web.archive.org/web/20251103033126id_/https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2025-11-03,GCP,Enterprise,Serverless (interactive/notebooks),0.95,http://web.archive.org/web/20251103033126id_/https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2025-11-03,GCP,Enterprise,SQL Classic,0.22,http://web.archive.org/web/20251103033126id_/https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2025-11-03,GCP,Enterprise,SQL Pro,0.55,http://web.archive.org/web/20251103033126id_/https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2025-11-03,GCP,Enterprise,SQL Serverless,0.70,http://web.archive.org/web/20251103033126id_/https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2025-11-03,GCP,Enterprise,DLT Core,0.20,http://web.archive.org/web/20251103033126id_/https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2025-11-03,GCP,Enterprise,DLT Pro,0.25,http://web.archive.org/web/20251103033126id_/https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2025-11-03,GCP,Enterprise,DLT Advanced,0.36,http://web.archive.org/web/20251103033126id_/https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2025-11-03,GCP,Enterprise,DLT/Lakeflow Pipelines Serverless,0.45,http://web.archive.org/web/20251103033126id_/https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2025-11-03,GCP,Enterprise,Model Serving (Serverless Real-Time Inference),0.070,http://web.archive.org/web/20251103033126id_/https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2025-11-03,GCP,Enterprise,Databricks Apps (App Capacity),0.95,http://web.archive.org/web/20251103033126id_/https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2026-06-12,Azure,Standard,Jobs Compute / Jobs Compute Photon,0.15,http://web.archive.org/web/20260612064233id_/https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2026-06-12,Azure,Standard,All-Purpose Compute / Photon,0.40,http://web.archive.org/web/20260612064233id_/https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2026-06-12,AWS,Premium,Jobs Compute / Jobs Compute Photon,0.15,http://web.archive.org/web/20260612064233id_/https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2026-06-12,AWS,Premium,Jobs Serverless,0.35,http://web.archive.org/web/20260612064233id_/https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2026-06-12,AWS,Premium,All-Purpose Compute / Photon,0.55,http://web.archive.org/web/20260612064233id_/https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2026-06-12,AWS,Premium,Serverless (interactive/notebooks),0.75,http://web.archive.org/web/20260612064233id_/https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2026-06-12,AWS,Premium,SQL Classic,0.22,http://web.archive.org/web/20260612064233id_/https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2026-06-12,AWS,Premium,SQL Pro,0.55,http://web.archive.org/web/20260612064233id_/https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2026-06-12,AWS,Premium,SQL Serverless,0.70,http://web.archive.org/web/20260612064233id_/https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2026-06-12,AWS,Premium,DLT Core,0.20,http://web.archive.org/web/20260612064233id_/https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2026-06-12,AWS,Premium,DLT Pro,0.25,http://web.archive.org/web/20260612064233id_/https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2026-06-12,AWS,Premium,DLT Advanced,0.36,http://web.archive.org/web/20260612064233id_/https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2026-06-12,AWS,Premium,DLT/Lakeflow Pipelines Serverless,0.35,http://web.archive.org/web/20260612064233id_/https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2026-06-12,AWS,Premium,Model Serving (Serverless Real-Time Inference),0.070,http://web.archive.org/web/20260612064233id_/https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2026-06-12,AWS,Premium,Databricks Apps (App Capacity),0.75,http://web.archive.org/web/20260612064233id_/https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2026-06-12,Azure,Premium,Jobs Compute / Jobs Compute Photon,0.30,http://web.archive.org/web/20260612064233id_/https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2026-06-12,Azure,Premium,Jobs Serverless,0.45,http://web.archive.org/web/20260612064233id_/https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2026-06-12,Azure,Premium,All-Purpose Compute / Photon,0.55,http://web.archive.org/web/20260612064233id_/https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2026-06-12,Azure,Premium,Serverless (interactive/notebooks),0.95,http://web.archive.org/web/20260612064233id_/https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2026-06-12,Azure,Premium,SQL Classic,0.22,http://web.archive.org/web/20260612064233id_/https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2026-06-12,Azure,Premium,SQL Pro,0.55,http://web.archive.org/web/20260612064233id_/https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2026-06-12,Azure,Premium,SQL Serverless,0.70,http://web.archive.org/web/20260612064233id_/https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2026-06-12,Azure,Premium,DLT Core,0.30,http://web.archive.org/web/20260612064233id_/https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2026-06-12,Azure,Premium,DLT Pro,0.38,http://web.archive.org/web/20260612064233id_/https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2026-06-12,Azure,Premium,DLT Advanced,0.54,http://web.archive.org/web/20260612064233id_/https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2026-06-12,Azure,Premium,DLT/Lakeflow Pipelines Serverless,0.45,http://web.archive.org/web/20260612064233id_/https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2026-06-12,Azure,Premium,Model Serving (Serverless Real-Time Inference),0.070,http://web.archive.org/web/20260612064233id_/https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2026-06-12,Azure,Premium,Databricks Apps (App Capacity),0.95,http://web.archive.org/web/20260612064233id_/https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2026-06-12,GCP,Premium,Jobs Compute / Jobs Compute Photon,0.15,http://web.archive.org/web/20260612064233id_/https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2026-06-12,GCP,Premium,Jobs Serverless,0.35,http://web.archive.org/web/20260612064233id_/https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2026-06-12,GCP,Premium,All-Purpose Compute / Photon,0.55,http://web.archive.org/web/20260612064233id_/https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2026-06-12,GCP,Premium,Serverless (interactive/notebooks),0.75,http://web.archive.org/web/20260612064233id_/https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2026-06-12,GCP,Premium,SQL Classic,0.22,http://web.archive.org/web/20260612064233id_/https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2026-06-12,GCP,Premium,SQL Pro,0.55,http://web.archive.org/web/20260612064233id_/https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2026-06-12,GCP,Premium,SQL Serverless,0.70,http://web.archive.org/web/20260612064233id_/https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2026-06-12,GCP,Premium,DLT Core,0.20,http://web.archive.org/web/20260612064233id_/https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2026-06-12,GCP,Premium,DLT Pro,0.25,http://web.archive.org/web/20260612064233id_/https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2026-06-12,GCP,Premium,DLT Advanced,0.36,http://web.archive.org/web/20260612064233id_/https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2026-06-12,GCP,Premium,DLT/Lakeflow Pipelines Serverless,0.35,http://web.archive.org/web/20260612064233id_/https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2026-06-12,GCP,Premium,Model Serving (Serverless Real-Time Inference),0.070,http://web.archive.org/web/20260612064233id_/https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2026-06-12,GCP,Premium,Databricks Apps (App Capacity),0.75,http://web.archive.org/web/20260612064233id_/https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2026-06-12,AWS,Enterprise,Jobs Compute / Jobs Compute Photon,0.20,http://web.archive.org/web/20260612064233id_/https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2026-06-12,AWS,Enterprise,Jobs Serverless,0.45,http://web.archive.org/web/20260612064233id_/https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2026-06-12,AWS,Enterprise,All-Purpose Compute / Photon,0.65,http://web.archive.org/web/20260612064233id_/https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2026-06-12,AWS,Enterprise,Serverless (interactive/notebooks),0.95,http://web.archive.org/web/20260612064233id_/https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2026-06-12,AWS,Enterprise,SQL Classic,0.22,http://web.archive.org/web/20260612064233id_/https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2026-06-12,AWS,Enterprise,SQL Pro,0.55,http://web.archive.org/web/20260612064233id_/https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2026-06-12,AWS,Enterprise,SQL Serverless,0.70,http://web.archive.org/web/20260612064233id_/https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2026-06-12,AWS,Enterprise,DLT Core,0.20,http://web.archive.org/web/20260612064233id_/https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2026-06-12,AWS,Enterprise,DLT Pro,0.25,http://web.archive.org/web/20260612064233id_/https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2026-06-12,AWS,Enterprise,DLT Advanced,0.36,http://web.archive.org/web/20260612064233id_/https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2026-06-12,AWS,Enterprise,DLT/Lakeflow Pipelines Serverless,0.45,http://web.archive.org/web/20260612064233id_/https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2026-06-12,AWS,Enterprise,Model Serving (Serverless Real-Time Inference),0.070,http://web.archive.org/web/20260612064233id_/https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2026-06-12,AWS,Enterprise,Databricks Apps (App Capacity),0.95,http://web.archive.org/web/20260612064233id_/https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2026-06-12,GCP,Enterprise,Jobs Compute / Jobs Compute Photon,0.20,http://web.archive.org/web/20260612064233id_/https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2026-06-12,GCP,Enterprise,Jobs Serverless,0.45,http://web.archive.org/web/20260612064233id_/https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2026-06-12,GCP,Enterprise,All-Purpose Compute / Photon,0.65,http://web.archive.org/web/20260612064233id_/https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2026-06-12,GCP,Enterprise,Serverless (interactive/notebooks),0.95,http://web.archive.org/web/20260612064233id_/https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2026-06-12,GCP,Enterprise,SQL Classic,0.22,http://web.archive.org/web/20260612064233id_/https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2026-06-12,GCP,Enterprise,SQL Pro,0.55,http://web.archive.org/web/20260612064233id_/https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2026-06-12,GCP,Enterprise,SQL Serverless,0.70,http://web.archive.org/web/20260612064233id_/https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2026-06-12,GCP,Enterprise,DLT Core,0.20,http://web.archive.org/web/20260612064233id_/https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2026-06-12,GCP,Enterprise,DLT Pro,0.25,http://web.archive.org/web/20260612064233id_/https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2026-06-12,GCP,Enterprise,DLT Advanced,0.36,http://web.archive.org/web/20260612064233id_/https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2026-06-12,GCP,Enterprise,DLT/Lakeflow Pipelines Serverless,0.45,http://web.archive.org/web/20260612064233id_/https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2026-06-12,GCP,Enterprise,Model Serving (Serverless Real-Time Inference),0.070,http://web.archive.org/web/20260612064233id_/https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2026-06-12,GCP,Enterprise,Databricks Apps (App Capacity),0.95,http://web.archive.org/web/20260612064233id_/https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2026-08-24,Azure,Standard,Jobs Compute / Jobs Compute Photon,0.15,http://web.archive.org/web/20260824205640id_/https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2026-08-24,Azure,Standard,All-Purpose Compute / Photon,0.40,http://web.archive.org/web/20260824205640id_/https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2026-08-24,AWS,Premium,Jobs Compute / Jobs Compute Photon,0.15,http://web.archive.org/web/20260824205640id_/https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2026-08-24,AWS,Premium,Jobs Serverless,0.35,http://web.archive.org/web/20260824205640id_/https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2026-08-24,AWS,Premium,All-Purpose Compute / Photon,0.55,http://web.archive.org/web/20260824205640id_/https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2026-08-24,AWS,Premium,Serverless (interactive/notebooks),0.75,http://web.archive.org/web/20260824205640id_/https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2026-08-24,AWS,Premium,SQL Classic,0.22,http://web.archive.org/web/20260824205640id_/https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2026-08-24,AWS,Premium,SQL Pro,0.55,http://web.archive.org/web/20260824205640id_/https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2026-08-24,AWS,Premium,SQL Serverless,0.70,http://web.archive.org/web/20260824205640id_/https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2026-08-24,AWS,Premium,DLT Core,0.20,http://web.archive.org/web/20260824205640id_/https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2026-08-24,AWS,Premium,DLT Pro,0.25,http://web.archive.org/web/20260824205640id_/https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2026-08-24,AWS,Premium,DLT Advanced,0.36,http://web.archive.org/web/20260824205640id_/https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2026-08-24,AWS,Premium,DLT/Lakeflow Pipelines Serverless,0.35,http://web.archive.org/web/20260824205640id_/https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2026-08-24,AWS,Premium,Model Serving (Serverless Real-Time Inference),0.070,http://web.archive.org/web/20260824205640id_/https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2026-08-24,AWS,Premium,Databricks Apps (App Capacity),0.75,http://web.archive.org/web/20260824205640id_/https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2026-08-24,Azure,Premium,Jobs Compute / Jobs Compute Photon,0.30,http://web.archive.org/web/20260824205640id_/https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2026-08-24,Azure,Premium,Jobs Serverless,0.45,http://web.archive.org/web/20260824205640id_/https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2026-08-24,Azure,Premium,All-Purpose Compute / Photon,0.55,http://web.archive.org/web/20260824205640id_/https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2026-08-24,Azure,Premium,Serverless (interactive/notebooks),0.95,http://web.archive.org/web/20260824205640id_/https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2026-08-24,Azure,Premium,SQL Classic,0.22,http://web.archive.org/web/20260824205640id_/https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2026-08-24,Azure,Premium,SQL Pro,0.55,http://web.archive.org/web/20260824205640id_/https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2026-08-24,Azure,Premium,SQL Serverless,0.70,http://web.archive.org/web/20260824205640id_/https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2026-08-24,Azure,Premium,DLT Core,0.30,http://web.archive.org/web/20260824205640id_/https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2026-08-24,Azure,Premium,DLT Pro,0.38,http://web.archive.org/web/20260824205640id_/https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2026-08-24,Azure,Premium,DLT Advanced,0.54,http://web.archive.org/web/20260824205640id_/https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2026-08-24,Azure,Premium,DLT/Lakeflow Pipelines Serverless,0.45,http://web.archive.org/web/20260824205640id_/https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2026-08-24,Azure,Premium,Model Serving (Serverless Real-Time Inference),0.070,http://web.archive.org/web/20260824205640id_/https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2026-08-24,Azure,Premium,Databricks Apps (App Capacity),0.95,http://web.archive.org/web/20260824205640id_/https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2026-08-24,GCP,Premium,Jobs Compute / Jobs Compute Photon,0.15,http://web.archive.org/web/20260824205640id_/https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2026-08-24,GCP,Premium,Jobs Serverless,0.35,http://web.archive.org/web/20260824205640id_/https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2026-08-24,GCP,Premium,All-Purpose Compute / Photon,0.55,http://web.archive.org/web/20260824205640id_/https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2026-08-24,GCP,Premium,Serverless (interactive/notebooks),0.75,http://web.archive.org/web/20260824205640id_/https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2026-08-24,GCP,Premium,SQL Classic,0.22,http://web.archive.org/web/20260824205640id_/https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2026-08-24,GCP,Premium,SQL Pro,0.55,http://web.archive.org/web/20260824205640id_/https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2026-08-24,GCP,Premium,SQL Serverless,0.70,http://web.archive.org/web/20260824205640id_/https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2026-08-24,GCP,Premium,DLT Core,0.20,http://web.archive.org/web/20260824205640id_/https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2026-08-24,GCP,Premium,DLT Pro,0.25,http://web.archive.org/web/20260824205640id_/https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2026-08-24,GCP,Premium,DLT Advanced,0.36,http://web.archive.org/web/20260824205640id_/https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2026-08-24,GCP,Premium,DLT/Lakeflow Pipelines Serverless,0.35,http://web.archive.org/web/20260824205640id_/https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2026-08-24,GCP,Premium,Model Serving (Serverless Real-Time Inference),0.070,http://web.archive.org/web/20260824205640id_/https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2026-08-24,GCP,Premium,Databricks Apps (App Capacity),0.75,http://web.archive.org/web/20260824205640id_/https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2026-08-24,AWS,Enterprise,Jobs Compute / Jobs Compute Photon,0.20,http://web.archive.org/web/20260824205640id_/https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2026-08-24,AWS,Enterprise,Jobs Serverless,0.45,http://web.archive.org/web/20260824205640id_/https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2026-08-24,AWS,Enterprise,All-Purpose Compute / Photon,0.65,http://web.archive.org/web/20260824205640id_/https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2026-08-24,AWS,Enterprise,Serverless (interactive/notebooks),0.95,http://web.archive.org/web/20260824205640id_/https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2026-08-24,AWS,Enterprise,SQL Classic,0.22,http://web.archive.org/web/20260824205640id_/https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2026-08-24,AWS,Enterprise,SQL Pro,0.55,http://web.archive.org/web/20260824205640id_/https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2026-08-24,AWS,Enterprise,SQL Serverless,0.70,http://web.archive.org/web/20260824205640id_/https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2026-08-24,AWS,Enterprise,DLT Core,0.20,http://web.archive.org/web/20260824205640id_/https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2026-08-24,AWS,Enterprise,DLT Pro,0.25,http://web.archive.org/web/20260824205640id_/https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2026-08-24,AWS,Enterprise,DLT Advanced,0.36,http://web.archive.org/web/20260824205640id_/https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2026-08-24,AWS,Enterprise,DLT/Lakeflow Pipelines Serverless,0.45,http://web.archive.org/web/20260824205640id_/https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2026-08-24,AWS,Enterprise,Model Serving (Serverless Real-Time Inference),0.070,http://web.archive.org/web/20260824205640id_/https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2026-08-24,AWS,Enterprise,Databricks Apps (App Capacity),0.95,http://web.archive.org/web/20260824205640id_/https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2026-08-24,GCP,Enterprise,Jobs Compute / Jobs Compute Photon,0.20,http://web.archive.org/web/20260824205640id_/https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2026-08-24,GCP,Enterprise,Jobs Serverless,0.45,http://web.archive.org/web/20260824205640id_/https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2026-08-24,GCP,Enterprise,All-Purpose Compute / Photon,0.65,http://web.archive.org/web/20260824205640id_/https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2026-08-24,GCP,Enterprise,Serverless (interactive/notebooks),0.95,http://web.archive.org/web/20260824205640id_/https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2026-08-24,GCP,Enterprise,SQL Classic,0.22,http://web.archive.org/web/20260824205640id_/https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2026-08-24,GCP,Enterprise,SQL Pro,0.55,http://web.archive.org/web/20260824205640id_/https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2026-08-24,GCP,Enterprise,SQL Serverless,0.70,http://web.archive.org/web/20260824205640id_/https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2026-08-24,GCP,Enterprise,DLT Core,0.20,http://web.archive.org/web/20260824205640id_/https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2026-08-24,GCP,Enterprise,DLT Pro,0.25,http://web.archive.org/web/20260824205640id_/https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2026-08-24,GCP,Enterprise,DLT Advanced,0.36,http://web.archive.org/web/20260824205640id_/https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2026-08-24,GCP,Enterprise,DLT/Lakeflow Pipelines Serverless,0.45,http://web.archive.org/web/20260824205640id_/https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2026-08-24,GCP,Enterprise,Model Serving (Serverless Real-Time Inference),0.070,http://web.archive.org/web/20260824205640id_/https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2026-08-24,GCP,Enterprise,Databricks Apps (App Capacity),0.95,http://web.archive.org/web/20260824205640id_/https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2026-11-15,Azure,Standard,Jobs Compute / Jobs Compute Photon,0.15,http://web.archive.org/web/20261115090704id_/https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2026-11-15,Azure,Standard,All-Purpose Compute / Photon,0.40,http://web.archive.org/web/20261115090704id_/https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2026-11-15,AWS,Premium,Jobs Compute / Jobs Compute Photon,0.15,http://web.archive.org/web/20261115090704id_/https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2026-11-15,AWS,Premium,Jobs Serverless,0.35,http://web.archive.org/web/20261115090704id_/https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2026-11-15,AWS,Premium,All-Purpose Compute / Photon,0.55,http://web.archive.org/web/20261115090704id_/https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2026-11-15,AWS,Premium,Serverless (interactive/notebooks),0.75,http://web.archive.org/web/20261115090704id_/https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2026-11-15,AWS,Premium,SQL Classic,0.22,http://web.archive.org/web/20261115090704id_/https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2026-11-15,AWS,Premium,SQL Pro,0.55,http://web.archive.org/web/20261115090704id_/https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2026-11-15,AWS,Premium,SQL Serverless,0.70,http://web.archive.org/web/20261115090704id_/https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2026-11-15,AWS,Premium,DLT Core,0.20,http://web.archive.org/web/20261115090704id_/https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2026-11-15,AWS,Premium,DLT Pro,0.25,http://web.archive.org/web/20261115090704id_/https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2026-11-15,AWS,Premium,DLT Advanced,0.36,http://web.archive.org/web/20261115090704id_/https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2026-11-15,AWS,Premium,DLT/Lakeflow Pipelines Serverless,0.35,http://web.archive.org/web/20261115090704id_/https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2026-11-15,AWS,Premium,Model Serving (Serverless Real-Time Inference),0.070,http://web.archive.org/web/20261115090704id_/https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2026-11-15,AWS,Premium,Databricks Apps (App Capacity),0.75,http://web.archive.org/web/20261115090704id_/https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2026-11-15,Azure,Premium,Jobs Compute / Jobs Compute Photon,0.30,http://web.archive.org/web/20261115090704id_/https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2026-11-15,Azure,Premium,Jobs Serverless,0.45,http://web.archive.org/web/20261115090704id_/https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2026-11-15,Azure,Premium,All-Purpose Compute / Photon,0.55,http://web.archive.org/web/20261115090704id_/https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2026-11-15,Azure,Premium,Serverless (interactive/notebooks),0.95,http://web.archive.org/web/20261115090704id_/https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2026-11-15,Azure,Premium,SQL Classic,0.22,http://web.archive.org/web/20261115090704id_/https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2026-11-15,Azure,Premium,SQL Pro,0.55,http://web.archive.org/web/20261115090704id_/https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2026-11-15,Azure,Premium,SQL Serverless,0.70,http://web.archive.org/web/20261115090704id_/https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2026-11-15,Azure,Premium,DLT Core,0.30,http://web.archive.org/web/20261115090704id_/https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2026-11-15,Azure,Premium,DLT Pro,0.38,http://web.archive.org/web/20261115090704id_/https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2026-11-15,Azure,Premium,DLT Advanced,0.54,http://web.archive.org/web/20261115090704id_/https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2026-11-15,Azure,Premium,DLT/Lakeflow Pipelines Serverless,0.45,http://web.archive.org/web/20261115090704id_/https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2026-11-15,Azure,Premium,Model Serving (Serverless Real-Time Inference),0.070,http://web.archive.org/web/20261115090704id_/https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2026-11-15,Azure,Premium,Databricks Apps (App Capacity),0.95,http://web.archive.org/web/20261115090704id_/https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2026-11-15,GCP,Premium,Jobs Compute / Jobs Compute Photon,0.15,http://web.archive.org/web/20261115090704id_/https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2026-11-15,GCP,Premium,Jobs Serverless,0.35,http://web.archive.org/web/20261115090704id_/https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2026-11-15,GCP,Premium,All-Purpose Compute / Photon,0.55,http://web.archive.org/web/20261115090704id_/https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2026-11-15,GCP,Premium,Serverless (interactive/notebooks),0.75,http://web.archive.org/web/20261115090704id_/https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2026-11-15,GCP,Premium,SQL Classic,0.22,http://web.archive.org/web/20261115090704id_/https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2026-11-15,GCP,Premium,SQL Pro,0.55,http://web.archive.org/web/20261115090704id_/https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2026-11-15,GCP,Premium,SQL Serverless,0.70,http://web.archive.org/web/20261115090704id_/https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2026-11-15,GCP,Premium,DLT Core,0.20,http://web.archive.org/web/20261115090704id_/https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2026-11-15,GCP,Premium,DLT Pro,0.25,http://web.archive.org/web/20261115090704id_/https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2026-11-15,GCP,Premium,DLT Advanced,0.36,http://web.archive.org/web/20261115090704id_/https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2026-11-15,GCP,Premium,DLT/Lakeflow Pipelines Serverless,0.35,http://web.archive.org/web/20261115090704id_/https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2026-11-15,GCP,Premium,Model Serving (Serverless Real-Time Inference),0.070,http://web.archive.org/web/20261115090704id_/https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2026-11-15,GCP,Premium,Databricks Apps (App Capacity),0.75,http://web.archive.org/web/20261115090704id_/https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2026-11-15,AWS,Enterprise,Jobs Compute / Jobs Compute Photon,0.20,http://web.archive.org/web/20261115090704id_/https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2026-11-15,AWS,Enterprise,Jobs Serverless,0.45,http://web.archive.org/web/20261115090704id_/https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2026-11-15,AWS,Enterprise,All-Purpose Compute / Photon,0.65,http://web.archive.org/web/20261115090704id_/https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2026-11-15,AWS,Enterprise,Serverless (interactive/notebooks),0.95,http://web.archive.org/web/20261115090704id_/https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2026-11-15,AWS,Enterprise,SQL Classic,0.22,http://web.archive.org/web/20261115090704id_/https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2026-11-15,AWS,Enterprise,SQL Pro,0.55,http://web.archive.org/web/20261115090704id_/https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2026-11-15,AWS,Enterprise,SQL Serverless,0.70,http://web.archive.org/web/20261115090704id_/https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2026-11-15,AWS,Enterprise,DLT Core,0.20,http://web.archive.org/web/20261115090704id_/https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2026-11-15,AWS,Enterprise,DLT Pro,0.25,http://web.archive.org/web/20261115090704id_/https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2026-11-15,AWS,Enterprise,DLT Advanced,0.36,http://web.archive.org/web/20261115090704id_/https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2026-11-15,AWS,Enterprise,DLT/Lakeflow Pipelines Serverless,0.45,http://web.archive.org/web/20261115090704id_/https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2026-11-15,AWS,Enterprise,Model Serving (Serverless Real-Time Inference),0.070,http://web.archive.org/web/20261115090704id_/https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2026-11-15,AWS,Enterprise,Databricks Apps (App Capacity),0.95,http://web.archive.org/web/20261115090704id_/https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2026-11-15,GCP,Enterprise,Jobs Compute / Jobs Compute Photon,0.20,http://web.archive.org/web/20261115090704id_/https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2026-11-15,GCP,Enterprise,Jobs Serverless,0.45,http://web.archive.org/web/20261115090704id_/https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2026-11-15,GCP,Enterprise,All-Purpose Compute / Photon,0.65,http://web.archive.org/web/20261115090704id_/https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2026-11-15,GCP,Enterprise,Serverless (interactive/notebooks),0.95,http://web.archive.org/web/20261115090704id_/https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2026-11-15,GCP,Enterprise,SQL Classic,0.22,http://web.archive.org/web/20261115090704id_/https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2026-11-15,GCP,Enterprise,SQL Pro,0.55,http://web.archive.org/web/20261115090704id_/https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2026-11-15,GCP,Enterprise,SQL Serverless,0.70,http://web.archive.org/web/20261115090704id_/https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2026-11-15,GCP,Enterprise,DLT Core,0.20,http://web.archive.org/web/20261115090704id_/https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2026-11-15,GCP,Enterprise,DLT Pro,0.25,http://web.archive.org/web/20261115090704id_/https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2026-11-15,GCP,Enterprise,DLT Advanced,0.36,http://web.archive.org/web/20261115090704id_/https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2026-11-15,GCP,Enterprise,DLT/Lakeflow Pipelines Serverless,0.45,http://web.archive.org/web/20261115090704id_/https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2026-11-15,GCP,Enterprise,Model Serving (Serverless Real-Time Inference),0.070,http://web.archive.org/web/20261115090704id_/https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2026-11-15,GCP,Enterprise,Databricks Apps (App Capacity),0.95,http://web.archive.org/web/20261115090704id_/https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2026-12-05 (live),Azure,Standard,Jobs Compute / Jobs Compute Photon,0.15,https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2026-12-05 (live),Azure,Standard,All-Purpose Compute / Photon,0.40,https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2026-12-05 (live),AWS,Premium,Jobs Compute / Jobs Compute Photon,0.15,https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2026-12-05 (live),AWS,Premium,Jobs Serverless,0.35,https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2026-12-05 (live),AWS,Premium,All-Purpose Compute / Photon,0.55,https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2026-12-05 (live),AWS,Premium,Serverless (interactive/notebooks),0.75,https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2026-12-05 (live),AWS,Premium,SQL Classic,0.22,https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2026-12-05 (live),AWS,Premium,SQL Pro,0.55,https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2026-12-05 (live),AWS,Premium,SQL Serverless,0.70,https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2026-12-05 (live),AWS,Premium,DLT Core,0.20,https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2026-12-05 (live),AWS,Premium,DLT Pro,0.25,https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2026-12-05 (live),AWS,Premium,DLT Advanced,0.36,https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2026-12-05 (live),AWS,Premium,DLT/Lakeflow Pipelines Serverless,0.35,https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2026-12-05 (live),AWS,Premium,Model Serving (Serverless Real-Time Inference),0.070,https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2026-12-05 (live),AWS,Premium,Databricks Apps (App Capacity),0.75,https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2026-12-05 (live),Azure,Premium,Jobs Compute / Jobs Compute Photon,0.30,https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2026-12-05 (live),Azure,Premium,Jobs Serverless,0.45,https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2026-12-05 (live),Azure,Premium,All-Purpose Compute / Photon,0.55,https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2026-12-05 (live),Azure,Premium,Serverless (interactive/notebooks),0.95,https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2026-12-05 (live),Azure,Premium,SQL Classic,0.22,https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2026-12-05 (live),Azure,Premium,SQL Pro,0.55,https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2026-12-05 (live),Azure,Premium,SQL Serverless,0.70,https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2026-12-05 (live),Azure,Premium,DLT Core,0.30,https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2026-12-05 (live),Azure,Premium,DLT Pro,0.38,https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2026-12-05 (live),Azure,Premium,DLT Advanced,0.54,https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2026-12-05 (live),Azure,Premium,DLT/Lakeflow Pipelines Serverless,0.45,https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2026-12-05 (live),Azure,Premium,Model Serving (Serverless Real-Time Inference),0.070,https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2026-12-05 (live),Azure,Premium,Databricks Apps (App Capacity),0.95,https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2026-12-05 (live),GCP,Premium,Jobs Compute / Jobs Compute Photon,0.15,https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2026-12-05 (live),GCP,Premium,Jobs Serverless,0.35,https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2026-12-05 (live),GCP,Premium,All-Purpose Compute / Photon,0.55,https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2026-12-05 (live),GCP,Premium,Serverless (interactive/notebooks),0.75,https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2026-12-05 (live),GCP,Premium,SQL Classic,0.22,https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2026-12-05 (live),GCP,Premium,SQL Pro,0.55,https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2026-12-05 (live),GCP,Premium,SQL Serverless,0.70,https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2026-12-05 (live),GCP,Premium,DLT Core,0.20,https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2026-12-05 (live),GCP,Premium,DLT Pro,0.25,https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2026-12-05 (live),GCP,Premium,DLT Advanced,0.36,https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2026-12-05 (live),GCP,Premium,DLT/Lakeflow Pipelines Serverless,0.35,https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2026-12-05 (live),GCP,Premium,Model Serving (Serverless Real-Time Inference),0.070,https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2026-12-05 (live),GCP,Premium,Databricks Apps (App Capacity),0.75,https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2026-12-05 (live),AWS,Enterprise,Jobs Compute / Jobs Compute Photon,0.20,https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2026-12-05 (live),AWS,Enterprise,Jobs Serverless,0.45,https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2026-12-05 (live),AWS,Enterprise,All-Purpose Compute / Photon,0.65,https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2026-12-05 (live),AWS,Enterprise,Serverless (interactive/notebooks),0.95,https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2026-12-05 (live),AWS,Enterprise,SQL Classic,0.22,https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2026-12-05 (live),AWS,Enterprise,SQL Pro,0.55,https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2026-12-05 (live),AWS,Enterprise,SQL Serverless,0.70,https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2026-12-05 (live),AWS,Enterprise,DLT Core,0.20,https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2026-12-05 (live),AWS,Enterprise,DLT Pro,0.25,https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2026-12-05 (live),AWS,Enterprise,DLT Advanced,0.36,https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2026-12-05 (live),AWS,Enterprise,DLT/Lakeflow Pipelines Serverless,0.45,https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2026-12-05 (live),AWS,Enterprise,Model Serving (Serverless Real-Time Inference),0.070,https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2026-12-05 (live),AWS,Enterprise,Databricks Apps (App Capacity),0.95,https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2026-12-05 (live),GCP,Enterprise,Jobs Compute / Jobs Compute Photon,0.20,https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2026-12-05 (live),GCP,Enterprise,Jobs Serverless,0.45,https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2026-12-05 (live),GCP,Enterprise,All-Purpose Compute / Photon,0.65,https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2026-12-05 (live),GCP,Enterprise,Serverless (interactive/notebooks),0.95,https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2026-12-05 (live),GCP,Enterprise,SQL Classic,0.22,https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2026-12-05 (live),GCP,Enterprise,SQL Pro,0.55,https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2026-12-05 (live),GCP,Enterprise,SQL Serverless,0.70,https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2026-12-05 (live),GCP,Enterprise,DLT Core,0.20,https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2026-12-05 (live),GCP,Enterprise,DLT Pro,0.25,https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2026-12-05 (live),GCP,Enterprise,DLT Advanced,0.36,https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2026-12-05 (live),GCP,Enterprise,DLT/Lakeflow Pipelines Serverless,0.45,https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2026-12-05 (live),GCP,Enterprise,Model Serving (Serverless Real-Time Inference),0.070,https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2026-12-05 (live),GCP,Enterprise,Databricks Apps (App Capacity),0.95,https://www.databricks.com/en-pricing-assets/data/pricing/cards.json
+2026-12-05 (live),Azure,Standard,"Jobs Light Compute [Azure Retail Prices API, East US]",0.07,https://prices.azure.com/api/retail/prices?$filter=serviceName eq 'Azure Databricks' and armRegionName eq 'eastus'
+2026-12-05 (live),Azure,Standard,"Jobs Compute [Azure Retail Prices API, East US]",0.15,https://prices.azure.com/api/retail/prices?$filter=serviceName eq 'Azure Databricks' and armRegionName eq 'eastus'
+2026-12-05 (live),Azure,Standard,"Jobs Compute Photon [Azure Retail Prices API, East US]",0.15,https://prices.azure.com/api/retail/prices?$filter=serviceName eq 'Azure Databricks' and armRegionName eq 'eastus'
+2026-12-05 (live),Azure,Standard,"All-Purpose Compute [Azure Retail Prices API, East US]",0.40,https://prices.azure.com/api/retail/prices?$filter=serviceName eq 'Azure Databricks' and armRegionName eq 'eastus'
+2026-12-05 (live),Azure,Standard,"All-Purpose Photon [Azure Retail Prices API, East US]",0.40,https://prices.azure.com/api/retail/prices?$filter=serviceName eq 'Azure Databricks' and armRegionName eq 'eastus'
+2026-12-05 (live),Azure,Premium,"Jobs Light Compute [Azure Retail Prices API, East US]",0.22,https://prices.azure.com/api/retail/prices?$filter=serviceName eq 'Azure Databricks' and armRegionName eq 'eastus'
+2026-12-05 (live),Azure,Premium,"Jobs Compute [Azure Retail Prices API, East US]",0.30,https://prices.azure.com/api/retail/prices?$filter=serviceName eq 'Azure Databricks' and armRegionName eq 'eastus'
+2026-12-05 (live),Azure,Premium,"Jobs Compute Photon [Azure Retail Prices API, East US]",0.30,https://prices.azure.com/api/retail/prices?$filter=serviceName eq 'Azure Databricks' and armRegionName eq 'eastus'
+2026-12-05 (live),Azure,Premium,"All-Purpose Compute [Azure Retail Prices API, East US]",0.55,https://prices.azure.com/api/retail/prices?$filter=serviceName eq 'Azure Databricks' and armRegionName eq 'eastus'
+2026-12-05 (live),Azure,Premium,"DLT Core [Azure Retail Prices API, East US]",0.30,https://prices.azure.com/api/retail/prices?$filter=serviceName eq 'Azure Databricks' and armRegionName eq 'eastus'
+2026-12-05 (live),Azure,Premium,"DLT Pro [Azure Retail Prices API, East US]",0.38,https://prices.azure.com/api/retail/prices?$filter=serviceName eq 'Azure Databricks' and armRegionName eq 'eastus'
+2026-12-05 (live),Azure,Premium,"DLT Advanced [Azure Retail Prices API, East US]",0.54,https://prices.azure.com/api/retail/prices?$filter=serviceName eq 'Azure Databricks' and armRegionName eq 'eastus'
+2026-12-05 (live),Azure,Premium,"SQL Compute Pro [Azure Retail Prices API, East US]",0.55,https://prices.azure.com/api/retail/prices?$filter=serviceName eq 'Azure Databricks' and armRegionName eq 'eastus'
+2026-12-05 (live),Azure,Premium,"Serverless SQL [Azure Retail Prices API, East US]",0.70,https://prices.azure.com/api/retail/prices?$filter=serviceName eq 'Azure Databricks' and armRegionName eq 'eastus'
+2026-12-05 (live),Azure,Premium,"Automated Serverless Compute (jobs) [Azure Retail Prices API, East US]",0.45,https://prices.azure.com/api/retail/prices?$filter=serviceName eq 'Azure Databricks' and armRegionName eq 'eastus'
+2026-12-05 (live),Azure,Premium,"Interactive Serverless Compute [Azure Retail Prices API, East US]",0.95,https://prices.azure.com/api/retail/prices?$filter=serviceName eq 'Azure Databricks' and armRegionName eq 'eastus'
+2026-12-05 (live),Azure,Premium,"Serverless Real-Time Inference [Azure Retail Prices API, East US]",0.07,https://prices.azure.com/api/retail/prices?$filter=serviceName eq 'Azure Databricks' and armRegionName eq 'eastus'

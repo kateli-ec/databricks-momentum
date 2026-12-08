@@ -1,0 +1,17 @@
+source,pair,signal,yardstick,n_points,pooled_spearman,comps_tested,comps_positive,per_comp,passes
+sec,New companies vs customer growth,new_yoy,cust_yoy,30,0.12212105609272567,5,2,CFLT -0.26; DDOG -0.12; ESTC +0.42; MDB -0.11; SNOW +0.30,False
+sec,New companies vs large-customer growth,new_yoy,large_yoy,30,-0.010835139912108747,5,3,CFLT -0.77; DDOG +0.20; ESTC +0.40; MDB -0.13; SNOW +0.30,False
+sec,Active companies vs customer growth,active_yoy,cust_yoy,30,0.2938321509506717,5,3,CFLT -0.26; DDOG +0.61; ESTC +0.38; MDB -0.14; SNOW +0.60,False
+sec,Retention rate vs NRR,retention_rate,nrr_exact,6,0.4058397249567139,1,1,SNOW +0.41,False
+hn,New companies vs customer growth,new_yoy,cust_yoy,30,0.13236929922135707,5,4,CFLT +0.20; DDOG +0.09; ESTC +0.00; MDB +0.10; SNOW +0.30,False
+hn,New companies vs large-customer growth,new_yoy,large_yoy,30,-0.04204671857619577,5,2,CFLT -0.80; DDOG +0.49; ESTC -0.57; MDB -0.07; SNOW +0.30,False
+hn,Active companies vs customer growth,active_yoy,cust_yoy,30,0.32146829810900995,5,4,CFLT +0.40; DDOG +0.54; ESTC +0.00; MDB +0.43; SNOW +0.30,True
+hn,Retention rate vs NRR,retention_rate,nrr_exact,8,-0.17964393928698885,1,0,SNOW -0.66,False
+fed,New companies vs customer growth,new_yoy,cust_yoy,30,0.12465252210135007,5,4,CFLT +0.80; DDOG +0.58; ESTC -0.07; MDB +0.11; SNOW +0.21,False
+fed,New companies vs large-customer growth,new_yoy,large_yoy,30,-0.02237926788175046,5,3,CFLT +0.00; DDOG +0.21; ESTC -0.43; MDB +0.14; SNOW +0.21,False
+fed,Active companies vs customer growth,active_yoy,cust_yoy,30,0.28354642955522774,5,4,CFLT +0.32; DDOG +0.64; ESTC +0.61; MDB +0.00; SNOW +0.05,False
+fed,Retention rate vs NRR,retention_rate,nrr_exact,8,-0.27545404024004955,1,0,SNOW -0.17,False
+stories,New companies vs customer growth,new_yoy,cust_yoy,30,0.064293659621802,5,3,CFLT +0.80; DDOG -0.26; ESTC +0.14; MDB +0.38; SNOW -0.50,False
+stories,New companies vs large-customer growth,new_yoy,large_yoy,30,-0.0002224694104560623,5,4,CFLT +0.20; DDOG +0.14; ESTC +0.50; MDB +0.21; SNOW -0.50,False
+stories,Active companies vs customer growth,active_yoy,cust_yoy,30,0.064293659621802,5,3,CFLT +0.80; DDOG -0.26; ESTC +0.14; MDB +0.38; SNOW -0.50,False
+stories,Retention rate vs NRR,retention_rate,nrr_exact,8,,0,0,,False

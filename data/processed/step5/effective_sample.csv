@@ -1,0 +1,5 @@
+id,sample,h,cases,dates,mean_per_date,icc,design_effect,n_eff_cases,n_eff_dates,mean_d_pp,sd_d_pp,mde_pp,n_needed
+comps-h1,comps,1,80,17,4.7059,0.1424,1.5277,52.3662,17.0000,0.2445,1.5097,1.0252,298.8502
+comps-h2,comps,2,75,16,4.6875,0.3788,2.3970,31.2894,9.7601,0.5138,2.8499,2.5542,241.2500
+databricks-h1,databricks,1,21,21,1.0000,,1.0000,21.0000,21.0000,-2.0219,4.5422,2.7753,39.5682
+databricks-h2,databricks,2,20,20,1.0000,,1.0000,20.0000,13.6275,-4.0530,6.3361,4.8059,19.1603

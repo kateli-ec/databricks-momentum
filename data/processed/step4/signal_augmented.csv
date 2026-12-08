@@ -1,0 +1,7 @@
+id,signal,tier,h,lead,origins,mae_c2_pp,mae_variant_pp,share_draws_improved_pct,dm_stat,dm_p,beta_last,adj_last_pp,replaces_c2
+cust_sec-h1,SEC filings: companies naming a relationship,1,1,2,22,3.8218,3.6269,98.4250,1.4334,0.1665,0.0257,0.5448,False
+cust_sec-h2,SEC filings: companies naming a relationship,1,2,2,21,5.7130,5.5010,99.4250,1.8589,0.0778,0.0255,0.5414,False
+github_repos-h1,GitHub new repositories share,3,1,1,22,3.8218,4.9480,0.0000,-1.7660,0.0919,0.0243,0.9616,False
+github_repos-h2,GitHub new repositories share,3,2,1,21,5.7130,6.4929,2.3500,-1.3150,0.2034,0.0223,0.9033,False
+cust_stories-h1,Customer stories published,3,1,0,21,3.8654,3.8539,47.0750,-0.0601,0.9526,0.0099,0.2757,False
+cust_stories-h2,Customer stories published,3,2,0,20,5.8368,5.8375,43.8500,-0.1269,0.9004,0.0101,0.2886,False

@@ -1,0 +1,9 @@
+{
+  "families_tested_stage1": 11,
+  "pairs_tested_stage1": 105,
+  "families_passing_stage1": 8,
+  "passing_all": [
+    "pypi_client/share_total_all/lead0 (own YoY)",
+    "pypi_client/share_peers_pip/lead0 (relative YoY)"
+  ]
+}

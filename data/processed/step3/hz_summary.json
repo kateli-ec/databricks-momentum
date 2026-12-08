@@ -1,0 +1,8 @@
+{
+  "tests": 10,
+  "comps_passes": 1,
+  "medium_term_indicators": [
+    "pypi_desktop"
+  ],
+  "comps_only": []
+}

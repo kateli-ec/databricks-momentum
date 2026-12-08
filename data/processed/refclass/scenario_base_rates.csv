@@ -1,0 +1,29 @@
+ticker,cq,rr,yoy_pct,record_nn,avg4_nn,next_nn,bucket
+BB,2023Q2,1492.000,122.024,888.000,205.000,-964.000,c: below the trailing-year average
+CRWV,2026Q1,8312.000,111.688,2024.384,1096.368,1988.000,b: between the trailing-year average and 1.25x the record
+DDOG,2021Q3,1081.952,74.875,147.756,115.813,222.840,a: at least 1.25x the record
+DDOG,2021Q4,1304.792,83.741,222.840,148.667,147.328,c: below the trailing-year average
+DOCU,2020Q4,1723.592,56.750,191.900,156.003,152.720,c: below the trailing-year average
+EBIX,2021Q1,1160.212,110.372,271.748,152.177,-174.924,c: below the trailing-year average
+ENDURANCE,2016Q2,1162.852,59.355,214.400,108.282,1.920,c: below the trailing-year average
+GTM,2022Q2,1068.400,53.506,101.600,93.100,82.000,c: below the trailing-year average
+HUBS,2021Q2,1243.152,52.640,117.692,107.180,113.628,b: between the trailing-year average and 1.25x the record
+MDB,2021Q4,1065.976,55.845,158.404,95.495,75.812,c: below the trailing-year average
+OKTA,2021Q2,1262.000,57.399,257.976,115.054,140.720,b: between the trailing-year average and 1.25x the record
+PLTR,2025Q3,4724.368,62.793,709.580,455.576,902.840,a: at least 1.25x the record
+PLTR,2025Q4,5627.208,70.002,902.840,579.283,903.124,b: between the trailing-year average and 1.25x the record
+PLTR,2026Q1,6530.332,84.712,903.124,748.728,1211.524,a: at least 1.25x the record
+PLTR,2026Q2,7741.856,92.833,1211.524,931.767,1511.788,b: between the trailing-year average and 1.25x the record
+RBRK,2025Q2,1239.440,51.187,125.516,104.909,161.224,a: at least 1.25x the record
+SNOW,2022Q2,1988.992,82.679,299.508,225.050,239.120,b: between the trailing-year average and 1.25x the record
+SNPS,2025Q3,9019.440,50.550,2060.492,757.115,615.752,c: below the trailing-year average
+SPLUNK,2017Q4,1832.268,52.653,517.656,157.997,-585.712,c: below the trailing-year average
+SSNC,2018Q2,3583.200,117.956,1895.484,484.800,386.400,c: below the trailing-year average
+TWLO,2019Q2,1100.156,86.147,167.600,127.285,80.108,c: below the trailing-year average
+TWLO,2020Q3,1791.876,51.820,188.480,152.903,400.484,a: at least 1.25x the record
+TWLO,2020Q4,2192.360,65.474,400.484,216.866,167.592,c: below the trailing-year average
+TWLO,2021Q4,3370.976,53.760,410.272,294.654,130.476,c: below the trailing-year average
+WDAY,2015Q2,1130.784,51.352,126.956,95.916,90.280,c: below the trailing-year average
+ZM,2020Q1,1312.668,169.016,559.664,206.179,1341.412,a: at least 1.25x the record
+ZM,2020Q2,2654.080,355.008,1341.412,517.694,454.704,c: below the trailing-year average
+ZS,2022Q3,1422.192,54.239,149.956,125.031,128.200,b: between the trailing-year average and 1.25x the record

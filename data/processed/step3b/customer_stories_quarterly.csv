@@ -1,0 +1,853 @@
+entity,quarter_end,metric,value,notes
+CFLT,2018-10-31,cumulative_customer_names,3,running sum of the new_ series
+CFLT,2019-01-31,cumulative_customer_names,3,running sum of the new_ series
+CFLT,2019-04-30,cumulative_customer_names,3,running sum of the new_ series
+CFLT,2019-07-31,cumulative_customer_names,6,running sum of the new_ series
+CFLT,2019-10-31,cumulative_customer_names,10,running sum of the new_ series
+CFLT,2020-01-31,cumulative_customer_names,14,running sum of the new_ series
+CFLT,2020-04-30,cumulative_customer_names,15,running sum of the new_ series
+CFLT,2020-07-31,cumulative_customer_names,15,running sum of the new_ series
+CFLT,2020-10-31,cumulative_customer_names,21,running sum of the new_ series
+CFLT,2021-01-31,cumulative_customer_names,26,running sum of the new_ series
+CFLT,2021-04-30,cumulative_customer_names,32,running sum of the new_ series
+CFLT,2021-07-31,cumulative_customer_names,35,running sum of the new_ series
+CFLT,2021-10-31,cumulative_customer_names,38,running sum of the new_ series
+CFLT,2022-01-31,cumulative_customer_names,50,running sum of the new_ series
+CFLT,2022-04-30,cumulative_customer_names,54,running sum of the new_ series
+CFLT,2022-07-31,cumulative_customer_names,59,running sum of the new_ series
+CFLT,2022-10-31,cumulative_customer_names,61,running sum of the new_ series
+CFLT,2023-01-31,cumulative_customer_names,64,running sum of the new_ series
+CFLT,2023-04-30,cumulative_customer_names,65,running sum of the new_ series
+CFLT,2023-07-31,cumulative_customer_names,70,running sum of the new_ series
+CFLT,2023-10-31,cumulative_customer_names,77,running sum of the new_ series
+CFLT,2024-01-31,cumulative_customer_names,81,running sum of the new_ series
+CFLT,2024-04-30,cumulative_customer_names,88,running sum of the new_ series
+CFLT,2024-07-31,cumulative_customer_names,88,running sum of the new_ series
+CFLT,2024-10-31,cumulative_customer_names,93,running sum of the new_ series
+CFLT,2025-01-31,cumulative_customer_names,98,running sum of the new_ series
+CFLT,2025-04-30,cumulative_customer_names,102,running sum of the new_ series
+CFLT,2025-07-31,cumulative_customer_names,105,running sum of the new_ series
+CFLT,2025-10-31,cumulative_customer_names,114,running sum of the new_ series
+CFLT,2026-01-31,cumulative_customer_names,116,running sum of the new_ series
+CFLT,2026-04-30,cumulative_customer_names,117,running sum of the new_ series
+CFLT,2026-07-31,cumulative_customer_names,118,running sum of the new_ series
+CFLT,2026-10-31,cumulative_customer_names,118,running sum of the new_ series
+CFLT,2027-01-31,cumulative_customer_names,118,running sum of the new_ series
+CFLT,2018-10-31,cumulative_customer_stories,3,running sum of the new_ series
+CFLT,2019-01-31,cumulative_customer_stories,3,running sum of the new_ series
+CFLT,2019-04-30,cumulative_customer_stories,3,running sum of the new_ series
+CFLT,2019-07-31,cumulative_customer_stories,6,running sum of the new_ series
+CFLT,2019-10-31,cumulative_customer_stories,10,running sum of the new_ series
+CFLT,2020-01-31,cumulative_customer_stories,14,running sum of the new_ series
+CFLT,2020-04-30,cumulative_customer_stories,15,running sum of the new_ series
+CFLT,2020-07-31,cumulative_customer_stories,15,running sum of the new_ series
+CFLT,2020-10-31,cumulative_customer_stories,21,running sum of the new_ series
+CFLT,2021-01-31,cumulative_customer_stories,26,running sum of the new_ series
+CFLT,2021-04-30,cumulative_customer_stories,32,running sum of the new_ series
+CFLT,2021-07-31,cumulative_customer_stories,35,running sum of the new_ series
+CFLT,2021-10-31,cumulative_customer_stories,38,running sum of the new_ series
+CFLT,2022-01-31,cumulative_customer_stories,50,running sum of the new_ series
+CFLT,2022-04-30,cumulative_customer_stories,54,running sum of the new_ series
+CFLT,2022-07-31,cumulative_customer_stories,59,running sum of the new_ series
+CFLT,2022-10-31,cumulative_customer_stories,61,running sum of the new_ series
+CFLT,2023-01-31,cumulative_customer_stories,64,running sum of the new_ series
+CFLT,2023-04-30,cumulative_customer_stories,65,running sum of the new_ series
+CFLT,2023-07-31,cumulative_customer_stories,70,running sum of the new_ series
+CFLT,2023-10-31,cumulative_customer_stories,77,running sum of the new_ series
+CFLT,2024-01-31,cumulative_customer_stories,81,running sum of the new_ series
+CFLT,2024-04-30,cumulative_customer_stories,88,running sum of the new_ series
+CFLT,2024-07-31,cumulative_customer_stories,88,running sum of the new_ series
+CFLT,2024-10-31,cumulative_customer_stories,93,running sum of the new_ series
+CFLT,2025-01-31,cumulative_customer_stories,98,running sum of the new_ series
+CFLT,2025-04-30,cumulative_customer_stories,102,running sum of the new_ series
+CFLT,2025-07-31,cumulative_customer_stories,105,running sum of the new_ series
+CFLT,2025-10-31,cumulative_customer_stories,114,running sum of the new_ series
+CFLT,2026-01-31,cumulative_customer_stories,116,running sum of the new_ series
+CFLT,2026-04-30,cumulative_customer_stories,117,running sum of the new_ series
+CFLT,2026-07-31,cumulative_customer_stories,118,running sum of the new_ series
+CFLT,2026-10-31,cumulative_customer_stories,118,running sum of the new_ series
+CFLT,2027-01-31,cumulative_customer_stories,118,running sum of the new_ series
+CFLT,2018-10-31,new_customer_names,3,first archive capture; vendor first crawl 2018-10-21; left-censored: items published before the first crawl are dated here
+CFLT,2019-01-31,new_customer_names,0,first archive capture; vendor first crawl 2018-10-21
+CFLT,2019-04-30,new_customer_names,0,first archive capture; vendor first crawl 2018-10-21
+CFLT,2019-07-31,new_customer_names,3,first archive capture; vendor first crawl 2018-10-21
+CFLT,2019-10-31,new_customer_names,4,first archive capture; vendor first crawl 2018-10-21
+CFLT,2020-01-31,new_customer_names,4,first archive capture; vendor first crawl 2018-10-21
+CFLT,2020-04-30,new_customer_names,1,first archive capture; vendor first crawl 2018-10-21
+CFLT,2020-07-31,new_customer_names,0,first archive capture; vendor first crawl 2018-10-21
+CFLT,2020-10-31,new_customer_names,6,first archive capture; vendor first crawl 2018-10-21
+CFLT,2021-01-31,new_customer_names,5,first archive capture; vendor first crawl 2018-10-21
+CFLT,2021-04-30,new_customer_names,6,first archive capture; vendor first crawl 2018-10-21
+CFLT,2021-07-31,new_customer_names,3,first archive capture; vendor first crawl 2018-10-21
+CFLT,2021-10-31,new_customer_names,3,first archive capture; vendor first crawl 2018-10-21
+CFLT,2022-01-31,new_customer_names,12,first archive capture; vendor first crawl 2018-10-21; jump flag: 12 vs median 3.5 (restructure or crawl burst possible)
+CFLT,2022-04-30,new_customer_names,4,first archive capture; vendor first crawl 2018-10-21
+CFLT,2022-07-31,new_customer_names,5,first archive capture; vendor first crawl 2018-10-21
+CFLT,2022-10-31,new_customer_names,2,first archive capture; vendor first crawl 2018-10-21
+CFLT,2023-01-31,new_customer_names,3,first archive capture; vendor first crawl 2018-10-21
+CFLT,2023-04-30,new_customer_names,1,first archive capture; vendor first crawl 2018-10-21
+CFLT,2023-07-31,new_customer_names,5,first archive capture; vendor first crawl 2018-10-21
+CFLT,2023-10-31,new_customer_names,7,first archive capture; vendor first crawl 2018-10-21
+CFLT,2024-01-31,new_customer_names,4,first archive capture; vendor first crawl 2018-10-21
+CFLT,2024-04-30,new_customer_names,7,first archive capture; vendor first crawl 2018-10-21
+CFLT,2024-07-31,new_customer_names,0,first archive capture; vendor first crawl 2018-10-21
+CFLT,2024-10-31,new_customer_names,5,first archive capture; vendor first crawl 2018-10-21
+CFLT,2025-01-31,new_customer_names,5,first archive capture; vendor first crawl 2018-10-21
+CFLT,2025-04-30,new_customer_names,4,first archive capture; vendor first crawl 2018-10-21
+CFLT,2025-07-31,new_customer_names,3,first archive capture; vendor first crawl 2018-10-21
+CFLT,2025-10-31,new_customer_names,9,first archive capture; vendor first crawl 2018-10-21
+CFLT,2026-01-31,new_customer_names,2,first archive capture; vendor first crawl 2018-10-21
+CFLT,2026-04-30,new_customer_names,1,first archive capture; vendor first crawl 2018-10-21
+CFLT,2026-07-31,new_customer_names,1,first archive capture; vendor first crawl 2018-10-21
+CFLT,2026-10-31,new_customer_names,0,first archive capture; vendor first crawl 2018-10-21
+CFLT,2027-01-31,new_customer_names,0,first archive capture; vendor first crawl 2018-10-21; partial quarter
+CFLT,2018-10-31,new_customer_stories,3,first archive capture; vendor first crawl 2018-10-21; left-censored: items published before the first crawl are dated here
+CFLT,2019-01-31,new_customer_stories,0,first archive capture; vendor first crawl 2018-10-21
+CFLT,2019-04-30,new_customer_stories,0,first archive capture; vendor first crawl 2018-10-21
+CFLT,2019-07-31,new_customer_stories,3,first archive capture; vendor first crawl 2018-10-21
+CFLT,2019-10-31,new_customer_stories,4,first archive capture; vendor first crawl 2018-10-21
+CFLT,2020-01-31,new_customer_stories,4,first archive capture; vendor first crawl 2018-10-21
+CFLT,2020-04-30,new_customer_stories,1,first archive capture; vendor first crawl 2018-10-21
+CFLT,2020-07-31,new_customer_stories,0,first archive capture; vendor first crawl 2018-10-21
+CFLT,2020-10-31,new_customer_stories,6,first archive capture; vendor first crawl 2018-10-21
+CFLT,2021-01-31,new_customer_stories,5,first archive capture; vendor first crawl 2018-10-21
+CFLT,2021-04-30,new_customer_stories,6,first archive capture; vendor first crawl 2018-10-21
+CFLT,2021-07-31,new_customer_stories,3,first archive capture; vendor first crawl 2018-10-21
+CFLT,2021-10-31,new_customer_stories,3,first archive capture; vendor first crawl 2018-10-21
+CFLT,2022-01-31,new_customer_stories,12,first archive capture; vendor first crawl 2018-10-21; jump flag: 12 vs median 3.5 (restructure or crawl burst possible)
+CFLT,2022-04-30,new_customer_stories,4,first archive capture; vendor first crawl 2018-10-21
+CFLT,2022-07-31,new_customer_stories,5,first archive capture; vendor first crawl 2018-10-21
+CFLT,2022-10-31,new_customer_stories,2,first archive capture; vendor first crawl 2018-10-21
+CFLT,2023-01-31,new_customer_stories,3,first archive capture; vendor first crawl 2018-10-21
+CFLT,2023-04-30,new_customer_stories,1,first archive capture; vendor first crawl 2018-10-21
+CFLT,2023-07-31,new_customer_stories,5,first archive capture; vendor first crawl 2018-10-21
+CFLT,2023-10-31,new_customer_stories,7,first archive capture; vendor first crawl 2018-10-21
+CFLT,2024-01-31,new_customer_stories,4,first archive capture; vendor first crawl 2018-10-21
+CFLT,2024-04-30,new_customer_stories,7,first archive capture; vendor first crawl 2018-10-21
+CFLT,2024-07-31,new_customer_stories,0,first archive capture; vendor first crawl 2018-10-21
+CFLT,2024-10-31,new_customer_stories,5,first archive capture; vendor first crawl 2018-10-21
+CFLT,2025-01-31,new_customer_stories,5,first archive capture; vendor first crawl 2018-10-21
+CFLT,2025-04-30,new_customer_stories,4,first archive capture; vendor first crawl 2018-10-21
+CFLT,2025-07-31,new_customer_stories,3,first archive capture; vendor first crawl 2018-10-21
+CFLT,2025-10-31,new_customer_stories,9,first archive capture; vendor first crawl 2018-10-21
+CFLT,2026-01-31,new_customer_stories,2,first archive capture; vendor first crawl 2018-10-21
+CFLT,2026-04-30,new_customer_stories,1,first archive capture; vendor first crawl 2018-10-21
+CFLT,2026-07-31,new_customer_stories,1,first archive capture; vendor first crawl 2018-10-21
+CFLT,2026-10-31,new_customer_stories,0,first archive capture; vendor first crawl 2018-10-21
+CFLT,2027-01-31,new_customer_stories,0,first archive capture; vendor first crawl 2018-10-21; partial quarter
+DBX,2019-01-31,cumulative_customer_names,5,running sum of the new_ series
+DBX,2019-04-30,cumulative_customer_names,6,running sum of the new_ series
+DBX,2019-07-31,cumulative_customer_names,12,running sum of the new_ series
+DBX,2019-10-31,cumulative_customer_names,36,running sum of the new_ series
+DBX,2020-01-31,cumulative_customer_names,38,running sum of the new_ series
+DBX,2020-04-30,cumulative_customer_names,40,running sum of the new_ series
+DBX,2020-07-31,cumulative_customer_names,40,running sum of the new_ series
+DBX,2020-10-31,cumulative_customer_names,58,running sum of the new_ series
+DBX,2021-01-31,cumulative_customer_names,75,running sum of the new_ series
+DBX,2021-04-30,cumulative_customer_names,86,running sum of the new_ series
+DBX,2021-07-31,cumulative_customer_names,89,running sum of the new_ series
+DBX,2021-10-31,cumulative_customer_names,97,running sum of the new_ series
+DBX,2022-01-31,cumulative_customer_names,107,running sum of the new_ series
+DBX,2022-04-30,cumulative_customer_names,113,running sum of the new_ series
+DBX,2022-07-31,cumulative_customer_names,123,running sum of the new_ series
+DBX,2022-10-31,cumulative_customer_names,133,running sum of the new_ series
+DBX,2023-01-31,cumulative_customer_names,156,running sum of the new_ series
+DBX,2023-04-30,cumulative_customer_names,166,running sum of the new_ series
+DBX,2023-07-31,cumulative_customer_names,177,running sum of the new_ series
+DBX,2023-10-31,cumulative_customer_names,180,running sum of the new_ series
+DBX,2024-01-31,cumulative_customer_names,183,running sum of the new_ series
+DBX,2024-04-30,cumulative_customer_names,265,running sum of the new_ series
+DBX,2024-07-31,cumulative_customer_names,286,running sum of the new_ series
+DBX,2024-10-31,cumulative_customer_names,316,running sum of the new_ series
+DBX,2025-01-31,cumulative_customer_names,343,running sum of the new_ series
+DBX,2025-04-30,cumulative_customer_names,367,running sum of the new_ series
+DBX,2025-07-31,cumulative_customer_names,396,running sum of the new_ series
+DBX,2025-10-31,cumulative_customer_names,432,running sum of the new_ series
+DBX,2026-01-31,cumulative_customer_names,492,running sum of the new_ series
+DBX,2026-04-30,cumulative_customer_names,538,running sum of the new_ series
+DBX,2026-07-31,cumulative_customer_names,566,running sum of the new_ series
+DBX,2026-10-31,cumulative_customer_names,589,running sum of the new_ series
+DBX,2027-01-31,cumulative_customer_names,589,running sum of the new_ series
+DBX,2019-01-31,cumulative_customer_stories,5,running sum of the new_ series
+DBX,2019-04-30,cumulative_customer_stories,6,running sum of the new_ series
+DBX,2019-07-31,cumulative_customer_stories,12,running sum of the new_ series
+DBX,2019-10-31,cumulative_customer_stories,36,running sum of the new_ series
+DBX,2020-01-31,cumulative_customer_stories,38,running sum of the new_ series
+DBX,2020-04-30,cumulative_customer_stories,40,running sum of the new_ series
+DBX,2020-07-31,cumulative_customer_stories,40,running sum of the new_ series
+DBX,2020-10-31,cumulative_customer_stories,58,running sum of the new_ series
+DBX,2021-01-31,cumulative_customer_stories,75,running sum of the new_ series
+DBX,2021-04-30,cumulative_customer_stories,86,running sum of the new_ series
+DBX,2021-07-31,cumulative_customer_stories,89,running sum of the new_ series
+DBX,2021-10-31,cumulative_customer_stories,97,running sum of the new_ series
+DBX,2022-01-31,cumulative_customer_stories,107,running sum of the new_ series
+DBX,2022-04-30,cumulative_customer_stories,113,running sum of the new_ series
+DBX,2022-07-31,cumulative_customer_stories,123,running sum of the new_ series
+DBX,2022-10-31,cumulative_customer_stories,133,running sum of the new_ series
+DBX,2023-01-31,cumulative_customer_stories,157,running sum of the new_ series
+DBX,2023-04-30,cumulative_customer_stories,167,running sum of the new_ series
+DBX,2023-07-31,cumulative_customer_stories,179,running sum of the new_ series
+DBX,2023-10-31,cumulative_customer_stories,182,running sum of the new_ series
+DBX,2024-01-31,cumulative_customer_stories,187,running sum of the new_ series
+DBX,2024-04-30,cumulative_customer_stories,271,running sum of the new_ series
+DBX,2024-07-31,cumulative_customer_stories,294,running sum of the new_ series
+DBX,2024-10-31,cumulative_customer_stories,324,running sum of the new_ series
+DBX,2025-01-31,cumulative_customer_stories,355,running sum of the new_ series
+DBX,2025-04-30,cumulative_customer_stories,382,running sum of the new_ series
+DBX,2025-07-31,cumulative_customer_stories,422,running sum of the new_ series
+DBX,2025-10-31,cumulative_customer_stories,461,running sum of the new_ series
+DBX,2026-01-31,cumulative_customer_stories,533,running sum of the new_ series
+DBX,2026-04-30,cumulative_customer_stories,592,running sum of the new_ series
+DBX,2026-07-31,cumulative_customer_stories,631,running sum of the new_ series
+DBX,2026-10-31,cumulative_customer_stories,660,running sum of the new_ series
+DBX,2027-01-31,cumulative_customer_stories,661,running sum of the new_ series
+DBX,2019-01-31,new_customer_names,5,first archive capture; vendor first crawl 2018-12-30; left-censored: items published before the first crawl are dated here
+DBX,2019-04-30,new_customer_names,1,first archive capture; vendor first crawl 2018-12-30
+DBX,2019-07-31,new_customer_names,6,first archive capture; vendor first crawl 2018-12-30
+DBX,2019-10-31,new_customer_names,24,first archive capture; vendor first crawl 2018-12-30; jump flag: 24 vs median 2 (restructure or crawl burst possible)
+DBX,2020-01-31,new_customer_names,2,first archive capture; vendor first crawl 2018-12-30
+DBX,2020-04-30,new_customer_names,2,first archive capture; vendor first crawl 2018-12-30
+DBX,2020-07-31,new_customer_names,0,first archive capture; vendor first crawl 2018-12-30
+DBX,2020-10-31,new_customer_names,18,first archive capture; vendor first crawl 2018-12-30; jump flag: 18 vs median 5.5 (restructure or crawl burst possible)
+DBX,2021-01-31,new_customer_names,17,first archive capture; vendor first crawl 2018-12-30; jump flag: 17 vs median 5.5 (restructure or crawl burst possible)
+DBX,2021-04-30,new_customer_names,11,first archive capture; vendor first crawl 2018-12-30
+DBX,2021-07-31,new_customer_names,3,first archive capture; vendor first crawl 2018-12-30
+DBX,2021-10-31,new_customer_names,8,first archive capture; vendor first crawl 2018-12-30
+DBX,2022-01-31,new_customer_names,10,first archive capture; vendor first crawl 2018-12-30
+DBX,2022-04-30,new_customer_names,6,first archive capture; vendor first crawl 2018-12-30
+DBX,2022-07-31,new_customer_names,10,first archive capture; vendor first crawl 2018-12-30
+DBX,2022-10-31,new_customer_names,10,first archive capture; vendor first crawl 2018-12-30
+DBX,2023-01-31,new_customer_names,23,first archive capture; vendor first crawl 2018-12-30
+DBX,2023-04-30,new_customer_names,10,first archive capture; vendor first crawl 2018-12-30
+DBX,2023-07-31,new_customer_names,11,first archive capture; vendor first crawl 2018-12-30
+DBX,2023-10-31,new_customer_names,3,first archive capture; vendor first crawl 2018-12-30
+DBX,2024-01-31,new_customer_names,3,first archive capture; vendor first crawl 2018-12-30
+DBX,2024-04-30,new_customer_names,82,first archive capture; vendor first crawl 2018-12-30; jump flag: 82 vs median 16 (restructure or crawl burst possible)
+DBX,2024-07-31,new_customer_names,21,first archive capture; vendor first crawl 2018-12-30
+DBX,2024-10-31,new_customer_names,30,first archive capture; vendor first crawl 2018-12-30
+DBX,2025-01-31,new_customer_names,27,first archive capture; vendor first crawl 2018-12-30
+DBX,2025-04-30,new_customer_names,24,first archive capture; vendor first crawl 2018-12-30
+DBX,2025-07-31,new_customer_names,29,first archive capture; vendor first crawl 2018-12-30
+DBX,2025-10-31,new_customer_names,36,first archive capture; vendor first crawl 2018-12-30
+DBX,2026-01-31,new_customer_names,60,first archive capture; vendor first crawl 2018-12-30
+DBX,2026-04-30,new_customer_names,46,first archive capture; vendor first crawl 2018-12-30
+DBX,2026-07-31,new_customer_names,28,first archive capture; vendor first crawl 2018-12-30
+DBX,2026-10-31,new_customer_names,23,first archive capture; vendor first crawl 2018-12-30
+DBX,2027-01-31,new_customer_names,0,first archive capture; vendor first crawl 2018-12-30; partial quarter
+DBX,2019-01-31,new_customer_stories,5,first archive capture; vendor first crawl 2018-12-30; left-censored: items published before the first crawl are dated here
+DBX,2019-04-30,new_customer_stories,1,first archive capture; vendor first crawl 2018-12-30
+DBX,2019-07-31,new_customer_stories,6,first archive capture; vendor first crawl 2018-12-30
+DBX,2019-10-31,new_customer_stories,24,first archive capture; vendor first crawl 2018-12-30; jump flag: 24 vs median 2 (restructure or crawl burst possible)
+DBX,2020-01-31,new_customer_stories,2,first archive capture; vendor first crawl 2018-12-30
+DBX,2020-04-30,new_customer_stories,2,first archive capture; vendor first crawl 2018-12-30
+DBX,2020-07-31,new_customer_stories,0,first archive capture; vendor first crawl 2018-12-30
+DBX,2020-10-31,new_customer_stories,18,first archive capture; vendor first crawl 2018-12-30; jump flag: 18 vs median 5.5 (restructure or crawl burst possible)
+DBX,2021-01-31,new_customer_stories,17,first archive capture; vendor first crawl 2018-12-30; jump flag: 17 vs median 5.5 (restructure or crawl burst possible)
+DBX,2021-04-30,new_customer_stories,11,first archive capture; vendor first crawl 2018-12-30
+DBX,2021-07-31,new_customer_stories,3,first archive capture; vendor first crawl 2018-12-30
+DBX,2021-10-31,new_customer_stories,8,first archive capture; vendor first crawl 2018-12-30
+DBX,2022-01-31,new_customer_stories,10,first archive capture; vendor first crawl 2018-12-30
+DBX,2022-04-30,new_customer_stories,6,first archive capture; vendor first crawl 2018-12-30
+DBX,2022-07-31,new_customer_stories,10,first archive capture; vendor first crawl 2018-12-30
+DBX,2022-10-31,new_customer_stories,10,first archive capture; vendor first crawl 2018-12-30
+DBX,2023-01-31,new_customer_stories,24,first archive capture; vendor first crawl 2018-12-30
+DBX,2023-04-30,new_customer_stories,10,first archive capture; vendor first crawl 2018-12-30
+DBX,2023-07-31,new_customer_stories,12,first archive capture; vendor first crawl 2018-12-30
+DBX,2023-10-31,new_customer_stories,3,first archive capture; vendor first crawl 2018-12-30
+DBX,2024-01-31,new_customer_stories,5,first archive capture; vendor first crawl 2018-12-30
+DBX,2024-04-30,new_customer_stories,84,first archive capture; vendor first crawl 2018-12-30; jump flag: 84 vs median 17.5 (restructure or crawl burst possible)
+DBX,2024-07-31,new_customer_stories,23,first archive capture; vendor first crawl 2018-12-30
+DBX,2024-10-31,new_customer_stories,30,first archive capture; vendor first crawl 2018-12-30
+DBX,2025-01-31,new_customer_stories,31,first archive capture; vendor first crawl 2018-12-30
+DBX,2025-04-30,new_customer_stories,27,first archive capture; vendor first crawl 2018-12-30
+DBX,2025-07-31,new_customer_stories,40,first archive capture; vendor first crawl 2018-12-30
+DBX,2025-10-31,new_customer_stories,39,first archive capture; vendor first crawl 2018-12-30
+DBX,2026-01-31,new_customer_stories,72,first archive capture; vendor first crawl 2018-12-30
+DBX,2026-04-30,new_customer_stories,59,first archive capture; vendor first crawl 2018-12-30
+DBX,2026-07-31,new_customer_stories,39,first archive capture; vendor first crawl 2018-12-30
+DBX,2026-10-31,new_customer_stories,29,first archive capture; vendor first crawl 2018-12-30
+DBX,2027-01-31,new_customer_stories,1,first archive capture; vendor first crawl 2018-12-30; partial quarter
+DDOG,2019-10-31,cumulative_customer_names,5,running sum of the new_ series
+DDOG,2020-01-31,cumulative_customer_names,5,running sum of the new_ series
+DDOG,2020-04-30,cumulative_customer_names,5,running sum of the new_ series
+DDOG,2020-07-31,cumulative_customer_names,5,running sum of the new_ series
+DDOG,2020-10-31,cumulative_customer_names,6,running sum of the new_ series
+DDOG,2021-01-31,cumulative_customer_names,7,running sum of the new_ series
+DDOG,2021-04-30,cumulative_customer_names,7,running sum of the new_ series
+DDOG,2021-07-31,cumulative_customer_names,22,running sum of the new_ series
+DDOG,2021-10-31,cumulative_customer_names,26,running sum of the new_ series
+DDOG,2022-01-31,cumulative_customer_names,28,running sum of the new_ series
+DDOG,2022-04-30,cumulative_customer_names,29,running sum of the new_ series
+DDOG,2022-07-31,cumulative_customer_names,30,running sum of the new_ series
+DDOG,2022-10-31,cumulative_customer_names,30,running sum of the new_ series
+DDOG,2023-01-31,cumulative_customer_names,31,running sum of the new_ series
+DDOG,2023-04-30,cumulative_customer_names,31,running sum of the new_ series
+DDOG,2023-07-31,cumulative_customer_names,31,running sum of the new_ series
+DDOG,2023-10-31,cumulative_customer_names,35,running sum of the new_ series
+DDOG,2024-01-31,cumulative_customer_names,45,running sum of the new_ series
+DDOG,2024-04-30,cumulative_customer_names,47,running sum of the new_ series
+DDOG,2024-07-31,cumulative_customer_names,50,running sum of the new_ series
+DDOG,2024-10-31,cumulative_customer_names,50,running sum of the new_ series
+DDOG,2025-01-31,cumulative_customer_names,59,running sum of the new_ series
+DDOG,2025-04-30,cumulative_customer_names,63,running sum of the new_ series
+DDOG,2025-07-31,cumulative_customer_names,73,running sum of the new_ series
+DDOG,2025-10-31,cumulative_customer_names,83,running sum of the new_ series
+DDOG,2026-01-31,cumulative_customer_names,89,running sum of the new_ series
+DDOG,2026-04-30,cumulative_customer_names,100,running sum of the new_ series
+DDOG,2026-07-31,cumulative_customer_names,120,running sum of the new_ series
+DDOG,2026-10-31,cumulative_customer_names,136,running sum of the new_ series
+DDOG,2027-01-31,cumulative_customer_names,136,running sum of the new_ series
+DDOG,2019-10-31,cumulative_customer_stories,5,running sum of the new_ series
+DDOG,2020-01-31,cumulative_customer_stories,5,running sum of the new_ series
+DDOG,2020-04-30,cumulative_customer_stories,5,running sum of the new_ series
+DDOG,2020-07-31,cumulative_customer_stories,5,running sum of the new_ series
+DDOG,2020-10-31,cumulative_customer_stories,6,running sum of the new_ series
+DDOG,2021-01-31,cumulative_customer_stories,7,running sum of the new_ series
+DDOG,2021-04-30,cumulative_customer_stories,7,running sum of the new_ series
+DDOG,2021-07-31,cumulative_customer_stories,22,running sum of the new_ series
+DDOG,2021-10-31,cumulative_customer_stories,26,running sum of the new_ series
+DDOG,2022-01-31,cumulative_customer_stories,28,running sum of the new_ series
+DDOG,2022-04-30,cumulative_customer_stories,29,running sum of the new_ series
+DDOG,2022-07-31,cumulative_customer_stories,30,running sum of the new_ series
+DDOG,2022-10-31,cumulative_customer_stories,30,running sum of the new_ series
+DDOG,2023-01-31,cumulative_customer_stories,31,running sum of the new_ series
+DDOG,2023-04-30,cumulative_customer_stories,31,running sum of the new_ series
+DDOG,2023-07-31,cumulative_customer_stories,31,running sum of the new_ series
+DDOG,2023-10-31,cumulative_customer_stories,35,running sum of the new_ series
+DDOG,2024-01-31,cumulative_customer_stories,45,running sum of the new_ series
+DDOG,2024-04-30,cumulative_customer_stories,47,running sum of the new_ series
+DDOG,2024-07-31,cumulative_customer_stories,50,running sum of the new_ series
+DDOG,2024-10-31,cumulative_customer_stories,50,running sum of the new_ series
+DDOG,2025-01-31,cumulative_customer_stories,59,running sum of the new_ series
+DDOG,2025-04-30,cumulative_customer_stories,63,running sum of the new_ series
+DDOG,2025-07-31,cumulative_customer_stories,73,running sum of the new_ series
+DDOG,2025-10-31,cumulative_customer_stories,83,running sum of the new_ series
+DDOG,2026-01-31,cumulative_customer_stories,89,running sum of the new_ series
+DDOG,2026-04-30,cumulative_customer_stories,100,running sum of the new_ series
+DDOG,2026-07-31,cumulative_customer_stories,120,running sum of the new_ series
+DDOG,2026-10-31,cumulative_customer_stories,136,running sum of the new_ series
+DDOG,2027-01-31,cumulative_customer_stories,136,running sum of the new_ series
+DDOG,2019-10-31,new_customer_names,5,first archive capture; vendor first crawl 2019-08-22; left-censored: items published before the first crawl are dated here
+DDOG,2020-01-31,new_customer_names,0,first archive capture; vendor first crawl 2019-08-22
+DDOG,2020-04-30,new_customer_names,0,first archive capture; vendor first crawl 2019-08-22
+DDOG,2020-07-31,new_customer_names,0,first archive capture; vendor first crawl 2019-08-22
+DDOG,2020-10-31,new_customer_names,1,first archive capture; vendor first crawl 2019-08-22
+DDOG,2021-01-31,new_customer_names,1,first archive capture; vendor first crawl 2019-08-22
+DDOG,2021-04-30,new_customer_names,0,first archive capture; vendor first crawl 2019-08-22
+DDOG,2021-07-31,new_customer_names,15,first archive capture; vendor first crawl 2019-08-22; jump flag: 15 vs median 1 (restructure or crawl burst possible)
+DDOG,2021-10-31,new_customer_names,4,first archive capture; vendor first crawl 2019-08-22
+DDOG,2022-01-31,new_customer_names,2,first archive capture; vendor first crawl 2019-08-22
+DDOG,2022-04-30,new_customer_names,1,first archive capture; vendor first crawl 2019-08-22
+DDOG,2022-07-31,new_customer_names,1,first archive capture; vendor first crawl 2019-08-22
+DDOG,2022-10-31,new_customer_names,0,first archive capture; vendor first crawl 2019-08-22
+DDOG,2023-01-31,new_customer_names,1,first archive capture; vendor first crawl 2019-08-22
+DDOG,2023-04-30,new_customer_names,0,first archive capture; vendor first crawl 2019-08-22
+DDOG,2023-07-31,new_customer_names,0,first archive capture; vendor first crawl 2019-08-22
+DDOG,2023-10-31,new_customer_names,4,first archive capture; vendor first crawl 2019-08-22
+DDOG,2024-01-31,new_customer_names,10,first archive capture; vendor first crawl 2019-08-22; jump flag: 10 vs median 1.5 (restructure or crawl burst possible)
+DDOG,2024-04-30,new_customer_names,2,first archive capture; vendor first crawl 2019-08-22
+DDOG,2024-07-31,new_customer_names,3,first archive capture; vendor first crawl 2019-08-22
+DDOG,2024-10-31,new_customer_names,0,first archive capture; vendor first crawl 2019-08-22
+DDOG,2025-01-31,new_customer_names,9,first archive capture; vendor first crawl 2019-08-22
+DDOG,2025-04-30,new_customer_names,4,first archive capture; vendor first crawl 2019-08-22
+DDOG,2025-07-31,new_customer_names,10,first archive capture; vendor first crawl 2019-08-22
+DDOG,2025-10-31,new_customer_names,10,first archive capture; vendor first crawl 2019-08-22
+DDOG,2026-01-31,new_customer_names,6,first archive capture; vendor first crawl 2019-08-22
+DDOG,2026-04-30,new_customer_names,11,first archive capture; vendor first crawl 2019-08-22
+DDOG,2026-07-31,new_customer_names,20,first archive capture; vendor first crawl 2019-08-22
+DDOG,2026-10-31,new_customer_names,16,first archive capture; vendor first crawl 2019-08-22
+DDOG,2027-01-31,new_customer_names,0,first archive capture; vendor first crawl 2019-08-22; partial quarter
+DDOG,2019-10-31,new_customer_stories,5,first archive capture; vendor first crawl 2019-08-22; left-censored: items published before the first crawl are dated here
+DDOG,2020-01-31,new_customer_stories,0,first archive capture; vendor first crawl 2019-08-22
+DDOG,2020-04-30,new_customer_stories,0,first archive capture; vendor first crawl 2019-08-22
+DDOG,2020-07-31,new_customer_stories,0,first archive capture; vendor first crawl 2019-08-22
+DDOG,2020-10-31,new_customer_stories,1,first archive capture; vendor first crawl 2019-08-22
+DDOG,2021-01-31,new_customer_stories,1,first archive capture; vendor first crawl 2019-08-22
+DDOG,2021-04-30,new_customer_stories,0,first archive capture; vendor first crawl 2019-08-22
+DDOG,2021-07-31,new_customer_stories,15,first archive capture; vendor first crawl 2019-08-22; jump flag: 15 vs median 1 (restructure or crawl burst possible)
+DDOG,2021-10-31,new_customer_stories,4,first archive capture; vendor first crawl 2019-08-22
+DDOG,2022-01-31,new_customer_stories,2,first archive capture; vendor first crawl 2019-08-22
+DDOG,2022-04-30,new_customer_stories,1,first archive capture; vendor first crawl 2019-08-22
+DDOG,2022-07-31,new_customer_stories,1,first archive capture; vendor first crawl 2019-08-22
+DDOG,2022-10-31,new_customer_stories,0,first archive capture; vendor first crawl 2019-08-22
+DDOG,2023-01-31,new_customer_stories,1,first archive capture; vendor first crawl 2019-08-22
+DDOG,2023-04-30,new_customer_stories,0,first archive capture; vendor first crawl 2019-08-22
+DDOG,2023-07-31,new_customer_stories,0,first archive capture; vendor first crawl 2019-08-22
+DDOG,2023-10-31,new_customer_stories,4,first archive capture; vendor first crawl 2019-08-22
+DDOG,2024-01-31,new_customer_stories,10,first archive capture; vendor first crawl 2019-08-22; jump flag: 10 vs median 1.5 (restructure or crawl burst possible)
+DDOG,2024-04-30,new_customer_stories,2,first archive capture; vendor first crawl 2019-08-22
+DDOG,2024-07-31,new_customer_stories,3,first archive capture; vendor first crawl 2019-08-22
+DDOG,2024-10-31,new_customer_stories,0,first archive capture; vendor first crawl 2019-08-22
+DDOG,2025-01-31,new_customer_stories,9,first archive capture; vendor first crawl 2019-08-22
+DDOG,2025-04-30,new_customer_stories,4,first archive capture; vendor first crawl 2019-08-22
+DDOG,2025-07-31,new_customer_stories,10,first archive capture; vendor first crawl 2019-08-22
+DDOG,2025-10-31,new_customer_stories,10,first archive capture; vendor first crawl 2019-08-22
+DDOG,2026-01-31,new_customer_stories,6,first archive capture; vendor first crawl 2019-08-22
+DDOG,2026-04-30,new_customer_stories,11,first archive capture; vendor first crawl 2019-08-22
+DDOG,2026-07-31,new_customer_stories,20,first archive capture; vendor first crawl 2019-08-22
+DDOG,2026-10-31,new_customer_stories,16,first archive capture; vendor first crawl 2019-08-22
+DDOG,2027-01-31,new_customer_stories,0,first archive capture; vendor first crawl 2019-08-22; partial quarter
+ESTC,2019-10-31,cumulative_customer_names,54,running sum of the new_ series
+ESTC,2020-01-31,cumulative_customer_names,58,running sum of the new_ series
+ESTC,2020-04-30,cumulative_customer_names,60,running sum of the new_ series
+ESTC,2020-07-31,cumulative_customer_names,63,running sum of the new_ series
+ESTC,2020-10-31,cumulative_customer_names,76,running sum of the new_ series
+ESTC,2021-01-31,cumulative_customer_names,83,running sum of the new_ series
+ESTC,2021-04-30,cumulative_customer_names,84,running sum of the new_ series
+ESTC,2021-07-31,cumulative_customer_names,92,running sum of the new_ series
+ESTC,2021-10-31,cumulative_customer_names,97,running sum of the new_ series
+ESTC,2022-01-31,cumulative_customer_names,103,running sum of the new_ series
+ESTC,2022-04-30,cumulative_customer_names,103,running sum of the new_ series
+ESTC,2022-07-31,cumulative_customer_names,111,running sum of the new_ series
+ESTC,2022-10-31,cumulative_customer_names,122,running sum of the new_ series
+ESTC,2023-01-31,cumulative_customer_names,133,running sum of the new_ series
+ESTC,2023-04-30,cumulative_customer_names,136,running sum of the new_ series
+ESTC,2023-07-31,cumulative_customer_names,149,running sum of the new_ series
+ESTC,2023-10-31,cumulative_customer_names,167,running sum of the new_ series
+ESTC,2024-01-31,cumulative_customer_names,175,running sum of the new_ series
+ESTC,2024-04-30,cumulative_customer_names,183,running sum of the new_ series
+ESTC,2024-07-31,cumulative_customer_names,191,running sum of the new_ series
+ESTC,2024-10-31,cumulative_customer_names,199,running sum of the new_ series
+ESTC,2025-01-31,cumulative_customer_names,209,running sum of the new_ series
+ESTC,2025-04-30,cumulative_customer_names,217,running sum of the new_ series
+ESTC,2025-07-31,cumulative_customer_names,228,running sum of the new_ series
+ESTC,2025-10-31,cumulative_customer_names,243,running sum of the new_ series
+ESTC,2026-01-31,cumulative_customer_names,247,running sum of the new_ series
+ESTC,2026-04-30,cumulative_customer_names,264,running sum of the new_ series
+ESTC,2026-07-31,cumulative_customer_names,271,running sum of the new_ series
+ESTC,2026-10-31,cumulative_customer_names,278,running sum of the new_ series
+ESTC,2027-01-31,cumulative_customer_names,292,running sum of the new_ series
+ESTC,2019-10-31,cumulative_customer_stories,54,running sum of the new_ series
+ESTC,2020-01-31,cumulative_customer_stories,58,running sum of the new_ series
+ESTC,2020-04-30,cumulative_customer_stories,60,running sum of the new_ series
+ESTC,2020-07-31,cumulative_customer_stories,63,running sum of the new_ series
+ESTC,2020-10-31,cumulative_customer_stories,76,running sum of the new_ series
+ESTC,2021-01-31,cumulative_customer_stories,83,running sum of the new_ series
+ESTC,2021-04-30,cumulative_customer_stories,84,running sum of the new_ series
+ESTC,2021-07-31,cumulative_customer_stories,92,running sum of the new_ series
+ESTC,2021-10-31,cumulative_customer_stories,97,running sum of the new_ series
+ESTC,2022-01-31,cumulative_customer_stories,103,running sum of the new_ series
+ESTC,2022-04-30,cumulative_customer_stories,103,running sum of the new_ series
+ESTC,2022-07-31,cumulative_customer_stories,111,running sum of the new_ series
+ESTC,2022-10-31,cumulative_customer_stories,122,running sum of the new_ series
+ESTC,2023-01-31,cumulative_customer_stories,133,running sum of the new_ series
+ESTC,2023-04-30,cumulative_customer_stories,136,running sum of the new_ series
+ESTC,2023-07-31,cumulative_customer_stories,149,running sum of the new_ series
+ESTC,2023-10-31,cumulative_customer_stories,167,running sum of the new_ series
+ESTC,2024-01-31,cumulative_customer_stories,175,running sum of the new_ series
+ESTC,2024-04-30,cumulative_customer_stories,183,running sum of the new_ series
+ESTC,2024-07-31,cumulative_customer_stories,191,running sum of the new_ series
+ESTC,2024-10-31,cumulative_customer_stories,199,running sum of the new_ series
+ESTC,2025-01-31,cumulative_customer_stories,209,running sum of the new_ series
+ESTC,2025-04-30,cumulative_customer_stories,217,running sum of the new_ series
+ESTC,2025-07-31,cumulative_customer_stories,228,running sum of the new_ series
+ESTC,2025-10-31,cumulative_customer_stories,243,running sum of the new_ series
+ESTC,2026-01-31,cumulative_customer_stories,247,running sum of the new_ series
+ESTC,2026-04-30,cumulative_customer_stories,264,running sum of the new_ series
+ESTC,2026-07-31,cumulative_customer_stories,271,running sum of the new_ series
+ESTC,2026-10-31,cumulative_customer_stories,278,running sum of the new_ series
+ESTC,2027-01-31,cumulative_customer_stories,292,running sum of the new_ series
+ESTC,2019-10-31,new_customer_names,54,first archive capture; vendor first crawl 2019-09-12; left-censored: items published before the first crawl are dated here; jump flag: 54 vs median 3.5 (restructure or crawl burst possible)
+ESTC,2020-01-31,new_customer_names,4,first archive capture; vendor first crawl 2019-09-12
+ESTC,2020-04-30,new_customer_names,2,first archive capture; vendor first crawl 2019-09-12
+ESTC,2020-07-31,new_customer_names,3,first archive capture; vendor first crawl 2019-09-12
+ESTC,2020-10-31,new_customer_names,13,first archive capture; vendor first crawl 2019-09-12
+ESTC,2021-01-31,new_customer_names,7,first archive capture; vendor first crawl 2019-09-12
+ESTC,2021-04-30,new_customer_names,1,first archive capture; vendor first crawl 2019-09-12
+ESTC,2021-07-31,new_customer_names,8,first archive capture; vendor first crawl 2019-09-12
+ESTC,2021-10-31,new_customer_names,5,first archive capture; vendor first crawl 2019-09-12
+ESTC,2022-01-31,new_customer_names,6,first archive capture; vendor first crawl 2019-09-12
+ESTC,2022-04-30,new_customer_names,0,first archive capture; vendor first crawl 2019-09-12
+ESTC,2022-07-31,new_customer_names,8,first archive capture; vendor first crawl 2019-09-12
+ESTC,2022-10-31,new_customer_names,11,first archive capture; vendor first crawl 2019-09-12
+ESTC,2023-01-31,new_customer_names,11,first archive capture; vendor first crawl 2019-09-12
+ESTC,2023-04-30,new_customer_names,3,first archive capture; vendor first crawl 2019-09-12
+ESTC,2023-07-31,new_customer_names,13,first archive capture; vendor first crawl 2019-09-12
+ESTC,2023-10-31,new_customer_names,18,first archive capture; vendor first crawl 2019-09-12
+ESTC,2024-01-31,new_customer_names,8,first archive capture; vendor first crawl 2019-09-12
+ESTC,2024-04-30,new_customer_names,8,first archive capture; vendor first crawl 2019-09-12
+ESTC,2024-07-31,new_customer_names,8,first archive capture; vendor first crawl 2019-09-12
+ESTC,2024-10-31,new_customer_names,8,first archive capture; vendor first crawl 2019-09-12
+ESTC,2025-01-31,new_customer_names,10,first archive capture; vendor first crawl 2019-09-12
+ESTC,2025-04-30,new_customer_names,8,first archive capture; vendor first crawl 2019-09-12
+ESTC,2025-07-31,new_customer_names,11,first archive capture; vendor first crawl 2019-09-12
+ESTC,2025-10-31,new_customer_names,15,first archive capture; vendor first crawl 2019-09-12
+ESTC,2026-01-31,new_customer_names,4,first archive capture; vendor first crawl 2019-09-12
+ESTC,2026-04-30,new_customer_names,17,first archive capture; vendor first crawl 2019-09-12
+ESTC,2026-07-31,new_customer_names,7,first archive capture; vendor first crawl 2019-09-12
+ESTC,2026-10-31,new_customer_names,7,first archive capture; vendor first crawl 2019-09-12
+ESTC,2027-01-31,new_customer_names,14,first archive capture; vendor first crawl 2019-09-12; partial quarter
+ESTC,2019-10-31,new_customer_stories,54,first archive capture; vendor first crawl 2019-09-12; left-censored: items published before the first crawl are dated here; jump flag: 54 vs median 3.5 (restructure or crawl burst possible)
+ESTC,2020-01-31,new_customer_stories,4,first archive capture; vendor first crawl 2019-09-12
+ESTC,2020-04-30,new_customer_stories,2,first archive capture; vendor first crawl 2019-09-12
+ESTC,2020-07-31,new_customer_stories,3,first archive capture; vendor first crawl 2019-09-12
+ESTC,2020-10-31,new_customer_stories,13,first archive capture; vendor first crawl 2019-09-12
+ESTC,2021-01-31,new_customer_stories,7,first archive capture; vendor first crawl 2019-09-12
+ESTC,2021-04-30,new_customer_stories,1,first archive capture; vendor first crawl 2019-09-12
+ESTC,2021-07-31,new_customer_stories,8,first archive capture; vendor first crawl 2019-09-12
+ESTC,2021-10-31,new_customer_stories,5,first archive capture; vendor first crawl 2019-09-12
+ESTC,2022-01-31,new_customer_stories,6,first archive capture; vendor first crawl 2019-09-12
+ESTC,2022-04-30,new_customer_stories,0,first archive capture; vendor first crawl 2019-09-12
+ESTC,2022-07-31,new_customer_stories,8,first archive capture; vendor first crawl 2019-09-12
+ESTC,2022-10-31,new_customer_stories,11,first archive capture; vendor first crawl 2019-09-12
+ESTC,2023-01-31,new_customer_stories,11,first archive capture; vendor first crawl 2019-09-12
+ESTC,2023-04-30,new_customer_stories,3,first archive capture; vendor first crawl 2019-09-12
+ESTC,2023-07-31,new_customer_stories,13,first archive capture; vendor first crawl 2019-09-12
+ESTC,2023-10-31,new_customer_stories,18,first archive capture; vendor first crawl 2019-09-12
+ESTC,2024-01-31,new_customer_stories,8,first archive capture; vendor first crawl 2019-09-12
+ESTC,2024-04-30,new_customer_stories,8,first archive capture; vendor first crawl 2019-09-12
+ESTC,2024-07-31,new_customer_stories,8,first archive capture; vendor first crawl 2019-09-12
+ESTC,2024-10-31,new_customer_stories,8,first archive capture; vendor first crawl 2019-09-12
+ESTC,2025-01-31,new_customer_stories,10,first archive capture; vendor first crawl 2019-09-12
+ESTC,2025-04-30,new_customer_stories,8,first archive capture; vendor first crawl 2019-09-12
+ESTC,2025-07-31,new_customer_stories,11,first archive capture; vendor first crawl 2019-09-12
+ESTC,2025-10-31,new_customer_stories,15,first archive capture; vendor first crawl 2019-09-12
+ESTC,2026-01-31,new_customer_stories,4,first archive capture; vendor first crawl 2019-09-12
+ESTC,2026-04-30,new_customer_stories,17,first archive capture; vendor first crawl 2019-09-12
+ESTC,2026-07-31,new_customer_stories,7,first archive capture; vendor first crawl 2019-09-12
+ESTC,2026-10-31,new_customer_stories,7,first archive capture; vendor first crawl 2019-09-12
+ESTC,2027-01-31,new_customer_stories,14,first archive capture; vendor first crawl 2019-09-12; partial quarter
+MDB,2013-10-31,cumulative_customer_names,23,running sum of the new_ series
+MDB,2014-01-31,cumulative_customer_names,30,running sum of the new_ series
+MDB,2014-04-30,cumulative_customer_names,31,running sum of the new_ series
+MDB,2014-07-31,cumulative_customer_names,32,running sum of the new_ series
+MDB,2014-10-31,cumulative_customer_names,39,running sum of the new_ series
+MDB,2015-01-31,cumulative_customer_names,39,running sum of the new_ series
+MDB,2015-04-30,cumulative_customer_names,39,running sum of the new_ series
+MDB,2015-07-31,cumulative_customer_names,39,running sum of the new_ series
+MDB,2015-10-31,cumulative_customer_names,39,running sum of the new_ series
+MDB,2016-01-31,cumulative_customer_names,39,running sum of the new_ series
+MDB,2016-04-30,cumulative_customer_names,39,running sum of the new_ series
+MDB,2016-07-31,cumulative_customer_names,39,running sum of the new_ series
+MDB,2016-10-31,cumulative_customer_names,39,running sum of the new_ series
+MDB,2017-01-31,cumulative_customer_names,40,running sum of the new_ series
+MDB,2017-04-30,cumulative_customer_names,40,running sum of the new_ series
+MDB,2017-07-31,cumulative_customer_names,40,running sum of the new_ series
+MDB,2017-10-31,cumulative_customer_names,40,running sum of the new_ series
+MDB,2018-01-31,cumulative_customer_names,40,running sum of the new_ series
+MDB,2018-04-30,cumulative_customer_names,40,running sum of the new_ series
+MDB,2018-07-31,cumulative_customer_names,40,running sum of the new_ series
+MDB,2018-10-31,cumulative_customer_names,41,running sum of the new_ series
+MDB,2019-01-31,cumulative_customer_names,41,running sum of the new_ series
+MDB,2019-04-30,cumulative_customer_names,41,running sum of the new_ series
+MDB,2019-07-31,cumulative_customer_names,42,running sum of the new_ series
+MDB,2019-10-31,cumulative_customer_names,43,running sum of the new_ series
+MDB,2020-01-31,cumulative_customer_names,43,running sum of the new_ series
+MDB,2020-04-30,cumulative_customer_names,43,running sum of the new_ series
+MDB,2020-07-31,cumulative_customer_names,43,running sum of the new_ series
+MDB,2020-10-31,cumulative_customer_names,43,running sum of the new_ series
+MDB,2021-01-31,cumulative_customer_names,65,running sum of the new_ series
+MDB,2021-04-30,cumulative_customer_names,72,running sum of the new_ series
+MDB,2021-07-31,cumulative_customer_names,83,running sum of the new_ series
+MDB,2021-10-31,cumulative_customer_names,89,running sum of the new_ series
+MDB,2022-01-31,cumulative_customer_names,94,running sum of the new_ series
+MDB,2022-04-30,cumulative_customer_names,101,running sum of the new_ series
+MDB,2022-07-31,cumulative_customer_names,116,running sum of the new_ series
+MDB,2022-10-31,cumulative_customer_names,125,running sum of the new_ series
+MDB,2023-01-31,cumulative_customer_names,134,running sum of the new_ series
+MDB,2023-04-30,cumulative_customer_names,142,running sum of the new_ series
+MDB,2023-07-31,cumulative_customer_names,151,running sum of the new_ series
+MDB,2023-10-31,cumulative_customer_names,156,running sum of the new_ series
+MDB,2024-01-31,cumulative_customer_names,167,running sum of the new_ series
+MDB,2024-04-30,cumulative_customer_names,186,running sum of the new_ series
+MDB,2024-07-31,cumulative_customer_names,204,running sum of the new_ series
+MDB,2024-10-31,cumulative_customer_names,227,running sum of the new_ series
+MDB,2025-01-31,cumulative_customer_names,240,running sum of the new_ series
+MDB,2025-04-30,cumulative_customer_names,258,running sum of the new_ series
+MDB,2025-07-31,cumulative_customer_names,286,running sum of the new_ series
+MDB,2025-10-31,cumulative_customer_names,299,running sum of the new_ series
+MDB,2026-01-31,cumulative_customer_names,317,running sum of the new_ series
+MDB,2026-04-30,cumulative_customer_names,336,running sum of the new_ series
+MDB,2026-07-31,cumulative_customer_names,353,running sum of the new_ series
+MDB,2026-10-31,cumulative_customer_names,371,running sum of the new_ series
+MDB,2027-01-31,cumulative_customer_names,373,running sum of the new_ series
+MDB,2013-10-31,cumulative_customer_stories,23,running sum of the new_ series
+MDB,2014-01-31,cumulative_customer_stories,30,running sum of the new_ series
+MDB,2014-04-30,cumulative_customer_stories,31,running sum of the new_ series
+MDB,2014-07-31,cumulative_customer_stories,32,running sum of the new_ series
+MDB,2014-10-31,cumulative_customer_stories,39,running sum of the new_ series
+MDB,2015-01-31,cumulative_customer_stories,39,running sum of the new_ series
+MDB,2015-04-30,cumulative_customer_stories,39,running sum of the new_ series
+MDB,2015-07-31,cumulative_customer_stories,39,running sum of the new_ series
+MDB,2015-10-31,cumulative_customer_stories,39,running sum of the new_ series
+MDB,2016-01-31,cumulative_customer_stories,39,running sum of the new_ series
+MDB,2016-04-30,cumulative_customer_stories,39,running sum of the new_ series
+MDB,2016-07-31,cumulative_customer_stories,39,running sum of the new_ series
+MDB,2016-10-31,cumulative_customer_stories,39,running sum of the new_ series
+MDB,2017-01-31,cumulative_customer_stories,40,running sum of the new_ series
+MDB,2017-04-30,cumulative_customer_stories,40,running sum of the new_ series
+MDB,2017-07-31,cumulative_customer_stories,40,running sum of the new_ series
+MDB,2017-10-31,cumulative_customer_stories,40,running sum of the new_ series
+MDB,2018-01-31,cumulative_customer_stories,40,running sum of the new_ series
+MDB,2018-04-30,cumulative_customer_stories,40,running sum of the new_ series
+MDB,2018-07-31,cumulative_customer_stories,40,running sum of the new_ series
+MDB,2018-10-31,cumulative_customer_stories,41,running sum of the new_ series
+MDB,2019-01-31,cumulative_customer_stories,41,running sum of the new_ series
+MDB,2019-04-30,cumulative_customer_stories,41,running sum of the new_ series
+MDB,2019-07-31,cumulative_customer_stories,42,running sum of the new_ series
+MDB,2019-10-31,cumulative_customer_stories,43,running sum of the new_ series
+MDB,2020-01-31,cumulative_customer_stories,43,running sum of the new_ series
+MDB,2020-04-30,cumulative_customer_stories,43,running sum of the new_ series
+MDB,2020-07-31,cumulative_customer_stories,43,running sum of the new_ series
+MDB,2020-10-31,cumulative_customer_stories,43,running sum of the new_ series
+MDB,2021-01-31,cumulative_customer_stories,65,running sum of the new_ series
+MDB,2021-04-30,cumulative_customer_stories,72,running sum of the new_ series
+MDB,2021-07-31,cumulative_customer_stories,83,running sum of the new_ series
+MDB,2021-10-31,cumulative_customer_stories,89,running sum of the new_ series
+MDB,2022-01-31,cumulative_customer_stories,94,running sum of the new_ series
+MDB,2022-04-30,cumulative_customer_stories,101,running sum of the new_ series
+MDB,2022-07-31,cumulative_customer_stories,116,running sum of the new_ series
+MDB,2022-10-31,cumulative_customer_stories,125,running sum of the new_ series
+MDB,2023-01-31,cumulative_customer_stories,134,running sum of the new_ series
+MDB,2023-04-30,cumulative_customer_stories,142,running sum of the new_ series
+MDB,2023-07-31,cumulative_customer_stories,151,running sum of the new_ series
+MDB,2023-10-31,cumulative_customer_stories,156,running sum of the new_ series
+MDB,2024-01-31,cumulative_customer_stories,167,running sum of the new_ series
+MDB,2024-04-30,cumulative_customer_stories,186,running sum of the new_ series
+MDB,2024-07-31,cumulative_customer_stories,204,running sum of the new_ series
+MDB,2024-10-31,cumulative_customer_stories,227,running sum of the new_ series
+MDB,2025-01-31,cumulative_customer_stories,240,running sum of the new_ series
+MDB,2025-04-30,cumulative_customer_stories,258,running sum of the new_ series
+MDB,2025-07-31,cumulative_customer_stories,286,running sum of the new_ series
+MDB,2025-10-31,cumulative_customer_stories,299,running sum of the new_ series
+MDB,2026-01-31,cumulative_customer_stories,317,running sum of the new_ series
+MDB,2026-04-30,cumulative_customer_stories,336,running sum of the new_ series
+MDB,2026-07-31,cumulative_customer_stories,353,running sum of the new_ series
+MDB,2026-10-31,cumulative_customer_stories,371,running sum of the new_ series
+MDB,2027-01-31,cumulative_customer_stories,373,running sum of the new_ series
+MDB,2013-10-31,new_customer_names,23,first archive capture; vendor first crawl 2013-09-01; left-censored: items published before the first crawl are dated here; jump flag: 23 vs median 4 (restructure or crawl burst possible)
+MDB,2014-01-31,new_customer_names,7,first archive capture; vendor first crawl 2013-09-01
+MDB,2014-04-30,new_customer_names,1,first archive capture; vendor first crawl 2013-09-01
+MDB,2014-07-31,new_customer_names,1,first archive capture; vendor first crawl 2013-09-01
+MDB,2014-10-31,new_customer_names,7,first archive capture; vendor first crawl 2013-09-01
+MDB,2015-01-31,new_customer_names,0,first archive capture; vendor first crawl 2013-09-01
+MDB,2015-04-30,new_customer_names,0,first archive capture; vendor first crawl 2013-09-01
+MDB,2015-07-31,new_customer_names,0,first archive capture; vendor first crawl 2013-09-01
+MDB,2015-10-31,new_customer_names,0,first archive capture; vendor first crawl 2013-09-01
+MDB,2016-01-31,new_customer_names,0,first archive capture; vendor first crawl 2013-09-01
+MDB,2016-04-30,new_customer_names,0,first archive capture; vendor first crawl 2013-09-01
+MDB,2016-07-31,new_customer_names,0,first archive capture; vendor first crawl 2013-09-01
+MDB,2016-10-31,new_customer_names,0,first archive capture; vendor first crawl 2013-09-01
+MDB,2017-01-31,new_customer_names,1,first archive capture; vendor first crawl 2013-09-01
+MDB,2017-04-30,new_customer_names,0,first archive capture; vendor first crawl 2013-09-01
+MDB,2017-07-31,new_customer_names,0,first archive capture; vendor first crawl 2013-09-01
+MDB,2017-10-31,new_customer_names,0,first archive capture; vendor first crawl 2013-09-01
+MDB,2018-01-31,new_customer_names,0,first archive capture; vendor first crawl 2013-09-01
+MDB,2018-04-30,new_customer_names,0,first archive capture; vendor first crawl 2013-09-01
+MDB,2018-07-31,new_customer_names,0,first archive capture; vendor first crawl 2013-09-01
+MDB,2018-10-31,new_customer_names,1,first archive capture; vendor first crawl 2013-09-01
+MDB,2019-01-31,new_customer_names,0,first archive capture; vendor first crawl 2013-09-01
+MDB,2019-04-30,new_customer_names,0,first archive capture; vendor first crawl 2013-09-01
+MDB,2019-07-31,new_customer_names,1,first archive capture; vendor first crawl 2013-09-01
+MDB,2019-10-31,new_customer_names,1,first archive capture; vendor first crawl 2013-09-01
+MDB,2020-01-31,new_customer_names,0,first archive capture; vendor first crawl 2013-09-01
+MDB,2020-04-30,new_customer_names,0,first archive capture; vendor first crawl 2013-09-01
+MDB,2020-07-31,new_customer_names,0,first archive capture; vendor first crawl 2013-09-01
+MDB,2020-10-31,new_customer_names,0,first archive capture; vendor first crawl 2013-09-01
+MDB,2021-01-31,new_customer_names,22,first archive capture; vendor first crawl 2013-09-01; jump flag: 22 vs median 2.5 (restructure or crawl burst possible)
+MDB,2021-04-30,new_customer_names,7,first archive capture; vendor first crawl 2013-09-01
+MDB,2021-07-31,new_customer_names,11,first archive capture; vendor first crawl 2013-09-01
+MDB,2021-10-31,new_customer_names,6,first archive capture; vendor first crawl 2013-09-01
+MDB,2022-01-31,new_customer_names,5,first archive capture; vendor first crawl 2013-09-01
+MDB,2022-04-30,new_customer_names,7,first archive capture; vendor first crawl 2013-09-01
+MDB,2022-07-31,new_customer_names,15,first archive capture; vendor first crawl 2013-09-01
+MDB,2022-10-31,new_customer_names,9,first archive capture; vendor first crawl 2013-09-01
+MDB,2023-01-31,new_customer_names,9,first archive capture; vendor first crawl 2013-09-01
+MDB,2023-04-30,new_customer_names,8,first archive capture; vendor first crawl 2013-09-01
+MDB,2023-07-31,new_customer_names,9,first archive capture; vendor first crawl 2013-09-01
+MDB,2023-10-31,new_customer_names,5,first archive capture; vendor first crawl 2013-09-01
+MDB,2024-01-31,new_customer_names,11,first archive capture; vendor first crawl 2013-09-01
+MDB,2024-04-30,new_customer_names,19,first archive capture; vendor first crawl 2013-09-01
+MDB,2024-07-31,new_customer_names,18,first archive capture; vendor first crawl 2013-09-01
+MDB,2024-10-31,new_customer_names,23,first archive capture; vendor first crawl 2013-09-01
+MDB,2025-01-31,new_customer_names,13,first archive capture; vendor first crawl 2013-09-01
+MDB,2025-04-30,new_customer_names,18,first archive capture; vendor first crawl 2013-09-01
+MDB,2025-07-31,new_customer_names,28,first archive capture; vendor first crawl 2013-09-01
+MDB,2025-10-31,new_customer_names,13,first archive capture; vendor first crawl 2013-09-01
+MDB,2026-01-31,new_customer_names,18,first archive capture; vendor first crawl 2013-09-01
+MDB,2026-04-30,new_customer_names,19,first archive capture; vendor first crawl 2013-09-01
+MDB,2026-07-31,new_customer_names,17,first archive capture; vendor first crawl 2013-09-01
+MDB,2026-10-31,new_customer_names,18,first archive capture; vendor first crawl 2013-09-01
+MDB,2027-01-31,new_customer_names,2,first archive capture; vendor first crawl 2013-09-01; partial quarter
+MDB,2013-10-31,new_customer_stories,23,first archive capture; vendor first crawl 2013-09-01; left-censored: items published before the first crawl are dated here; jump flag: 23 vs median 4 (restructure or crawl burst possible)
+MDB,2014-01-31,new_customer_stories,7,first archive capture; vendor first crawl 2013-09-01
+MDB,2014-04-30,new_customer_stories,1,first archive capture; vendor first crawl 2013-09-01
+MDB,2014-07-31,new_customer_stories,1,first archive capture; vendor first crawl 2013-09-01
+MDB,2014-10-31,new_customer_stories,7,first archive capture; vendor first crawl 2013-09-01
+MDB,2015-01-31,new_customer_stories,0,first archive capture; vendor first crawl 2013-09-01
+MDB,2015-04-30,new_customer_stories,0,first archive capture; vendor first crawl 2013-09-01
+MDB,2015-07-31,new_customer_stories,0,first archive capture; vendor first crawl 2013-09-01
+MDB,2015-10-31,new_customer_stories,0,first archive capture; vendor first crawl 2013-09-01
+MDB,2016-01-31,new_customer_stories,0,first archive capture; vendor first crawl 2013-09-01
+MDB,2016-04-30,new_customer_stories,0,first archive capture; vendor first crawl 2013-09-01
+MDB,2016-07-31,new_customer_stories,0,first archive capture; vendor first crawl 2013-09-01
+MDB,2016-10-31,new_customer_stories,0,first archive capture; vendor first crawl 2013-09-01
+MDB,2017-01-31,new_customer_stories,1,first archive capture; vendor first crawl 2013-09-01
+MDB,2017-04-30,new_customer_stories,0,first archive capture; vendor first crawl 2013-09-01
+MDB,2017-07-31,new_customer_stories,0,first archive capture; vendor first crawl 2013-09-01
+MDB,2017-10-31,new_customer_stories,0,first archive capture; vendor first crawl 2013-09-01
+MDB,2018-01-31,new_customer_stories,0,first archive capture; vendor first crawl 2013-09-01
+MDB,2018-04-30,new_customer_stories,0,first archive capture; vendor first crawl 2013-09-01
+MDB,2018-07-31,new_customer_stories,0,first archive capture; vendor first crawl 2013-09-01
+MDB,2018-10-31,new_customer_stories,1,first archive capture; vendor first crawl 2013-09-01
+MDB,2019-01-31,new_customer_stories,0,first archive capture; vendor first crawl 2013-09-01
+MDB,2019-04-30,new_customer_stories,0,first archive capture; vendor first crawl 2013-09-01
+MDB,2019-07-31,new_customer_stories,1,first archive capture; vendor first crawl 2013-09-01
+MDB,2019-10-31,new_customer_stories,1,first archive capture; vendor first crawl 2013-09-01
+MDB,2020-01-31,new_customer_stories,0,first archive capture; vendor first crawl 2013-09-01
+MDB,2020-04-30,new_customer_stories,0,first archive capture; vendor first crawl 2013-09-01
+MDB,2020-07-31,new_customer_stories,0,first archive capture; vendor first crawl 2013-09-01
+MDB,2020-10-31,new_customer_stories,0,first archive capture; vendor first crawl 2013-09-01
+MDB,2021-01-31,new_customer_stories,22,first archive capture; vendor first crawl 2013-09-01; jump flag: 22 vs median 2.5 (restructure or crawl burst possible)
+MDB,2021-04-30,new_customer_stories,7,first archive capture; vendor first crawl 2013-09-01
+MDB,2021-07-31,new_customer_stories,11,first archive capture; vendor first crawl 2013-09-01
+MDB,2021-10-31,new_customer_stories,6,first archive capture; vendor first crawl 2013-09-01
+MDB,2022-01-31,new_customer_stories,5,first archive capture; vendor first crawl 2013-09-01
+MDB,2022-04-30,new_customer_stories,7,first archive capture; vendor first crawl 2013-09-01
+MDB,2022-07-31,new_customer_stories,15,first archive capture; vendor first crawl 2013-09-01
+MDB,2022-10-31,new_customer_stories,9,first archive capture; vendor first crawl 2013-09-01
+MDB,2023-01-31,new_customer_stories,9,first archive capture; vendor first crawl 2013-09-01
+MDB,2023-04-30,new_customer_stories,8,first archive capture; vendor first crawl 2013-09-01
+MDB,2023-07-31,new_customer_stories,9,first archive capture; vendor first crawl 2013-09-01
+MDB,2023-10-31,new_customer_stories,5,first archive capture; vendor first crawl 2013-09-01
+MDB,2024-01-31,new_customer_stories,11,first archive capture; vendor first crawl 2013-09-01
+MDB,2024-04-30,new_customer_stories,19,first archive capture; vendor first crawl 2013-09-01
+MDB,2024-07-31,new_customer_stories,18,first archive capture; vendor first crawl 2013-09-01
+MDB,2024-10-31,new_customer_stories,23,first archive capture; vendor first crawl 2013-09-01
+MDB,2025-01-31,new_customer_stories,13,first archive capture; vendor first crawl 2013-09-01
+MDB,2025-04-30,new_customer_stories,18,first archive capture; vendor first crawl 2013-09-01
+MDB,2025-07-31,new_customer_stories,28,first archive capture; vendor first crawl 2013-09-01
+MDB,2025-10-31,new_customer_stories,13,first archive capture; vendor first crawl 2013-09-01
+MDB,2026-01-31,new_customer_stories,18,first archive capture; vendor first crawl 2013-09-01
+MDB,2026-04-30,new_customer_stories,19,first archive capture; vendor first crawl 2013-09-01
+MDB,2026-07-31,new_customer_stories,17,first archive capture; vendor first crawl 2013-09-01
+MDB,2026-10-31,new_customer_stories,18,first archive capture; vendor first crawl 2013-09-01
+MDB,2027-01-31,new_customer_stories,2,first archive capture; vendor first crawl 2013-09-01; partial quarter
+SNOW,2019-04-30,cumulative_customer_names,1,running sum of the new_ series
+SNOW,2019-07-31,cumulative_customer_names,37,running sum of the new_ series
+SNOW,2019-10-31,cumulative_customer_names,49,running sum of the new_ series
+SNOW,2020-01-31,cumulative_customer_names,56,running sum of the new_ series
+SNOW,2020-04-30,cumulative_customer_names,63,running sum of the new_ series
+SNOW,2020-07-31,cumulative_customer_names,71,running sum of the new_ series
+SNOW,2020-10-31,cumulative_customer_names,101,running sum of the new_ series
+SNOW,2021-01-31,cumulative_customer_names,119,running sum of the new_ series
+SNOW,2021-04-30,cumulative_customer_names,136,running sum of the new_ series
+SNOW,2021-07-31,cumulative_customer_names,147,running sum of the new_ series
+SNOW,2021-10-31,cumulative_customer_names,159,running sum of the new_ series
+SNOW,2022-01-31,cumulative_customer_names,172,running sum of the new_ series
+SNOW,2022-04-30,cumulative_customer_names,180,running sum of the new_ series
+SNOW,2022-07-31,cumulative_customer_names,189,running sum of the new_ series
+SNOW,2022-10-31,cumulative_customer_names,195,running sum of the new_ series
+SNOW,2023-01-31,cumulative_customer_names,208,running sum of the new_ series
+SNOW,2023-04-30,cumulative_customer_names,213,running sum of the new_ series
+SNOW,2023-07-31,cumulative_customer_names,214,running sum of the new_ series
+SNOW,2023-10-31,cumulative_customer_names,214,running sum of the new_ series
+SNOW,2024-01-31,cumulative_customer_names,239,running sum of the new_ series
+SNOW,2024-04-30,cumulative_customer_names,265,running sum of the new_ series
+SNOW,2024-07-31,cumulative_customer_names,280,running sum of the new_ series
+SNOW,2024-10-31,cumulative_customer_names,290,running sum of the new_ series
+SNOW,2025-01-31,cumulative_customer_names,306,running sum of the new_ series
+SNOW,2025-04-30,cumulative_customer_names,320,running sum of the new_ series
+SNOW,2025-07-31,cumulative_customer_names,336,running sum of the new_ series
+SNOW,2025-10-31,cumulative_customer_names,351,running sum of the new_ series
+SNOW,2026-01-31,cumulative_customer_names,357,running sum of the new_ series
+SNOW,2026-04-30,cumulative_customer_names,367,running sum of the new_ series
+SNOW,2026-07-31,cumulative_customer_names,372,running sum of the new_ series
+SNOW,2026-10-31,cumulative_customer_names,378,running sum of the new_ series
+SNOW,2027-01-31,cumulative_customer_names,379,running sum of the new_ series
+SNOW,2019-04-30,cumulative_customer_stories,1,running sum of the new_ series
+SNOW,2019-07-31,cumulative_customer_stories,37,running sum of the new_ series
+SNOW,2019-10-31,cumulative_customer_stories,49,running sum of the new_ series
+SNOW,2020-01-31,cumulative_customer_stories,56,running sum of the new_ series
+SNOW,2020-04-30,cumulative_customer_stories,63,running sum of the new_ series
+SNOW,2020-07-31,cumulative_customer_stories,71,running sum of the new_ series
+SNOW,2020-10-31,cumulative_customer_stories,101,running sum of the new_ series
+SNOW,2021-01-31,cumulative_customer_stories,119,running sum of the new_ series
+SNOW,2021-04-30,cumulative_customer_stories,136,running sum of the new_ series
+SNOW,2021-07-31,cumulative_customer_stories,147,running sum of the new_ series
+SNOW,2021-10-31,cumulative_customer_stories,159,running sum of the new_ series
+SNOW,2022-01-31,cumulative_customer_stories,172,running sum of the new_ series
+SNOW,2022-04-30,cumulative_customer_stories,180,running sum of the new_ series
+SNOW,2022-07-31,cumulative_customer_stories,189,running sum of the new_ series
+SNOW,2022-10-31,cumulative_customer_stories,195,running sum of the new_ series
+SNOW,2023-01-31,cumulative_customer_stories,208,running sum of the new_ series
+SNOW,2023-04-30,cumulative_customer_stories,213,running sum of the new_ series
+SNOW,2023-07-31,cumulative_customer_stories,214,running sum of the new_ series
+SNOW,2023-10-31,cumulative_customer_stories,214,running sum of the new_ series
+SNOW,2024-01-31,cumulative_customer_stories,239,running sum of the new_ series
+SNOW,2024-04-30,cumulative_customer_stories,265,running sum of the new_ series
+SNOW,2024-07-31,cumulative_customer_stories,280,running sum of the new_ series
+SNOW,2024-10-31,cumulative_customer_stories,290,running sum of the new_ series
+SNOW,2025-01-31,cumulative_customer_stories,306,running sum of the new_ series
+SNOW,2025-04-30,cumulative_customer_stories,320,running sum of the new_ series
+SNOW,2025-07-31,cumulative_customer_stories,336,running sum of the new_ series
+SNOW,2025-10-31,cumulative_customer_stories,351,running sum of the new_ series
+SNOW,2026-01-31,cumulative_customer_stories,357,running sum of the new_ series
+SNOW,2026-04-30,cumulative_customer_stories,367,running sum of the new_ series
+SNOW,2026-07-31,cumulative_customer_stories,372,running sum of the new_ series
+SNOW,2026-10-31,cumulative_customer_stories,378,running sum of the new_ series
+SNOW,2027-01-31,cumulative_customer_stories,379,running sum of the new_ series
+SNOW,2019-04-30,new_customer_names,1,first archive capture; vendor first crawl 2019-04-05; left-censored: items published before the first crawl are dated here
+SNOW,2019-07-31,new_customer_names,36,first archive capture; vendor first crawl 2019-04-05; jump flag: 36 vs median 7 (restructure or crawl burst possible)
+SNOW,2019-10-31,new_customer_names,12,first archive capture; vendor first crawl 2019-04-05
+SNOW,2020-01-31,new_customer_names,7,first archive capture; vendor first crawl 2019-04-05
+SNOW,2020-04-30,new_customer_names,7,first archive capture; vendor first crawl 2019-04-05
+SNOW,2020-07-31,new_customer_names,8,first archive capture; vendor first crawl 2019-04-05
+SNOW,2020-10-31,new_customer_names,30,first archive capture; vendor first crawl 2019-04-05
+SNOW,2021-01-31,new_customer_names,18,first archive capture; vendor first crawl 2019-04-05
+SNOW,2021-04-30,new_customer_names,17,first archive capture; vendor first crawl 2019-04-05
+SNOW,2021-07-31,new_customer_names,11,first archive capture; vendor first crawl 2019-04-05
+SNOW,2021-10-31,new_customer_names,12,first archive capture; vendor first crawl 2019-04-05
+SNOW,2022-01-31,new_customer_names,13,first archive capture; vendor first crawl 2019-04-05
+SNOW,2022-04-30,new_customer_names,8,first archive capture; vendor first crawl 2019-04-05
+SNOW,2022-07-31,new_customer_names,9,first archive capture; vendor first crawl 2019-04-05
+SNOW,2022-10-31,new_customer_names,6,first archive capture; vendor first crawl 2019-04-05
+SNOW,2023-01-31,new_customer_names,13,first archive capture; vendor first crawl 2019-04-05
+SNOW,2023-04-30,new_customer_names,5,first archive capture; vendor first crawl 2019-04-05
+SNOW,2023-07-31,new_customer_names,1,first archive capture; vendor first crawl 2019-04-05
+SNOW,2023-10-31,new_customer_names,0,first archive capture; vendor first crawl 2019-04-05
+SNOW,2024-01-31,new_customer_names,25,first archive capture; vendor first crawl 2019-04-05
+SNOW,2024-04-30,new_customer_names,26,first archive capture; vendor first crawl 2019-04-05
+SNOW,2024-07-31,new_customer_names,15,first archive capture; vendor first crawl 2019-04-05
+SNOW,2024-10-31,new_customer_names,10,first archive capture; vendor first crawl 2019-04-05
+SNOW,2025-01-31,new_customer_names,16,first archive capture; vendor first crawl 2019-04-05
+SNOW,2025-04-30,new_customer_names,14,first archive capture; vendor first crawl 2019-04-05
+SNOW,2025-07-31,new_customer_names,16,first archive capture; vendor first crawl 2019-04-05
+SNOW,2025-10-31,new_customer_names,15,first archive capture; vendor first crawl 2019-04-05
+SNOW,2026-01-31,new_customer_names,6,first archive capture; vendor first crawl 2019-04-05
+SNOW,2026-04-30,new_customer_names,10,first archive capture; vendor first crawl 2019-04-05
+SNOW,2026-07-31,new_customer_names,5,first archive capture; vendor first crawl 2019-04-05
+SNOW,2026-10-31,new_customer_names,6,first archive capture; vendor first crawl 2019-04-05
+SNOW,2027-01-31,new_customer_names,1,first archive capture; vendor first crawl 2019-04-05; partial quarter
+SNOW,2019-04-30,new_customer_stories,1,first archive capture; vendor first crawl 2019-04-05; left-censored: items published before the first crawl are dated here
+SNOW,2019-07-31,new_customer_stories,36,first archive capture; vendor first crawl 2019-04-05; jump flag: 36 vs median 7 (restructure or crawl burst possible)
+SNOW,2019-10-31,new_customer_stories,12,first archive capture; vendor first crawl 2019-04-05
+SNOW,2020-01-31,new_customer_stories,7,first archive capture; vendor first crawl 2019-04-05
+SNOW,2020-04-30,new_customer_stories,7,first archive capture; vendor first crawl 2019-04-05
+SNOW,2020-07-31,new_customer_stories,8,first archive capture; vendor first crawl 2019-04-05
+SNOW,2020-10-31,new_customer_stories,30,first archive capture; vendor first crawl 2019-04-05
+SNOW,2021-01-31,new_customer_stories,18,first archive capture; vendor first crawl 2019-04-05
+SNOW,2021-04-30,new_customer_stories,17,first archive capture; vendor first crawl 2019-04-05
+SNOW,2021-07-31,new_customer_stories,11,first archive capture; vendor first crawl 2019-04-05
+SNOW,2021-10-31,new_customer_stories,12,first archive capture; vendor first crawl 2019-04-05
+SNOW,2022-01-31,new_customer_stories,13,first archive capture; vendor first crawl 2019-04-05
+SNOW,2022-04-30,new_customer_stories,8,first archive capture; vendor first crawl 2019-04-05
+SNOW,2022-07-31,new_customer_stories,9,first archive capture; vendor first crawl 2019-04-05
+SNOW,2022-10-31,new_customer_stories,6,first archive capture; vendor first crawl 2019-04-05
+SNOW,2023-01-31,new_customer_stories,13,first archive capture; vendor first crawl 2019-04-05
+SNOW,2023-04-30,new_customer_stories,5,first archive capture; vendor first crawl 2019-04-05
+SNOW,2023-07-31,new_customer_stories,1,first archive capture; vendor first crawl 2019-04-05
+SNOW,2023-10-31,new_customer_stories,0,first archive capture; vendor first crawl 2019-04-05
+SNOW,2024-01-31,new_customer_stories,25,first archive capture; vendor first crawl 2019-04-05
+SNOW,2024-04-30,new_customer_stories,26,first archive capture; vendor first crawl 2019-04-05
+SNOW,2024-07-31,new_customer_stories,15,first archive capture; vendor first crawl 2019-04-05
+SNOW,2024-10-31,new_customer_stories,10,first archive capture; vendor first crawl 2019-04-05
+SNOW,2025-01-31,new_customer_stories,16,first archive capture; vendor first crawl 2019-04-05
+SNOW,2025-04-30,new_customer_stories,14,first archive capture; vendor first crawl 2019-04-05
+SNOW,2025-07-31,new_customer_stories,16,first archive capture; vendor first crawl 2019-04-05
+SNOW,2025-10-31,new_customer_stories,15,first archive capture; vendor first crawl 2019-04-05
+SNOW,2026-01-31,new_customer_stories,6,first archive capture; vendor first crawl 2019-04-05
+SNOW,2026-04-30,new_customer_stories,10,first archive capture; vendor first crawl 2019-04-05
+SNOW,2026-07-31,new_customer_stories,5,first archive capture; vendor first crawl 2019-04-05
+SNOW,2026-10-31,new_customer_stories,6,first archive capture; vendor first crawl 2019-04-05
+SNOW,2027-01-31,new_customer_stories,1,first archive capture; vendor first crawl 2019-04-05; partial quarter

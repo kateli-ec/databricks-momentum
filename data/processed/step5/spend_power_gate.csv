@@ -1,0 +1,3 @@
+id,source,refclass_cases,plausible_r_refclass,dbx_origins,required_r_80pct_power,passes_gate,dbx_r_for_reference,n_needed_for_plausible_r
+d_snow,Snowflake panel: change in Snowflake's YoY growth in the target quarter,104,-0.0396,21,0.5783,False,0.5491,5001
+d_market,Hyperscaler / market spend proxy: change in the reference class's median YoY in the target quarter,173,-0.2257,22,0.5665,False,-0.0425,152

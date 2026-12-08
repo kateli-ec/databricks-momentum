@@ -1,0 +1,3 @@
+family,variant,lead,target,kind,panel_ratio,panel_comps_better,history_quarters,dbx_tests,dbx_share_improved,dbx_mae_base_pp,dbx_mae_signal_pp,passes_dbx
+npm,share_peers,0,qoq,relative,0.9769534254032932,4 of 5,15,7,0.82275,3.274988655651376,2.9066562284908413,True
+npm,share_peermed,0,yoy,relative,0.9736092823011504,3 of 4,12,4,0.235,4.3877420267869285,4.850859192413788,False

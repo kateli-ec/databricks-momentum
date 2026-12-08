@@ -1,0 +1,9 @@
+{
+  "any_variant_replaces_c2": false,
+  "ranking_tiers": {
+    "Not predictive": 10,
+    "Passes a test with the wrong sign (treated as chance)": 3,
+    "Predictive": 1,
+    "Tracks the story, not predictive": 2
+  }
+}

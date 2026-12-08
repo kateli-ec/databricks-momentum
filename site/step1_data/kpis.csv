@@ -1,0 +1,7 @@
+kpi,label,value,unit,as_of,is_floor,source_url,usd
+run_rate,Revenue run-rate,7000,usd_m,2026-07-31,True,https://www.databricks.com/company/newsroom/press-releases/databricks-grows-80-yoy-surpasses-7b-revenue-run-rate-scales,7000000000.0
+yoy,YoY growth,80,pct,2026-07-31,True,https://www.databricks.com/company/newsroom/press-releases/databricks-grows-80-yoy-surpasses-7b-revenue-run-rate-scales,
+cust_1m,Customers >$1M,1000,count,2026-07-31,True,https://www.databricks.com/company/newsroom/press-releases/databricks-grows-80-yoy-surpasses-7b-revenue-run-rate-scales,
+cust_10m,Customers >$10M,100,count,2026-07-31,True,https://www.databricks.com/company/newsroom/press-releases/databricks-grows-80-yoy-surpasses-7b-revenue-run-rate-scales,
+valuation,Last round valuation,190000,usd_m,2026-08-13,False,https://www.databricks.com/company/newsroom/press-releases/databricks-grows-80-yoy-surpasses-7b-revenue-run-rate-scales,190000000000.0
+nrr,Net revenue retention,140,pct,2026-01-31,True,https://databricks.com/company/newsroom/press-releases/databricks-grows-65-yoy-surpasses-5-4-billion-revenue-run-rate,

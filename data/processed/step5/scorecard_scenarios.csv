@@ -1,0 +1,13 @@
+id,fiscal_quarter,scenario,rr,yoy_pct,likely_headline_usd_m,conservative_headline_usd_m,likely_growth_floor_pct,wording
+Q3 FY27-Bear,Q3 FY27,"Bear (base, 10th pct)",7840.42,63.74,7800,7500,60,"Grows >60% YoY, surpasses $7.8B revenue run-rate (or $7.5B if rounded to a half billion)"
+Q3 FY27-Base,Q3 FY27,"Base (median of six models, C2)",8437.99,76.17,8400,8000,75,"Grows >75% YoY, surpasses $8.4B revenue run-rate (or $8.0B if rounded to a half billion)"
+Q3 FY27-Growth holds,Q3 FY27,"Growth holds (B1, former base)",8655.77,80.90,8600,8500,80,"Grows >80% YoY, surpasses $8.6B revenue run-rate (or $8.5B if rounded to a half billion)"
+Q3 FY27-Bull,Q3 FY27,"Bull (base, 90th pct)",8932.40,86.67,8900,8500,85,"Grows >85% YoY, surpasses $8.9B revenue run-rate (or $8.5B if rounded to a half billion)"
+Q3 FY27-Downside,Q3 FY27,Downside (lead fades like peers),8393.46,75.32,8300,8000,75,"Grows >75% YoY, surpasses $8.3B revenue run-rate (or $8.0B if rounded to a half billion)"
+Q3 FY27-Pre-registered nowcast,Q3 FY27,Pre-registered nowcast (trend only),8527.92,78.12,8500,8500,75,"Grows >75% YoY, surpasses $8.5B revenue run-rate (or $8.5B if rounded to a half billion)"
+Q4 FY27-Bear,Q4 FY27,"Bear (base, 10th pct)",8277.32,51.22,8200,8000,50,"Grows >50% YoY, surpasses $8.2B revenue run-rate (or $8.0B if rounded to a half billion)"
+Q4 FY27-Base,Q4 FY27,"Base (median of six models, C2)",9498.49,73.42,9400,9000,70,"Grows >70% YoY, surpasses $9.4B revenue run-rate (or $9.0B if rounded to a half billion)"
+Q4 FY27-Growth holds,Q4 FY27,"Growth holds (B1, former base)",9928.38,81.32,9900,9500,80,"Grows >80% YoY, surpasses $9.9B revenue run-rate (or $9.5B if rounded to a half billion)"
+Q4 FY27-Bull,Q4 FY27,"Bull (base, 90th pct)",10254.48,87.21,10200,10000,85,"Grows >85% YoY, surpasses $10.2B revenue run-rate (or $10.0B if rounded to a half billion)"
+Q4 FY27-Downside,Q4 FY27,Downside (lead fades like peers),9229.98,69.03,9200,9000,65,"Grows >65% YoY, surpasses $9.2B revenue run-rate (or $9.0B if rounded to a half billion)"
+Q4 FY27-Pre-registered nowcast,Q4 FY27,Pre-registered nowcast (trend only),9850.26,79.93,9800,9500,75,"Grows >75% YoY, surpasses $9.8B revenue run-rate (or $9.5B if rounded to a half billion)"

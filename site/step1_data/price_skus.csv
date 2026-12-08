@@ -1,0 +1,50 @@
+product_line,sku,start_price_usd,unit,cloud,tier,serverless,source_url
+Data Engineering,Jobs Classic clusters (Jobs Compute / Jobs Compute Photon),0.15,$/DBU,AWS,Premium,classic,https://www.databricks.com/product/pricing/lakeflow-jobs
+Data Engineering,Jobs Serverless (Performance Optimized & Standard modes),0.35,$/DBU,AWS,Premium,serverless,https://www.databricks.com/product/pricing/lakeflow-jobs
+Data Engineering,Classic Core,0.20,$/DBU,AWS,Premium,classic,https://www.databricks.com/product/pricing/lakeflow-pipelines
+Data Engineering,Classic Pro,0.25,$/DBU,AWS,Premium,classic,https://www.databricks.com/product/pricing/lakeflow-pipelines
+Data Engineering,Classic Advanced,0.36,$/DBU,AWS,Premium,classic,https://www.databricks.com/product/pricing/lakeflow-pipelines
+Data Engineering,Serverless,0.35,$/DBU,AWS,Premium,serverless,https://www.databricks.com/product/pricing/lakeflow-pipelines
+Data Engineering,Managed Connectors (free tier 100 DBUs/workspace/day),0.35,$/DBU,AWS,Premium,serverless,https://www.databricks.com/product/pricing/lakeflow-connect
+Data Engineering,Zerobus Ingest,0.050,$/GB,AWS,Premium,serverless,https://www.databricks.com/product/pricing/lakeflow-connect
+Data Engineering,Zerobus OTEL Ingest,0.078,$/GB,AWS,Premium,serverless,https://www.databricks.com/product/pricing/lakeflow-connect
+Data Warehousing,SQL Classic,0.22,$/DBU,AWS,Premium,classic,https://www.databricks.com/product/pricing/databricks-lakehouse
+Data Warehousing,SQL Pro,0.55,$/DBU,AWS,Premium,classic,https://www.databricks.com/product/pricing/databricks-lakehouse
+Data Warehousing,SQL Serverless,0.70,$/DBU,AWS,Premium,serverless,https://www.databricks.com/product/pricing/databricks-lakehouse
+Data Warehousing,Lakehouse RT (promo 30% off until Jan 31 2027),0.55,$/DBU,AWS,Premium,serverless,https://www.databricks.com/product/pricing/databricks-lakehouse
+Interactive workloads,Classic All-Purpose Clusters (incl. Photon),0.55,$/DBU,AWS,Premium,classic,https://www.databricks.com/product/pricing/datascience-ml
+Interactive workloads,Serverless (interactive),0.75,$/DBU,AWS,Premium,serverless,https://www.databricks.com/product/pricing/datascience-ml
+Interactive workloads,App Capacity,0.75,$/DBU,AWS,Premium,serverless,https://www.databricks.com/product/pricing/databricks-apps
+Operational Database,Lakebase Compute (autoscaling; promo 50% off until Jan 31 2027),0.092,$/CU-hour,AWS,Premium,serverless,https://www.databricks.com/product/pricing/lakebase
+Operational Database,Lakebase Compute Always-On,0.069,$/CU-hour,AWS,Premium,serverless,https://www.databricks.com/product/pricing/lakebase
+Operational Database,Database storage,0.345,$/GB-month,AWS,Premium,serverless,https://www.databricks.com/product/pricing/lakebase
+Operational Database,PITR storage,0.200,$/GB-month,AWS,Premium,serverless,https://www.databricks.com/product/pricing/lakebase
+Operational Database,Snapshot storage,0.090,$/GB-month,AWS,Premium,serverless,https://www.databricks.com/product/pricing/lakebase
+Artificial Intelligence,CPU Serving,0.070,$/DBU,AWS,Premium,serverless,https://www.databricks.com/product/pricing/model-serving
+Artificial Intelligence,GPU Serving,0.070,$/DBU,AWS,Premium,serverless,https://www.databricks.com/product/pricing/model-serving
+Artificial Intelligence,Pay-per-token / Provisioned Throughput / Batch (model-specific DBU counts),0.070,$/DBU,AWS,Premium,serverless,https://www.databricks.com/product/pricing/foundation-model-serving
+Artificial Intelligence,Knowledge Assistant,0.150,$/answer,AWS,Premium,serverless,https://www.databricks.com/product/pricing/agent-bricks
+Artificial Intelligence,Supervisor Agent,0.070,$/DBU,AWS,Premium,serverless,https://www.databricks.com/product/pricing/agent-bricks
+Artificial Intelligence,AI Parse Document,0.070,$/DBU,AWS,Premium,serverless,https://www.databricks.com/product/pricing/ai-functions
+Artificial Intelligence,AI Extract,0.070,$/DBU,AWS,Premium,serverless,https://www.databricks.com/product/pricing/ai-functions
+Artificial Intelligence,AI Classify,0.070,$/DBU,AWS,Premium,serverless,https://www.databricks.com/product/pricing/ai-functions
+Artificial Intelligence,AI Search Standard (compute | storage),0.28|0.230,$/hour | $/GB-month,AWS,Premium,serverless,https://www.databricks.com/product/pricing/ai-search
+Artificial Intelligence,AI Search Storage Optimized (compute | storage),1.28|0.046,$/hour | $/GB-month,AWS,Premium,serverless,https://www.databricks.com/product/pricing/ai-search
+Artificial Intelligence,Inference Tables (CPU/GPU endpoints | FM endpoints),0.100|0.070,per GB | per M tokens,AWS,Premium,serverless,https://www.databricks.com/product/pricing/ai-gateway
+Artificial Intelligence,Usage Tracking (CPU/GPU endpoints | FM endpoints),0.100|0.040,per GB | per M tokens,AWS,Premium,serverless,https://www.databricks.com/product/pricing/ai-gateway
+Artificial Intelligence,Agent Evaluation,0.0700,$/judge request,AWS,Premium,serverless,https://www.databricks.com/product/pricing/agent-evaluation
+Artificial Intelligence,Agent Evaluation Synthetic Data,0.35,$/question,AWS,Premium,serverless,https://www.databricks.com/product/pricing/agent-evaluation
+Artificial Intelligence,Model Training - fine-tuning,0.65,$/DBU,AWS,Premium,serverless,https://www.databricks.com/product/pricing/foundation-model-training
+Artificial Intelligence,Model Training - forecasting,0.65,$/DBU,AWS,Premium,serverless,https://www.databricks.com/product/pricing/foundation-model-training
+Artificial Intelligence,A10 On Demand,2.50,$/GPU-hour,AWS,Premium,serverless,https://www.databricks.com/product/pricing/ai-runtime
+Artificial Intelligence,H100 On Demand,7.00,$/GPU-hour,AWS,Premium,serverless,https://www.databricks.com/product/pricing/ai-runtime
+Genie,"Genie One, Genie Agents (free until Jan 31 2027), Genie Code (25% off until Jan 31 2027); 150 free DBUs/user/month",0.070,$/DBU,AWS,Premium,serverless,https://www.databricks.com/product/pricing/genie
+Platform,Data Quality Monitoring (promo 50% off until Jan 31 2027),0.35,$/DBU,AWS,Premium,serverless,https://www.databricks.com/product/pricing/managed-services
+Platform,Predictive Optimization,0.35,$/DBU,AWS,Premium,serverless,https://www.databricks.com/product/pricing/managed-services
+Platform,Fine Grained Access Control (FGAC),0.35,$/DBU,AWS,Premium,serverless,https://www.databricks.com/product/pricing/managed-services
+Platform,Data Classification,0.35,$/DBU,AWS,Premium,serverless,https://www.databricks.com/product/pricing/managed-services
+Platform,Managed Disaster Recovery Replication,0.020,$/GB,AWS,Enterprise (AWS); Premium (Azure),serverless,https://www.databricks.com/product/pricing/managed-services
+Platform,Storage,0.023,$/DSU,AWS,Premium,serverless,https://www.databricks.com/product/pricing/storage
+Platform,Clean Rooms Collaborator,50.00,$/collaborator per day,AWS,Premium,serverless,https://www.databricks.com/product/pricing/clean-rooms
+Platform,Databricks-to-Databricks / Open View Sharing,0.75,$/DBU,AWS,Premium,serverless,https://www.databricks.com/product/pricing/view-sharing
+Platform,ESC add-on,15% of product spend,% of product spend before discounts,AWS/GCP,Enterprise,,https://www.databricks.com/product/pricing/platform-addons

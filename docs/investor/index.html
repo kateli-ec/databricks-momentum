@@ -1,0 +1,395 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Databricks: revenue momentum and outlook · Investor dashboard</title><meta name="description" content="Where Databricks run-rate is now, where it will be by January 2027, what drives it and what to watch.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%20viewBox%3D'0%200%2032%2032'%3E%3Crect%20width%3D'32'%20height%3D'32'%20rx%3D'7'%20fill%3D'%231d1c1a'%2F%3E%3Cpath%20d%3D'M7%2022%20L13%2015%20L18%2018%20L25%209'%20fill%3D'none'%20stroke%3D'%23f5f3ee'%20stroke-width%3D'3'%20stroke-linecap%3D'round'%20stroke-linejoin%3D'round'%2F%3E%3C%2Fsvg%3E"><link rel="stylesheet" href="../assets/site.css">
+<script src="../assets/d3.min.js"></script><script src="data.js"></script><script src="../assets/runtime.js"></script>
+</head><body class="booting dash-page investor">
+<header class="topbar"><div class="in">
+<a class="brand" href="../index.html"><span class="mark" aria-hidden="true"></span>Databricks momentum</a>
+<nav aria-label="Site"><a href="../investor/index.html" class="on" aria-current="page"><span class="lg">Investor dashboard</span><span class="sm">Investor</span></a><a href="../methods/index.html">Methods</a><a href="../index.html#downloads">PDFs</a><a href="https://github.com/kateli-ec/databricks-momentum" class="gh">GitHub</a></nav>
+</div></header>
+<main class="dash" id="dash-root">
+<meta name="dash-one-writer">
+<meta name="dash-form" content="freeform">
+<style>
+.s1 { font-family: var(--font-anthropic-sans); color: var(--color-fg); max-width: 1180px; margin: 0 auto; }
+.s1 h1 { font-family: var(--font-anthropic-serif); font-weight: 400; font-size: 2.1rem; margin: 0 0 var(--cds-gap-sm); }
+.s1 h2 { font-family: var(--font-anthropic-serif); font-weight: 400; font-size: 1.55rem; margin: var(--cds-gap-lg) 0 var(--cds-gap-xs); }
+.s1 h3 { font-size: var(--cds-font-size-heading); font-weight: var(--cds-font-weight-medium); margin: 0 0 var(--cds-gap-xs); }
+.s1 p { line-height: 1.55; margin: 0 0 var(--cds-gap-sm); }
+.s1 .muted { color: var(--color-fg-muted); }
+.s1 .small { font-size: var(--cds-font-size-caption); }
+.s1 .lede { font-size: 1.12rem; max-width: 920px; }
+.s1 .num { font-variant-numeric: tabular-nums; font-weight: var(--cds-font-weight-medium); }
+.s1 .tabs { display: flex; flex-wrap: wrap; gap: 2px; border-bottom: 1px solid var(--color-border-line); margin: var(--cds-gap-md) 0 var(--cds-gap-md); }
+.s1 .tabs button { font: inherit; font-size: var(--cds-font-size-body); background: none; border: 0; border-bottom: 2px solid transparent; padding: 8px 14px; color: var(--color-fg-muted); cursor: pointer; }
+.s1 .tabs button[aria-selected="true"] { color: var(--color-fg); border-bottom-color: var(--color-fg); font-weight: var(--cds-font-weight-medium); }
+.s1 .tabs button:focus-visible { outline: 2px solid var(--color-fg); outline-offset: 2px; }
+.s1 .grid { display: grid; gap: var(--cds-gap-md); grid-template-columns: repeat(auto-fit, minmax(min(340px, 100%), 1fr)); margin-bottom: var(--cds-gap-md); }
+.s1 .card { background: var(--color-panel); border: 1px solid var(--color-border-line); border-radius: var(--cds-radius); padding: var(--cds-pad-lg); min-width: 0; margin-bottom: var(--cds-gap-md); }
+.s1 .grid .card { margin-bottom: 0; }
+.s1 .kpis { display: grid; gap: var(--cds-gap-sm); grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); margin: var(--cds-gap-md) 0; }
+.s1 .kpi { background: var(--color-panel); border: 1px solid var(--color-border-line); border-radius: var(--cds-radius); padding: var(--cds-pad-md); }
+.s1 .kpi .v { font-family: var(--font-anthropic-serif); font-size: 1.9rem; font-variant-numeric: tabular-nums; line-height: 1.2; }
+.s1 .kpi .l { font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); }
+.s1 .callout { border-left: 3px solid var(--color-fg-muted); padding: var(--cds-pad-sm) var(--cds-pad-md); background: var(--color-panel); border-radius: 0 var(--cds-radius) var(--cds-radius) 0; margin: var(--cds-gap-sm) 0 var(--cds-gap-md); }
+.s1 .chart { position: relative; min-height: 260px; width: 100%; }
+.s1 .chart svg { display: block; width: 100%; height: auto; overflow: visible; }
+.s1 .legend { display: flex; flex-wrap: wrap; gap: var(--cds-gap-md); font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); margin: var(--cds-gap-xs) 0; }
+.s1 .legend span { display: inline-flex; align-items: center; gap: 6px; }
+.s1 .sw { width: 10px; height: 10px; border-radius: 50%; display: inline-block; background: var(--cds-chart-muted); }
+.s1 .sw.sq { border-radius: 2px; }
+.s1 .sw.band { border-radius: 2px; opacity: 0.35; width: 14px; }
+.s1 .sw.ln { width: 18px; height: 0; border-radius: 0; background: none !important; border-top: 2px solid; }
+.s1 .sw.ln.dash { border-top-style: dashed; }
+.s1 .sw.ln.dot { border-top-style: dotted; }
+.s1 .sw.hollow { background: transparent !important; border: 2px solid var(--color-fg); }
+.s1 .sw.solid { background: var(--color-fg) !important; }
+.s1 .legend.mk { margin-top: 0; gap: 4px 12px; }
+.s1 .legend.mk b { font-weight: var(--cds-font-weight-medium); }
+.s1 .tip { position: absolute; pointer-events: none; background: var(--cds-surface-popover); border: 1px solid var(--cds-border); box-shadow: var(--cds-shadow-popover); border-radius: var(--cds-radius); padding: 8px 10px; font-size: var(--cds-font-size-caption); max-width: 300px; z-index: 5; line-height: 1.4; }
+.s1 .tip b { color: var(--color-fg); }
+.s1 .tw { overflow-x: auto; max-height: 520px; overflow-y: auto; border: 1px solid var(--color-border-line); border-radius: var(--cds-radius); }
+.s1 table { border-collapse: collapse; width: 100%; font-size: var(--cds-font-size-caption); }
+.s1 th, .s1 td { text-align: left; padding: 7px 10px; border-bottom: 1px solid var(--color-border-line); vertical-align: top; }
+.s1 th { position: sticky; top: 0; background: var(--color-panel); font-weight: var(--cds-font-weight-medium); white-space: nowrap; z-index: 1; }
+.s1 td.r, .s1 th.r { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.s1 td.muted { color: var(--color-fg-muted); }
+.s1 td:first-child, .s1 td.nw { white-space: nowrap; }
+.s1 .pill { display: inline-block; padding: 1px 8px; border-radius: 999px; font-size: 11px; border: 1px solid var(--color-border-line); white-space: nowrap; }
+.s1 .pill.good { color: var(--color-ok); border-color: var(--color-ok); }
+.s1 .pill.bad { color: var(--color-bad); border-color: var(--color-bad); }
+.s1 ul { margin: 0 0 var(--cds-gap-sm); padding-left: 1.2em; line-height: 1.55; }
+.s1 a { color: inherit; }
+.s1 .q { font-size: var(--cds-font-size-caption); text-transform: uppercase; letter-spacing: .04em; color: var(--color-fg-muted); margin: var(--cds-gap-md) 0 0; }
+.s1 .update { border-left: 3px solid var(--color-fg-muted); padding: 4px var(--cds-pad-md); max-width: 920px; }
+.s1 h4 { font-size: var(--cds-font-size-caption); font-weight: var(--cds-font-weight-medium); margin: 0 0 2px; }
+.s1 .sw.out { background: transparent !important; border: 1.5px dashed; }
+.s1 .driver h3 { display: flex; align-items: center; gap: 10px; }
+.s1 .dn { display: inline-flex; align-items: center; justify-content: center; width: 24px; height: 24px; border-radius: 50%; border: 1px solid var(--color-fg-muted); font-size: 13px; flex: none; }
+.s1 .verdict { font-size: 1.04rem; max-width: 920px; margin: 0 0 var(--cds-gap-md); }
+.s1 dl.arg { margin: var(--cds-gap-sm) 0; display: grid; align-content: start; grid-template-columns: max-content 1fr; gap: 6px 12px; }
+.s1 dl.arg dt { font-weight: var(--cds-font-weight-medium); }
+.s1 dl.arg dd { margin: 0; }
+.s1 .bands { display: grid; gap: 8px; margin: var(--cds-gap-sm) 0; }
+.s1 .band { display: grid; grid-template-columns: 220px 1fr; gap: 12px; padding: 10px 12px; border: 1px solid var(--color-border-line); border-radius: var(--cds-radius); }
+.s1 .band b { display: block; }
+.s1 .band .muted { color: var(--color-fg-muted); font-size: var(--cds-font-size-caption); }
+.s1 .pill.pend { color: var(--color-fg-muted); }
+.s1 .pill .ic { margin-right: 4px; }
+.s1 ul.pts { margin: 0 0 var(--cds-gap-sm); padding-left: 1.1em; line-height: 1.5; max-width: 940px; }
+.s1 ul.pts li { margin: 2px 0; }
+.s1 ul.pts.lede { font-size: 1.05rem; }
+.s1 ul.pts.small { font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); }
+.s1 h2 .sub { display: block; font-size: 1.05rem; font-family: var(--font-anthropic-sans); color: var(--color-fg-muted); margin-top: 4px; }
+.s1 .eq { display: flex; flex-wrap: wrap; align-items: stretch; gap: 10px; margin: 0 0 var(--cds-gap-md); }
+.s1 .eq .box { border: 1px solid var(--color-border-line); border-radius: var(--cds-radius); padding: 8px 14px; min-width: 150px; background: var(--color-bg); }
+.s1 .eq .box.hl { border-color: var(--color-fg); }
+.s1 .eq .box b { display: block; font-family: var(--font-anthropic-serif); font-size: 1.6rem; font-weight: 400; font-variant-numeric: tabular-nums; }
+.s1 .eq .box span { font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); }
+.s1 .eq .op { align-self: center; font-size: 1.4rem; color: var(--color-fg-muted); }
+.s1 .card.warn { border-left: 3px solid var(--color-bad); }
+@media print {
+  .s1 .tabs { display: none; }
+  .s1 section[role="tabpanel"] { display: block !important; break-before: page; }
+  .s1 section[role="tabpanel"]:first-of-type { break-before: auto; }
+  .s1 .tw { max-height: none; overflow: visible; }
+  .s1 .card, .s1 .chart { break-inside: avoid; }
+}
+</style>
+<div class="s1">
+<h1>Databricks: revenue momentum and outlook</h1>
+<p class="muted small">Investor view · data to October 31 2026 · built from free public sources · full workings in the <a href="../methods/index.html">Methods dashboard</a></p>
+<p class="lede" id="takeaway"><b>Verdict: decelerating gently.</b> Growth slows from <span class="num" data-draw="v" data-source="iv_history" data-field="yoy_pct" data-where="id=Q2 FY27" data-fmt="pct">—</span> in July 2026 to about <span class="num" data-draw="v" data-source="iv_headline" data-field="yoy_pct" data-where="id=Q4 FY27-Base" data-fmt="pct">—</span> by January 2027, with run-rate near <span class="num" data-draw="v" data-source="iv_headline" data-field="rr" data-where="id=Q4 FY27-Base" data-fmt="usdB2">—</span>.</p>
+<ul class="pts">
+<li>Growth drivers: existing customers spending more, new products at scale, and share gains.</li>
+<li>What would change it: five readings, two of them due with the October release.</li>
+</ul>
+<p class="update small"><b>Updated December 7 2026.</b> Since the last update, Snowflake's October quarter accelerated to <span class="num" data-draw="v" data-source="iv_comps" data-field="yoy_pct" data-where="id=SNOW-2026-10-31" data-fmt="pct">—</span>, which supports the call. There is no new Databricks disclosure, and the call is unchanged.</p>
+
+<div class="tabs" role="tablist" aria-label="Pages">
+<button role="tab" id="t-call" aria-controls="call" aria-selected="true" tabindex="0">1 · The call</button>
+<button role="tab" id="t-why" aria-controls="why" aria-selected="false" tabindex="-1">2 · Growth drivers</button>
+<button role="tab" id="t-sign" aria-controls="signposts" aria-selected="false" tabindex="-1">3 · What to watch</button>
+<button role="tab" id="t-how" aria-controls="how" aria-selected="false" tabindex="-1">4 · Data and method</button>
+</div>
+
+<!-- ============ 1 · THE CALL ============ -->
+<section role="tabpanel" id="call" aria-labelledby="t-call">
+<p class="q">Where is Databricks' run-rate now, and where will it be by January?</p>
+<h2>Decelerating gently from a record pace: about <span data-draw="v" data-source="iv_headline" data-field="rr" data-where="id=Q4 FY27-Base" data-fmt="usdB">—</span> of run-rate by January 2027, up <span data-draw="v" data-source="iv_headline" data-field="yoy_pct" data-where="id=Q4 FY27-Base" data-fmt="pct">—</span></h2>
+<ul class="pts lede">
+<li><b>Now:</b> rebuilt run-rate <span class="num" data-draw="v" data-source="iv_headline" data-field="rr" data-where="id=Q2 FY27" data-fmt="usdB2">—</span> in July 2026, up <span class="num" data-draw="v" data-source="iv_headline" data-field="yoy_pct" data-where="id=Q2 FY27" data-fmt="pct">—</span> (company said &gt;$7B, &gt;80%), after a record <span class="num" data-draw="v" data-source="iv_headline" data-field="net_new" data-where="id=record" data-fmt="usdB2">—</span> added in the quarter, more than double the <span class="num" data-draw="v" data-source="iv_history" data-field="net_new" data-where="id=Q2 FY26" data-fmt="usdB2">—</span> a year earlier.</li>
+<li><b>Next:</b> <span class="num" data-draw="v" data-source="iv_headline" data-field="rr" data-where="id=Q3 FY27-Base" data-fmt="usdB2">—</span> at October 31 (up <span class="num" data-draw="v" data-source="iv_headline" data-field="yoy_pct" data-where="id=Q3 FY27-Base" data-fmt="pct">—</span>) and <span class="num" data-draw="v" data-source="iv_headline" data-field="rr" data-where="id=Q4 FY27-Base" data-fmt="usdB2">—</span> at January 31 (up <span class="num" data-draw="v" data-source="iv_headline" data-field="yoy_pct" data-where="id=Q4 FY27-Base" data-fmt="pct">—</span>).</li>
+<li><b>What it needs:</b> <span class="num" data-draw="v" data-source="iv_headline" data-field="net_new" data-where="id=Q3 FY27-Base" data-fmt="usdB2">—</span>, then <span class="num" data-draw="v" data-source="iv_headline" data-field="net_new" data-where="id=Q4 FY27-Base" data-fmt="usdB2">—</span>, added per quarter: at or just above the record.</li>
+<li><b>Why gradual:</b> that is how fast-growing software companies usually slow.</li>
+</ul>
+<div class="kpis">
+<div class="kpi"><div class="v"><span data-draw="v" data-source="iv_headline" data-field="rr" data-where="id=Q2 FY27" data-fmt="usdB2">—</span></div><div class="l">Run-rate, July 31 2026, up <span data-draw="v" data-source="iv_headline" data-field="yoy_pct" data-where="id=Q2 FY27" data-fmt="pct">—</span> (rebuilt; company said &gt;$7B, &gt;80%)</div></div>
+<div class="kpi"><div class="v"><span data-draw="v" data-source="iv_headline" data-field="net_new" data-where="id=record" data-fmt="usdB2">—</span></div><div class="l">Added in the quarter to July 2026, a record (last-four-quarter average <span data-draw="v" data-source="iv_headline" data-field="net_new" data-where="id=avg4" data-fmt="usdB2">—</span>)</div></div>
+<div class="kpi"><div class="v"><span data-draw="v" data-source="iv_headline" data-field="rr" data-where="id=Q3 FY27-Base" data-fmt="usdB2">—</span></div><div class="l">Base case, October 31 2026, up <span data-draw="v" data-source="iv_headline" data-field="yoy_pct" data-where="id=Q3 FY27-Base" data-fmt="pct">—</span> (80% range <span data-draw="v" data-source="iv_headline" data-field="rr_p10" data-where="id=Q3 FY27-Base" data-fmt="usdB2">—</span>–<span data-draw="v" data-source="iv_headline" data-field="rr_p90" data-where="id=Q3 FY27-Base" data-fmt="usdB2">—</span>)</div></div>
+<div class="kpi"><div class="v"><span data-draw="v" data-source="iv_headline" data-field="rr" data-where="id=Q4 FY27-Base" data-fmt="usdB2">—</span></div><div class="l">Base case, January 31 2027, up <span data-draw="v" data-source="iv_headline" data-field="yoy_pct" data-where="id=Q4 FY27-Base" data-fmt="pct">—</span> (80% range <span data-draw="v" data-source="iv_headline" data-field="rr_p10" data-where="id=Q4 FY27-Base" data-fmt="usdB2">—</span>–<span data-draw="v" data-source="iv_headline" data-field="rr_p90" data-where="id=Q4 FY27-Base" data-fmt="usdB2">—</span>)</div></div>
+</div>
+<div class="card">
+<h3>Run-rate: history and three cases</h3>
+<ul class="pts small">
+<li>History is rebuilt from the company's statements (open circles).</li>
+<li>Run-rate = the latest month's revenue × 12, the definition that best matched Databricks' recognised revenue. Every dollar figure on this page is run-rate.</li>
+<li>October 2026 is a nowcast: the quarter has ended, Databricks has not reported. July 2027 is an extrapolation.</li>
+</ul>
+<div class="legend"><span><i class="sw ln" data-sw="0"></i>Rebuilt history</span><span><i class="sw ln dash" data-sw="0"></i>Base case</span><span><i class="sw band" data-sw="0"></i>Base range: 25th–75th and 10th–90th percentile</span><span><i class="sw ln dot" data-sw="1"></i>Growth holds</span><span><i class="sw ln dash" data-sw="5"></i>Downside: lead fades like peers</span><span><i class="sw hollow"></i>Company statement</span></div>
+<div class="chart dash-skeleton" data-draw="iv-fan" data-source="iv_fan" style="min-height:340px" role="img" aria-label="Databricks run-rate from 2024 with the base case forecast range, growth holds and downside cases to July 2027"></div>
+</div>
+<div class="card">
+<h3>Run-rate added each quarter: a record <span data-draw="v" data-source="iv_headline" data-field="net_new" data-where="id=record" data-fmt="usdB2">—</span> in July; the base case needs about the same again</h3>
+<ul class="pts small">
+<li>Run-rate added = how much annualised revenue grew during the quarter. It is our main momentum measure.</li>
+<li>It shows a change of pace in the quarter it happens. Year-over-year growth spans the last four quarters, so it reacts later, and it also drifts down as the base grows even when the dollars added hold steady.</li>
+<li>Outlined bars are the base case; whiskers show the 10th–90th percentile.</li>
+</ul>
+<div class="legend"><span><i class="sw sq" data-sw="0"></i>Rebuilt history</span><span><i class="sw sq out" data-sw="0"></i>Base case</span></div>
+<div class="chart dash-skeleton" data-draw="iv-nn" data-source="iv_history" role="img" aria-label="Net-new run-rate added per quarter since 2022, with the base case for the quarters to October 2026 and January 2027"></div>
+</div>
+<div class="card">
+<h3>Year-over-year growth: up four quarters in a row to July, easing in the base case</h3>
+<ul class="pts small">
+<li>Growth rose from <span class="num" data-draw="v" data-source="iv_history" data-field="yoy_pct" data-where="id=Q2 FY26" data-fmt="pct">—</span> to <span class="num" data-draw="v" data-source="iv_history" data-field="yoy_pct" data-where="id=Q2 FY27" data-fmt="pct">—</span> over the four quarters to July 2026 (rebuilt).</li>
+<li>The base case eases to <span class="num" data-draw="v" data-source="iv_headline" data-field="yoy_pct" data-where="id=Q4 FY27-Base" data-fmt="pct">—</span> by January even though the dollars added stay near the record: the same dollars are a smaller share of a larger base.</li>
+</ul>
+<div class="legend"><span><i class="sw ln" data-sw="0"></i>Rebuilt history</span><span><i class="sw ln dash" data-sw="0"></i>Base case</span><span><i class="sw ln dot" data-sw="1"></i>Growth holds</span><span><i class="sw ln dash" data-sw="5"></i>Downside: lead fades like peers</span></div>
+<div class="chart dash-skeleton" data-draw="iv-yoy" data-source="iv_history iv_fan" role="img" aria-label="Databricks year-over-year run-rate growth since 2022, with the three cases to January 2027"></div>
+</div>
+<div class="card">
+<h3>Three cases</h3>
+<p class="small muted">Base case: the median of six simple models, picked by a contest fixed in advance (tab 4).</p>
+<div class="tw"><table data-source="iv_headline" data-row-key="id"><thead><tr><th>Case</th><th class="r">October 31 2026</th><th class="r">January 31 2027</th><th class="r">Added per quarter</th><th>What has to happen</th></tr></thead><tbody data-draw="iv-cases-t"></tbody></table></div>
+</div>
+<div class="card">
+<h3>How to read the October release</h3>
+<p class="small muted">Databricks rounds down and writes “surpasses”. Bands fixed on December 6 2026, before the release.</p>
+<div class="bands" data-draw="iv-oct" data-source="iv_monitors"></div>
+<ul class="pts small">
+<li>Why October cannot settle it: the base case (<span class="num" data-draw="v" data-source="iv_headline" data-field="rr" data-where="id=Q3 FY27-Base" data-fmt="usdB2">—</span>) and the downside (<span class="num" data-draw="v" data-source="iv_headline" data-field="rr" data-where="id=Q3 FY27-Downside" data-fmt="usdB2">—</span>) are so close that Databricks, which announces rounded-down figures, would publish the same “surpasses” headline under either.</li>
+<li>January decides: base <span class="num" data-draw="v" data-source="iv_headline" data-field="rr" data-where="id=Q4 FY27-Base" data-fmt="usdB2">—</span> against downside <span class="num" data-draw="v" data-source="iv_headline" data-field="rr" data-where="id=Q4 FY27-Downside" data-fmt="usdB2">—</span>.</li>
+</ul>
+</div>
+</section>
+
+<!-- ============ 2 · WHY IT LASTS ============ -->
+<section role="tabpanel" id="why" aria-labelledby="t-why" data-wash>
+<p class="q">Is the growth durable, and is it Databricks or the market?</p>
+<h2>Three drivers support the call</h2>
+<ul class="pts lede">
+<li>Existing customers spend more each year.</li>
+<li>New products have reached scale.</li>
+<li>Databricks is gaining share in a rising market.</li>
+</ul>
+<p class="small muted">Each driver shows the evidence, the strongest argument against it, our view, and the watch item on tab 3 that would change it.</p>
+
+<div class="card driver">
+<h3><span class="dn">1</span> Existing customers spend more each year</h3>
+<div class="eq" data-draw="iv-eq" data-source="iv_history"></div>
+<p class="small muted">pts = percentage points of year-over-year growth. Growth = (retention − 100) + growth from new customers. Retention is stated only as “above 140%”, so existing customers' share is a minimum.</p>
+<div class="grid">
+<div>
+<div class="legend"><span><i class="sw" data-sw="0"></i>Databricks</span><span><i class="sw" data-sw="1"></i>Snowflake</span><span><i class="sw" data-sw="3"></i>MongoDB</span><span><i class="sw" data-sw="4"></i>Datadog</span><span><i class="sw" data-sw="5"></i>Elastic</span></div>
+<div class="legend mk"><span><i class="sw solid"></i>Exact or approximate</span><span><i class="sw hollow"></i>Bound only (“above X%”; a few peer points “below X%”)</span></div>
+<div class="chart dash-skeleton" data-draw="iv-nrr" data-source="iv_nrr" role="img" aria-label="Net revenue retention over time as stated by Databricks, Snowflake, MongoDB, Datadog and Elastic"></div>
+<ul class="pts small">
+<li>Retention as each company states it. Databricks gave an exact figure once (140%, January 2024); every later statement is “above 140%”, so its true retention may be higher than drawn.</li>
+<li>Latest statement: above 140% for the year to January 2026. Databricks has stated only this floor since January 2024, when it gave exactly 140%.</li>
+</ul>
+</div>
+<div>
+<div class="kpi"><div class="v"><span data-draw="v" data-source="iv_split" data-field="implied_nrr_pct" data-where="id=Q4 FY27-15" data-fmt="pct">—</span>–<span data-draw="v" data-source="iv_split" data-field="implied_nrr_pct" data-where="id=Q4 FY27-5" data-fmt="pct">—</span></div><div class="l">Retention the base case implies for January 2027, if new customers add a peer-like 5–15 points of growth (peers: <span data-draw="v" data-source="iv_split" data-field="comps_new_points_min_since_2024" data-where="id=Q4 FY27-5" data-fmt="num1">—</span> to <span data-draw="v" data-source="iv_split" data-field="comps_new_points_max_since_2024" data-where="id=Q4 FY27-5" data-fmt="num1">—</span> points since 2024)</div></div>
+<dl class="arg">
+<dt>Against</dt><dd>Retention can fall fast. Snowflake's went from <span data-draw="v" data-source="iv_nrr" data-field="nrr_pct" data-where="id=SNOW-2022-01-31" data-fmt="pct">—</span> in January 2022 to <span data-draw="v" data-source="iv_nrr" data-field="nrr_pct" data-where="id=SNOW-2024-01-31" data-fmt="pct">—</span> two years later, as customers optimised spend.</dd>
+<dt>Our view</dt><dd>The base case already needs retention well above 140%. A disclosure below 140% would break it. <a href="#signposts" data-tab="signposts">Watch item 3</a>.</dd>
+</dl>
+<ul class="pts small">
+<li>Pricing: list prices flat since 2020.</li>
+<li>Azure's Standard tier retires from October 2026, moving some customers to Premium: modest, not sizeable from free data.</li>
+</ul>
+</div>
+</div>
+</div>
+
+<div class="card driver">
+<h3><span class="dn">2</span> New products have reached scale</h3>
+<ul class="pts verdict">
+<li>AI products passed <span data-draw="v" data-source="iv_why" data-field="run_rate_now_floor" data-where="id=ai_run_rate" data-fmt="usdB">—</span> of run-rate (January 2026, company) and were reported at about <span data-draw="v" data-source="iv_segments" data-field="value" data-where="id=AI products-2026-06-16" data-fmt="usdB">—</span> in June 2026 (CNBC, from Databricks' annual conference); data warehousing <span data-draw="v" data-source="iv_why" data-field="run_rate_now_floor" data-where="id=warehousing_run_rate" data-fmt="usdB">—</span> (July 2026).</li>
+<li>AI is growing a little faster than Databricks overall but is not most of its growth: from just over <span data-draw="v" data-source="iv_why" data-field="run_rate_prev_floor" data-where="id=ai_stated_span" data-fmt="usdB">—</span> (September 2025) to about <span data-draw="v" data-source="iv_why" data-field="run_rate_now_floor" data-where="id=ai_stated_span" data-fmt="usdB">—</span> (June 2026), about <span data-draw="v" data-source="iv_why" data-field="share_of_total_net_new_pct_indicative" data-where="id=ai_stated_span" data-fmt="pct">—</span> of the run-rate added over the same months, while its share of the total rose from <span data-draw="v" data-source="iv_why" data-field="share_of_total_prev_pct" data-where="id=ai_stated_span" data-fmt="pct">—</span> to <span data-draw="v" data-source="iv_why" data-field="share_of_total_now_pct" data-where="id=ai_stated_span" data-fmt="pct">—</span>. Indicative: the September figure is a floor.</li>
+</ul>
+<div class="grid">
+<div><div class="legend"><span><i class="sw ln" data-sw="4"></i>AI products</span><span><i class="sw ln" data-sw="3"></i>Data warehousing (SQL)</span><span><i class="sw ln" data-sw="2"></i>Lakebase</span></div>
+<div class="legend mk"><span><i class="sw solid"></i>Stated</span><span><i class="sw hollow"></i>Floor (“more than”)</span><span>·</span><span><i class="sw hollow"></i>Company release</span><span><i class="sw sq hollow"></i>Press report</span></div>
+<div class="chart dash-skeleton" data-draw="iv-seg" data-source="iv_segments iv_history" role="img" aria-label="Run-rate of Databricks product lines as stated by the company or reported in the press, 2023 to July 2026"></div>
+<ul class="pts small"><li>Press reports quote the company (CNBC, Bloomberg Law, TechCrunch). Floors mean the true value may be higher.</li>
+<li>AI was “more than $1B” in both September and December 2025: the company repeated the same floor, so the flat stretch does not mean AI stopped growing.</li>
+<li>End labels give the latest figure and its share of total run-rate at that date.</li></ul></div>
+<dl class="arg">
+<dt>Against</dt><dd>AI packages' share of Databricks downloads fell last quarter, from <span data-draw="v" data-source="iv_mix" data-field="share_pct" data-where="id=2026-07-31-AI" data-fmt="pct1">—</span> to <span data-draw="v" data-source="iv_mix" data-field="share_pct" data-where="id=2026-10-31-AI" data-fmt="pct1">—</span>, and AI workloads may carry lower margins.</dd>
+<dt>Our view</dt><dd>A margin risk more than a revenue risk. Downloads count installs, not spend, and the series changed in August 2026.</dd>
+</dl>
+</div>
+</div>
+
+<div class="card driver">
+<h3><span class="dn">3</span> Share gains on top of a rising market</h3>
+<ul class="pts verdict">
+<li>Growth lead over the listed peers' average widened from about 6–10 log points (fiscal 2022–23) to 35 (July 2026).</li>
+<li>Passed Snowflake in the quarter to January 2026, also on Snowflake's own basis (quarterly revenue × 4): <span data-draw="v" data-source="iv_peer_rr" data-field="rev_q4" data-where="id=DBX-2026-01-31" data-fmt="usdB2">—</span> (80% range <span data-draw="v" data-source="iv_peer_rr" data-field="rev_q4_p10" data-where="id=DBX-2026-01-31" data-fmt="usdB2">—</span>–<span data-draw="v" data-source="iv_peer_rr" data-field="rev_q4_p90" data-where="id=DBX-2026-01-31" data-fmt="usdB2">—</span>) against <span data-draw="v" data-source="iv_peer_rr" data-field="run_rate" data-where="id=SNOW-2026-01-31" data-fmt="usdB2">—</span>, which includes Snowflake's services revenue.</li>
+<li>Past $3B, faster than any peer at the same size.</li>
+</ul>
+<div class="grid">
+<div>
+<h4>Year-over-year revenue growth</h4>
+<div class="legend"><span><i class="sw" data-sw="0"></i>Databricks</span><span><i class="sw" data-sw="1"></i>Snowflake</span><span><i class="sw" data-sw="3"></i>MongoDB</span><span><i class="sw" data-sw="4"></i>Datadog</span><span><i class="sw" data-sw="5"></i>Elastic</span></div>
+<div class="chart dash-skeleton" data-draw="iv-comps" data-source="iv_comps" role="img" aria-label="Year-over-year revenue growth of Databricks, Snowflake, MongoDB, Datadog and Elastic since 2022"></div>
+<p class="small muted">Peers: quarterly revenue × 4 (SEC filings). Databricks: rebuilt run-rate.</p>
+</div>
+<div>
+<h4>Growth at the same size</h4>
+<div class="legend"><span><i class="sw" data-sw="0"></i>Databricks</span><span><i class="sw" data-sw="1"></i>Snowflake</span><span><i class="sw" data-sw="3"></i>MongoDB</span><span><i class="sw" data-sw="4"></i>Datadog</span><span><i class="sw" data-sw="5"></i>Elastic</span></div>
+<div class="chart dash-skeleton" data-draw="iv-scale" data-source="iv_scale" role="img" aria-label="Year-over-year growth at the first quarter each company's run-rate passed each billion-dollar mark, Databricks against Snowflake, MongoDB, Datadog and Elastic"></div>
+<ul class="pts small">
+<li>Growth in the first quarter each company passed $1B, $2B and so on.</li>
+<li>From $3B on: no peer above about 35%; Databricks 54–83%.</li>
+</ul>
+</div>
+</div>
+<dl class="arg">
+<dt>Against</dt><dd>Snowflake has re-accelerated, from <span data-draw="v" data-source="iv_comps" data-field="yoy_pct" data-where="id=SNOW-2026-07-31" data-fmt="pct">—</span> to <span data-draw="v" data-source="iv_comps" data-field="yoy_pct" data-where="id=SNOW-2026-10-31" data-fmt="pct">—</span> growth in its latest quarter, so part of Databricks' strength is a rising market, not share.</dd>
+<dt>Our view</dt><dd>Both are true. A Snowflake slowdown would be the first sign the tailwind is fading. <a href="#signposts" data-tab="signposts">Watch item 4</a>.</dd>
+</dl>
+</div>
+</section>
+
+<!-- ============ 3 · SIGNPOSTS ============ -->
+<section role="tabpanel" id="signposts" aria-labelledby="t-sign" data-wash>
+<p class="q">What should we watch, and what would change our view?</p>
+<h2>Five readings decide the call</h2>
+<ul class="pts lede">
+<li>Three support the call; two arrive with the October release.</li>
+<li>An early-warning rule on our supporting signals has been met. Below: what it means, what would make us act on it, and how the rule changes from January.</li>
+<li>On December 6 2026, before any of these readings arrived, we wrote down what would count as better or worse than the call for each one, so the goalposts cannot move afterwards. After the October release we refit and update within a day.</li>
+</ul>
+<div class="card">
+<h3>Five things to watch</h3>
+<div class="tw"><table data-source="iv_monitors" data-row-key="id"><thead><tr><th class="r">#</th><th>Watch item</th><th>Latest reading</th><th>Status</th><th>Better than the call if</th><th>Worse than the call if</th><th>Next reading</th></tr></thead><tbody data-draw="iv-sign-t"></tbody></table></div>
+<p class="small muted"><b>Supports the call:</b> latest reading on the side the base case needs. <b>Against the call:</b> on the other side. <b>Pending:</b> not yet reported.</p>
+</div>
+<div class="card warn">
+<h3>Early warning: some supporting signals have weakened</h3>
+<div class="tw"><table data-source="iv_monitors" data-row-key="id"><thead><tr><th>Rule</th><th>Latest reading</th><th>Status</th><th>Warning if</th></tr></thead><tbody data-draw="iv-warn-t"></tbody></table></div>
+<ul class="pts">
+<li><b>The rule (set December 6 2026):</b> we follow five supporting signals (desktop installs, dbt adapters, SEC filings, GitHub and Hacker News). A signal is on “Watch” when Databricks' share is below the previous quarter or the year-ago quarter. If two or more are on Watch for two quarters in a row, we flag it. We set it the same day we found the August change in the Python download data, so it is not independent of that knowledge.</li>
+<li><b>What happened:</b> the rule fired, and it stays on record as fired. In the quarter to July, SEC filings and GitHub were on Watch; in the quarter to October, desktop installs, dbt adapters and Hacker News. No single signal was on Watch in both quarters, and desktop and dbt are Python download counts hit by the August change.</li>
+<li><b>What it does (written December 8 2026):</b> on its own it does not change the forecast, because none of these signals predicted revenue in testing. If the October release also shows net-new below <span data-draw="v" data-source="iv_headline" data-field="net_new" data-where="id=avg4" data-fmt="usdB2">—</span> (the last four quarters' average), we move the base case to the downside, “lead fades like peers”.</li>
+<li><b>The rule from the January reading (written December 8 2026):</b> it counts only signals the August change did not affect (SEC filings, GitHub, Hacker News) until the change can be bridged, and it needs the same signal on Watch for two quarters in a row.</li>
+</ul>
+</div>
+<div class="card">
+<h3>Watch item 5: companies naming a relationship in SEC filings</h3>
+<ul class="pts small">
+<li>Each line: companies (SEC filers) whose filings in the past 12 months name a customer or partner relationship with that platform, as a share of all such companies across six platforms. Datadog and Confluent are in the total but not drawn, so the lines sum to less than 100%.</li>
+<li>The one signal that improved the forecast in the expected direction, but not enough to rely on (p = 0.17): monitored, not used.</li>
+<li>Small counts: <span class="num" data-draw="v" data-source="iv_secrel" data-field="companies" data-where="id=sec-DBX-2026-10-31" data-fmt="int">—</span> companies for Databricks in the latest quarter.</li>
+<li>Coverage: full-text search of every SEC filer's annual, quarterly, current and registration filings since 2015, each matching document read. Fund holdings and proxy filings are not searched.</li>
+<li>Caveats: only SEC filers count, so this samples public-company disclosures and is not a customer count; the Elastic and Confluent search terms are narrower, so they are undercounted; relationships are labelled by keyword rules, and a hand check found only about half of "customer" labels were customers, so customer and partner are combined.</li>
+</ul>
+<div class="legend"><span><i class="sw" data-sw="0"></i>Databricks</span><span><i class="sw" data-sw="1"></i>Snowflake</span><span><i class="sw" data-sw="3"></i>MongoDB</span><span><i class="sw" data-sw="5"></i>Elastic</span></div>
+<div class="chart dash-skeleton" data-draw="iv-secrel" data-source="iv_secrel" role="img" aria-label="Share of listed companies naming a relationship with Databricks, Snowflake, MongoDB and Elastic in SEC filings since 2020"></div>
+</div>
+<div class="card">
+<h3>Developer downloads: share among Databricks, Snowflake and BigQuery</h3>
+<ul class="pts small">
+<li>Each panel: one source, as a share of seven platforms' downloads (MongoDB, Datadog, Elastic and Confluent are in the total but not drawn, so the lines sum to less than 100%). dbt adapters exist only for these three, so that panel sums to 100%.</li>
+<li>Over the past year Databricks' share rose in npm SQL clients, desktop installs and dbt adapters, and held steady in Python client libraries. Desktop and dbt dipped in the latest quarter, partly because of the August data change.</li>
+<li>These describe the story; they did not predict revenue in tests.</li>
+<li>Snowflake's growth (watch item 4) and retention (watch item 3) are on <a href="#why" data-tab="why">tab 2</a>.</li>
+</ul>
+<div class="legend"><span><i class="sw" data-sw="0"></i>Databricks</span><span><i class="sw" data-sw="1"></i>Snowflake</span><span><i class="sw" data-sw="2"></i>BigQuery</span></div>
+<div class="chart dash-skeleton" data-draw="iv-adopt" data-signals="pypi,npm,desktop,dbt" data-source="iv_adoption" role="img" aria-label="Share of downloads by source for Databricks, Snowflake and BigQuery since 2022: Python packages, npm, desktop and dbt adapters"></div>
+</div>
+</section>
+
+<!-- ============ 4 · HOW WE KNOW ============ -->
+<section role="tabpanel" id="how" aria-labelledby="t-how" data-wash>
+<p class="q">What data did we use, and why trust the numbers?</p>
+<h2>Data and method<span class="sub">Free public signals, tested where the truth is known; a run-rate rebuilt from the company's statements; a model chosen by a rule fixed in advance</span></h2>
+
+<div class="card">
+<h3>The alternative-data package: what we track and how each signal tested</h3>
+<div class="tw"><table data-source="iv_sigmap" data-row-key="id"><thead><tr><th>Business driver</th><th>Free signal</th><th>Result in testing</th><th>Caveat</th></tr></thead><tbody data-draw="iv-sigmap-t"></tbody></table></div>
+<h4 style="margin-top:12px">How the signals were tested</h4>
+<ul class="pts">
+<li>We tested <span class="num" data-draw="v" data-source="iv_facts" data-field="value" data-where="id=tests" data-fmt="int">—</span> alternative-data variants against revenue.</li>
+<li><b>Out of sample:</b> every test forecast a quarter the model had not seen; the model was fitted only on earlier quarters, the way a forecast works in real time.</li>
+<li><b>Without look-ahead:</b> a signal reading dated after a quarter ended is never used to predict that quarter.</li>
+<li>One passed: companies naming Databricks in SEC filings. It adds about half a point, is not statistically significant, and is monitored (watch item 5).</li>
+<li>The rest describe the story but do not predict it.</li>
+</ul>
+<p class="small muted">Peer ratio: error with the signal ÷ without it on listed peers (below 1 is better). Databricks: share of rebuilt histories where the signal lowered the error.</p>
+<div class="tw"><table data-source="iv_signals" data-row-key="id"><thead><tr><th class="r" data-field="rank">Rank</th><th data-field="signal">Signal</th><th data-field="tier_label">Result</th><th class="r" data-field="comps_panel_best_ratio">Peer ratio</th><th class="r" data-field="dbx_1q_share_improved_pct">Databricks: draws improved</th></tr></thead><tbody data-draw="iv-sig-t"></tbody></table></div>
+</div>
+
+
+<div class="card">
+<h3>Run-rate history: rebuilt, not reported</h3>
+<ul class="pts">
+<li>Databricks is private and states its run-rate at irregular dates, mostly as rounded floors (“&gt;$7B”).</li>
+<li>We re-read all 28 statements. Because they are floors at irregular dates, many monthly revenue paths fit them.</li>
+<li>We drew 4,000 such paths, each consistent with every statement and with annual revenue: 4,000 plausible histories. Where they agree, the history is well known; where they spread out, it is not. Their spread is the range we show.</li>
+<li>Tested on Snowflake, where the truth is known: off by 1.3% on average, against 6.1% for a naive method.</li>
+</ul>
+<div class="tw"><table data-source="iv_disclosures" data-row-key="id"><thead><tr><th data-field="announce_date">Announced</th><th data-field="period_end">Period</th><th class="r" data-field="value">Run-rate</th><th class="r" data-field="stated_yoy_pct">Growth</th><th data-field="quote">Statement</th><th data-field="source_url">Source</th></tr></thead><tbody data-draw="iv-disc-t"></tbody></table></div>
+<p class="small muted">The latest company statements; the <a href="../methods/index.html">Methods dashboard</a> lists all 28.</p>
+</div>
+
+<div class="card">
+<h3>Forecast model: chosen by a contest fixed in advance</h3>
+<h4>Approach</h4>
+<ul class="pts">
+<li>Forecast year-over-year growth one and two quarters ahead on each of the 4,000 rebuilt histories, then convert to run-rate.</li>
+<li>Six simple models, each described in the table below.</li>
+<li>The base case is their median.</li>
+<li>The winning rule was written before scoring: lowest error on <span class="num" data-draw="v" data-source="iv_facts" data-field="value" data-where="id=refclass_companies" data-fmt="int">—</span> listed software companies at the same stage (<span class="num" data-draw="v" data-source="iv_facts" data-field="value" data-where="id=refclass_cases" data-fmt="int">—</span> one-quarter cases).</li>
+<li>It beat “growth holds” (<span class="num" data-draw="v" data-source="iv_contest" data-field="rc_mae_h1" data-where="id=C2" data-fmt="num2">—</span> against <span class="num" data-draw="v" data-source="iv_contest" data-field="rc_mae_h1" data-where="id=B1" data-fmt="num2">—</span> points of error, p <span class="num" data-draw="v" data-source="iv_contest" data-field="rc_mae_h1" data-where="id=p_vs_B1" data-fmt="p">—</span>) and tied on Databricks' own history (<span class="num" data-draw="v" data-source="iv_contest" data-field="dbx_mae_h1" data-where="id=C2" data-fmt="num2">—</span> against <span class="num" data-draw="v" data-source="iv_contest" data-field="dbx_mae_h1" data-where="id=B1" data-fmt="num2">—</span>).</li>
+</ul>
+<h4>Key assumptions</h4>
+<ul class="pts">
+<li>Databricks slows the way comparable listed software companies did at the same stage.</li>
+<li>The company's statements are accurate floors (“more than”), not rounded up.</li>
+<li>No alternative data enters the forecast: none improved it reliably.</li>
+<li>Ranges are widened until back-tests catch the true value about 80% of the time.</li>
+</ul>
+<p class="small muted">Mean absolute error of year-over-year growth, in log points. Lower is better.</p>
+<div class="tw"><table data-source="iv_contest" data-row-key="id"><thead><tr><th data-field="model">Model</th><th>What it assumes</th><th class="r" data-field="rc_mae_h1">Peers, 1 qtr</th><th class="r" data-field="rc_mae_h2">Peers, 2 qtrs</th><th class="r" data-field="dbx_mae_h1">Databricks, 1 qtr</th><th class="r" data-field="dbx_mae_h2">Databricks, 2 qtrs</th></tr></thead><tbody data-draw="iv-contest-t"></tbody></table></div>
+</div>
+
+<div class="card">
+<h3>Limits and sources</h3>
+<ul>
+<li><b>Limits:</b> the run-rate is rebuilt, not reported; the Python series changed in August 2026; desktop installs include the free edition; July 2027 is an extrapolation.</li>
+<li><b>Company statements:</b> Databricks press releases and funding announcements, hand-checked; run-rate figures are mostly rounded floors.</li>
+<li><b>Peers:</b> SEC XBRL filings for Snowflake, MongoDB, Datadog, Elastic and Teradata, plus a 36-company reference class (SIC 7370–7379).</li>
+<li><b>Developer data:</b> Python Package Index downloads (public ClickHouse mirror), npm downloads, dbt adapters, GitHub API, Hacker News.</li>
+<li><b>Customers and hiring:</b> SEC full-text search for companies naming Databricks; the public Databricks job board (one snapshot).</li>
+</ul>
+<h4>Data we would buy next</h4>
+<div class="tw"><table data-source="iv_paid" data-row-key="id"><thead><tr><th class="r">#</th><th>Data</th><th>What it would answer</th><th>Why it helps</th></tr></thead><tbody data-draw="iv-paid-t"></tbody></table></div>
+<p class="small muted">Data files: <a href="https://github.com/kateli-ec/databricks-momentum/tree/main/site/investor_data">site/investor_data/</a> in the <a href="https://github.com/kateli-ec/databricks-momentum">repository</a>.</p>
+</div>
+</section>
+</div>
+
+</main>
+<div class="boot" aria-hidden="true">Loading charts…</div>
+<footer class="site"><div class="in">
+<span>Built from free public sources: company press releases, SEC filings, package downloads, GitHub and Hacker News.</span>
+<span><a href="https://github.com/kateli-ec/databricks-momentum">Code and data</a> · <a href="../index.html#downloads">PDF versions</a></span>
+</div></footer>
+<script src="core.js"></script>
+<script src="iv.js"></script>
+<script>window.__boot();</script>
+</body></html>

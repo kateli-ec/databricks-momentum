@@ -1,0 +1,249 @@
+{
+  "nrr_bridge": [
+    {
+      "period": "FY24 (year to Jan 2024)",
+      "period_end": "2024-01-31",
+      "nrr_floor_pct": 140,
+      "net_new_p10": 669.1486938476562,
+      "net_new_p50": 747.488525390625,
+      "net_new_p90": 826.2890014648438,
+      "existing_min_p10": 494.10404785156237,
+      "existing_min_p50": 513.2535156249999,
+      "existing_min_p90": 532.3701123046874,
+      "existing_share_min_pct_p10": 60.524319930092574,
+      "existing_share_min_pct_p50": 68.66596247512348,
+      "existing_share_min_pct_p90": 78.5850489428472,
+      "yoy_pct_p50": 58.253024879445924,
+      "audit_row": 63,
+      "quote": "The company disclosed that it has a \u201cnet expansion rate\u201d of 140% in its most recent fiscal year.",
+      "source_url": "https://techcrunch.com/?p=2676323"
+    },
+    {
+      "period": "FY25 (year to Jan 2025)",
+      "period_end": "2025-01-31",
+      "nrr_floor_pct": 140,
+      "net_new_p10": 1130.878369140625,
+      "net_new_p50": 1227.9816284179688,
+      "net_new_p90": 1323.645654296875,
+      "existing_min_p10": 786.1146582031248,
+      "existing_min_p50": 812.0679931640623,
+      "existing_min_p90": 840.6433691406248,
+      "existing_share_min_pct_p10": 59.85950181719566,
+      "existing_share_min_pct_p50": 66.18841200467884,
+      "existing_share_min_pct_p90": 73.75856433383822,
+      "yoy_pct_p50": 60.433539357829844,
+      "audit_row": 77,
+      "quote": "Databricks had $2.6 billion in revenue in its fiscal year that ended in January, with a net retention rate exceeding 140%, unchanged from last year .",
+      "source_url": "https://www.nbcsandiego.com/news/business/money-report/databricks-says-annualized-revenue-will-reach-3-7-billion-by-next-month/3845982/"
+    },
+    {
+      "period": "FY26 (year to Jan 2026)",
+      "period_end": "2026-01-31",
+      "nrr_floor_pct": 140,
+      "net_new_p10": 2147.2277099609373,
+      "net_new_p50": 2214.7352294921875,
+      "net_new_p90": 2291.897119140625,
+      "existing_min_p10": 1276.4099414062498,
+      "existing_min_p50": 1303.3479003906248,
+      "existing_min_p90": 1330.9712499999998,
+      "existing_share_min_pct_p10": 56.213855168459816,
+      "existing_share_min_pct_p50": 58.89548490138844,
+      "existing_share_min_pct_p90": 61.3848494886304,
+      "yoy_pct_p50": 67.91692109166088,
+      "audit_row": 43,
+      "quote": "Sustaining net retention rate >140%.",
+      "source_url": "https://www.databricks.com/company/newsroom/press-releases/databricks-grows-65-yoy-surpasses-5-4-billion-revenue-run-rate"
+    }
+  ],
+  "customers": [
+    {
+      "date": "2023-07-31",
+      "tier": "over_1m",
+      "count_floor": 300,
+      "bound": "floor",
+      "rebuilt_run_rate_p50": 1600.688232421875,
+      "run_rate_per_customer_m_p50": 5.33562744140625,
+      "audit_row": 8,
+      "quote": "Ended the quarter with more than 10,000 global customers, including >300 customers consuming at $1M+ annual revenue run-rate",
+      "source_url": "https://www.databricks.com/company/newsroom/press-releases/databricks-raises-series-i-investment-43b-valuation"
+    },
+    {
+      "date": "2024-12-17",
+      "tier": "over_1m",
+      "count_floor": 500,
+      "bound": "floor",
+      "rebuilt_run_rate_p50": 3099.7696823638776,
+      "run_rate_per_customer_m_p50": 6.199539364727755,
+      "audit_row": 19,
+      "quote": "Having 500+ customers consuming at over $1 million annual revenue run-rate",
+      "source_url": "https://www.databricks.com/company/newsroom/press-releases/databricks-raising-10b-series-j-investment-62b-valuation"
+    },
+    {
+      "date": "2025-09-08",
+      "tier": "over_1m",
+      "count_floor": 650,
+      "bound": "floor",
+      "rebuilt_run_rate_p50": 4372.16096471537,
+      "run_rate_per_customer_m_p50": 6.726401484177492,
+      "audit_row": 28,
+      "quote": "650+ customers consuming at over $1 million annual revenue run-rate.",
+      "source_url": "https://www.databricks.com/company/newsroom/press-releases/databricks-surpasses-4b-revenue-run-rate-exceeding-1b-ai-revenue"
+    },
+    {
+      "date": "2025-12-16",
+      "tier": "over_1m",
+      "count_floor": 700,
+      "bound": "floor",
+      "rebuilt_run_rate_p50": 5105.752231488159,
+      "run_rate_per_customer_m_p50": 7.293931759268799,
+      "audit_row": 37,
+      "quote": ">700 customers consuming at over $1 million annual revenue run-rate.",
+      "source_url": "https://www.databricks.com/company/newsroom/press-releases/databricks-surpasses-4-8b-revenue-run-rate-growing-55-year-over-year"
+    },
+    {
+      "date": "2026-01-31",
+      "tier": "over_1m",
+      "count_floor": 800,
+      "bound": "floor",
+      "rebuilt_run_rate_p50": 5473.124755859375,
+      "run_rate_per_customer_m_p50": 6.841405944824219,
+      "audit_row": 44,
+      "quote": ">800 customers consuming at over $1 million annual revenue run-rate.",
+      "source_url": "https://www.databricks.com/company/newsroom/press-releases/databricks-grows-65-yoy-surpasses-5-4-billion-revenue-run-rate"
+    },
+    {
+      "date": "2026-08-13",
+      "tier": "over_1m",
+      "count_floor": 1000,
+      "bound": "floor",
+      "rebuilt_run_rate_p50": 7550.655767517472,
+      "run_rate_per_customer_m_p50": 7.550655767517472,
+      "audit_row": 53,
+      "quote": ">1,000 customers consuming at over $1 million revenue run-rate",
+      "source_url": "https://www.databricks.com/company/newsroom/press-releases/databricks-grows-80-yoy-surpasses-7b-revenue-run-rate-scales"
+    },
+    {
+      "date": "2025-04-30",
+      "tier": "over_10m",
+      "count_floor": 50,
+      "bound": "approx",
+      "rebuilt_run_rate_p50": 3638.05419921875,
+      "run_rate_per_customer_m_p50": null,
+      "audit_row": 78,
+      "quote": "In the first quarter of the new fiscal year, nearly 50 of Databricks' 15,000-plus customers were spending over $10 million annually, Conte said.",
+      "source_url": "https://www.nbcsandiego.com/news/business/money-report/databricks-says-annualized-revenue-will-reach-3-7-billion-by-next-month/3845982/"
+    },
+    {
+      "date": "2026-01-31",
+      "tier": "over_10m",
+      "count_floor": 70,
+      "bound": "floor",
+      "rebuilt_run_rate_p50": 5473.124755859375,
+      "run_rate_per_customer_m_p50": null,
+      "audit_row": 45,
+      "quote": ">70 customers consuming at over $10 million annual revenue run-rate.",
+      "source_url": "https://www.databricks.com/company/newsroom/press-releases/databricks-grows-65-yoy-surpasses-5-4-billion-revenue-run-rate"
+    },
+    {
+      "date": "2026-08-13",
+      "tier": "over_10m",
+      "count_floor": 100,
+      "bound": "floor",
+      "rebuilt_run_rate_p50": 7550.655767517472,
+      "run_rate_per_customer_m_p50": null,
+      "audit_row": 54,
+      "quote": ">100 customers consuming at over $10 million revenue run-rate",
+      "source_url": "https://www.databricks.com/company/newsroom/press-releases/databricks-grows-80-yoy-surpasses-7b-revenue-run-rate-scales"
+    }
+  ],
+  "pareto_tail": [
+    {
+      "alpha": 1.0,
+      "largest_customer_cap_m": 100,
+      "rev_over_1m_m": 4605.170185988091,
+      "rev_over_10m_m": 2302.5850929940457,
+      "share_over_1m_pct_p50": 62.1882951888566,
+      "share_over_10m_pct_p50": 31.0941475944283
+    },
+    {
+      "alpha": 1.0,
+      "largest_customer_cap_m": 200,
+      "rev_over_1m_m": 5298.317366548036,
+      "rev_over_10m_m": 2995.732273553991,
+      "share_over_1m_pct_p50": 71.54856630438253,
+      "share_over_10m_pct_p50": 40.45441870995424
+    },
+    {
+      "alpha": 1.0,
+      "largest_customer_cap_m": 400,
+      "rev_over_1m_m": 5991.464547107982,
+      "rev_over_10m_m": 3688.8794541139364,
+      "share_over_1m_pct_p50": 80.90883741990848,
+      "share_over_10m_pct_p50": 49.81468982548018
+    }
+  ],
+  "product_lines": {
+    "date": "2026-07-31",
+    "total_p50": 7405.2041015625,
+    "total_prev_p50": 4050.9501953125,
+    "lines": [
+      {
+        "line": "Data warehousing (Lakehouse / SQL)",
+        "now": 1500,
+        "now_bound": "floor",
+        "year_ago": 750,
+        "year_ago_basis": "<= half of now (growth >100%)",
+        "audit_row": 50,
+        "quote": "Surpassing $1.5B revenue run-rate for Lakehouse, its data warehousing product, growing over 100% year over year",
+        "source_url": "https://www.databricks.com/company/newsroom/press-releases/databricks-grows-80-yoy-surpasses-7b-revenue-run-rate-scales"
+      },
+      {
+        "line": "AI products",
+        "now": 1700,
+        "now_bound": "approx (Jun 16, 2026)",
+        "year_ago": 1000,
+        "year_ago_basis": "crossed $1B shortly before Sep 8, 2025",
+        "audit_row": 107,
+        "quote": "His company now gets $1.7 billion in annual revenue from AI products, up from $1.4 billion in February.",
+        "source_url": "https://www.cnbc.com/2026/06/16/databricks-revenue-growth-tops-80percent-to-6point9-billion-annualized.html"
+      },
+      {
+        "line": "Lakebase",
+        "now": 100,
+        "now_bound": "floor",
+        "year_ago": 0,
+        "year_ago_basis": "launched Jun 2025",
+        "audit_row": 52,
+        "quote": "Exceeding $100M revenue run-rate for Lakebase",
+        "source_url": "https://www.databricks.com/company/newsroom/press-releases/databricks-grows-80-yoy-surpasses-7b-revenue-run-rate-scales"
+      }
+    ],
+    "remainder": {
+      "now_p10": 3985.2357421875,
+      "now_p50": 4105.2041015625,
+      "now_p90": 4230.864111328125,
+      "year_ago_p10": 2248.482568359375,
+      "year_ago_p50": 2300.9501953125,
+      "year_ago_p90": 2362.034765625,
+      "growth_pct_p10": 73.93868144839522,
+      "growth_pct_p50": 78.2196615690626,
+      "growth_pct_p90": 82.89450365267271,
+      "share_of_net_new_pct_p10": 52.39005015330599,
+      "share_of_net_new_pct_p50": 53.73993512019334,
+      "share_of_net_new_pct_p90": 55.14611850595085
+    },
+    "named_lines_share_of_net_new_pct_p50": 46.26006487980666,
+    "assumptions": [
+      "AI and warehousing run-rates do not overlap (not stated by the company)",
+      "warehousing a year earlier at most half its Jul 2026 level (stated >100% growth)",
+      "AI a year earlier ~$1.0B (crossed $1B shortly before Sep 8, 2025)"
+    ],
+    "sources": [
+      {
+        "audit_row": 51,
+        "quote": "Surpassing $1.5B revenue run-rate for Lakehouse, its data warehousing product, growing over 100% year over year",
+        "source_url": "https://www.databricks.com/company/newsroom/press-releases/databricks-grows-80-yoy-surpasses-7b-revenue-run-rate-scales"
+      }
+    ]
+  }
+}

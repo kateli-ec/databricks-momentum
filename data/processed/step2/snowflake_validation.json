@@ -1,0 +1,27 @@
+{
+  "model": {
+    "label": "reconstruction",
+    "n_quarters": 26,
+    "level_mape_pct": 1.2687694175224278,
+    "net_new_mae_usd_m": 39.584768648056844,
+    "net_new_mean_true_usd_m": 230.07647999999998,
+    "coverage_80_pct": 92.3076923076923
+  },
+  "naive": {
+    "label": "naive interpolation of disclosed values",
+    "n_quarters": 26,
+    "level_mape_pct": 6.052955938274753,
+    "net_new_mae_usd_m": 65.30987625513973,
+    "net_new_mean_true_usd_m": 230.07647999999998
+  },
+  "nowcast_trend_only": {
+    "quarter": "2026-10-31",
+    "p10": 6453.156172923294,
+    "p50": 6775.428616396178,
+    "p90": 7147.411691953514,
+    "actual": 6941.5,
+    "error_pct": -2.3924423194384814
+  },
+  "rhat_max": 1.0035830905663883,
+  "divergences": 40
+}

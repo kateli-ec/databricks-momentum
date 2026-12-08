@@ -1,0 +1,576 @@
+{
+ "definition_test": {
+  "quarter": {
+   "diagnostics": {
+    "rhat_max": 1.0027658300506617,
+    "divergences": 10
+   },
+   "FY23": {
+    "p10": 1125.5962069243433,
+    "p50": 1162.8527136737903,
+    "p90": 1202.3862658769258,
+    "reported": 1000,
+    "bound": "exact",
+    "error_pct_p50": 16.28527136737903
+   },
+   "FY24": {
+    "p10": 1748.8124534520518,
+    "p50": 1793.0744299077892,
+    "p90": 1837.3376352140401,
+    "reported": 1600,
+    "bound": "floor",
+    "error_pct_p50": 12.067151869236813
+   },
+   "FY25": {
+    "p10": 2797.2535546394965,
+    "p50": 2845.8649431571475,
+    "p90": 2892.645323511311,
+    "reported": 2600,
+    "bound": "exact",
+    "error_pct_p50": 9.456343967582592
+   },
+   "rmse_log_pct": 12.097847611978844
+  },
+  "month": {
+   "diagnostics": {
+    "rhat_max": 1.0040137953211987,
+    "divergences": 9
+   },
+   "FY23": {
+    "p10": 1079.0516005303161,
+    "p50": 1114.9334761912066,
+    "p90": 1153.5322633436522,
+    "reported": 1000,
+    "bound": "exact",
+    "error_pct_p50": 11.493347619120664
+   },
+   "FY24": {
+    "p10": 1683.6170782904376,
+    "p50": 1730.4753582285575,
+    "p90": 1776.8103966412566,
+    "reported": 1600,
+    "bound": "floor",
+    "error_pct_p50": 8.154709889284838
+   },
+   "FY25": {
+    "p10": 2694.7296802332653,
+    "p50": 2740.5645611044556,
+    "p90": 2789.32177816996,
+    "reported": 2600,
+    "bound": "exact",
+    "error_pct_p50": 5.406329273248289
+   },
+   "rmse_log_pct": 8.317445033515979
+  }
+ },
+ "definition_choice": "month",
+ "main_diagnostics": {
+  "rhat_max": 1.0040007300136564,
+  "divergences": 12
+ },
+ "holdout_fy25": {
+  "heldout": "FY25 revenue $2.6B",
+  "p10": 2668.229775693073,
+  "p50": 2714.487678299376,
+  "p90": 2762.8230282159006,
+  "p05": 2658.0381613206823,
+  "p95": 2774.4552980622093,
+  "reported": 2600,
+  "error_pct_p50": 4.403372242283687,
+  "diagnostics": {
+   "rhat_max": 1.0070448905858886,
+   "divergences": 3
+  }
+ },
+ "guidance": [
+  {
+   "audit_row": 65,
+   "date": "2024-07-31",
+   "guided": 2400,
+   "bound": "approx",
+   "note": "told investors (Jun 2024): $2.4B by mid-year",
+   "p10": 2571.4875150232724,
+   "p50": 2628.287113850507,
+   "p90": 2683.1334149232525,
+   "p_actual_below_guide": 0.0
+  },
+  {
+   "audit_row": 16,
+   "date": "2025-01-31",
+   "guided": 3000,
+   "bound": "floor",
+   "note": "company (Dec 2024): expects to cross $3B in Q4 FY25",
+   "p10": 3191.0248784025607,
+   "p50": 3258.369672115442,
+   "p90": 3327.4280969004217,
+   "p_actual_below_guide": 0.0
+  },
+  {
+   "audit_row": 73,
+   "date": "2025-07-31",
+   "guided": 3700,
+   "bound": "approx",
+   "note": "told investors (Jun 2025): $3.7B by July",
+   "p10": 3998.4826620692666,
+   "p50": 4050.9501395514926,
+   "p90": 4112.034555305474,
+   "p_actual_below_guide": 0.0
+  }
+ ],
+ "timing_loo": [
+  {
+   "audit_row": 6,
+   "date": "2023-07-31",
+   "kind": "floor",
+   "disclosed": 1500.0,
+   "dropped_also": [
+    7
+   ],
+   "p10": 1550.8158106358144,
+   "p50": 1608.6335960624583,
+   "p90": 1664.6037577813813,
+   "percentile_of_disclosed": 0.525,
+   "disclosed_vs_p50_pct": -6.753159720670188,
+   "diagnostics": {
+    "rhat_max": 1.0029185972582748,
+    "divergences": 13
+   }
+  },
+  {
+   "audit_row": 23,
+   "date": "2025-07-31",
+   "kind": "floor",
+   "disclosed": 4000.0,
+   "dropped_also": [
+    24
+   ],
+   "p10": 3985.454464317688,
+   "p50": 4066.3765309845803,
+   "p90": 4154.938849149856,
+   "percentile_of_disclosed": 14.475,
+   "disclosed_vs_p50_pct": -1.6323262363632796,
+   "diagnostics": {
+    "rhat_max": 1.0023693902561401,
+    "divergences": 8
+   }
+  },
+  {
+   "audit_row": 30,
+   "date": "2025-10-31",
+   "kind": "floor",
+   "disclosed": 4800.0,
+   "dropped_also": [
+    31
+   ],
+   "p10": 4568.865740450737,
+   "p50": 4725.448576070912,
+   "p90": 4888.829811930297,
+   "percentile_of_disclosed": 71.975,
+   "disclosed_vs_p50_pct": 1.577658136131399,
+   "diagnostics": {
+    "rhat_max": 1.0031289075071164,
+    "divergences": 12
+   }
+  },
+  {
+   "audit_row": 39,
+   "date": "2026-01-31",
+   "kind": "floor",
+   "disclosed": 5400.0,
+   "dropped_also": [
+    40
+   ],
+   "p10": 5323.496627404216,
+   "p50": 5508.372375552023,
+   "p90": 5703.69383095941,
+   "percentile_of_disclosed": 22.425,
+   "disclosed_vs_p50_pct": -1.9674119352027786,
+   "diagnostics": {
+    "rhat_max": 1.0027000097617198,
+    "divergences": 21
+   }
+  },
+  {
+   "audit_row": 105,
+   "date": "2026-06-16",
+   "kind": "approx",
+   "disclosed": 6900.0,
+   "dropped_also": [
+    106
+   ],
+   "p10": 6713.09997369791,
+   "p50": 6844.184635686341,
+   "p90": 6992.924132538291,
+   "percentile_of_disclosed": 68.05,
+   "disclosed_vs_p50_pct": 0.8155151750674827,
+   "diagnostics": {
+    "rhat_max": 1.0025889169618165,
+    "divergences": 7
+   }
+  },
+  {
+   "audit_row": 47,
+   "date": "2026-07-31",
+   "kind": "floor",
+   "disclosed": 7000.0,
+   "dropped_also": [
+    48
+   ],
+   "p10": 7314.9650407115805,
+   "p50": 7473.644404065717,
+   "p90": 7633.177758704583,
+   "percentile_of_disclosed": 0.0,
+   "disclosed_vs_p50_pct": -6.3375293024117045,
+   "diagnostics": {
+    "rhat_max": 1.0048694322807645,
+    "divergences": 40
+   }
+  }
+ ],
+ "sensitivity": {
+  "headroom_x0.5": {
+   "diagnostics": {
+    "rhat_max": 1.010085340702079,
+    "divergences": 11
+   },
+   "quarters": [
+    {
+     "fiscal_quarter": "Q4 FY24",
+     "rr_p50": 2010.7,
+     "net_new_p50": 182.3,
+     "yoy_pct_p50": 59.4
+    },
+    {
+     "fiscal_quarter": "Q1 FY25",
+     "rr_p50": 2292.1,
+     "net_new_p50": 279.8,
+     "yoy_pct_p50": 63.7
+    },
+    {
+     "fiscal_quarter": "Q2 FY25",
+     "rr_p50": 2646.4,
+     "net_new_p50": 352.4,
+     "yoy_pct_p50": 67.9
+    },
+    {
+     "fiscal_quarter": "Q3 FY25",
+     "rr_p50": 2981.6,
+     "net_new_p50": 335.0,
+     "yoy_pct_p50": 62.9
+    },
+    {
+     "fiscal_quarter": "Q4 FY25",
+     "rr_p50": 3264.9,
+     "net_new_p50": 283.8,
+     "yoy_pct_p50": 62.3
+    },
+    {
+     "fiscal_quarter": "Q1 FY26",
+     "rr_p50": 3623.8,
+     "net_new_p50": 359.6,
+     "yoy_pct_p50": 58.2
+    },
+    {
+     "fiscal_quarter": "Q2 FY26",
+     "rr_p50": 4029.5,
+     "net_new_p50": 403.8,
+     "yoy_pct_p50": 52.3
+    },
+    {
+     "fiscal_quarter": "Q3 FY26",
+     "rr_p50": 4750.5,
+     "net_new_p50": 722.3,
+     "yoy_pct_p50": 59.4
+    },
+    {
+     "fiscal_quarter": "Q4 FY26",
+     "rr_p50": 5439.1,
+     "net_new_p50": 688.3,
+     "yoy_pct_p50": 66.6
+    },
+    {
+     "fiscal_quarter": "Q1 FY27",
+     "rr_p50": 6394.1,
+     "net_new_p50": 953.6,
+     "yoy_pct_p50": 76.4
+    },
+    {
+     "fiscal_quarter": "Q2 FY27",
+     "rr_p50": 7311.0,
+     "net_new_p50": 919.3,
+     "yoy_pct_p50": 81.4
+    },
+    {
+     "fiscal_quarter": "Q3 FY27",
+     "rr_p50": 8372.2,
+     "net_new_p50": 1060.2,
+     "yoy_pct_p50": 76.1
+    },
+    {
+     "fiscal_quarter": "Q4 FY27",
+     "rr_p50": 9625.1,
+     "net_new_p50": 1251.6,
+     "yoy_pct_p50": 76.7
+    }
+   ]
+  },
+  "headroom_x2": {
+   "diagnostics": {
+    "rhat_max": 1.0025628039068313,
+    "divergences": 22
+   },
+   "quarters": [
+    {
+     "fiscal_quarter": "Q4 FY24",
+     "rr_p50": 2027.3,
+     "net_new_p50": 230.3,
+     "yoy_pct_p50": 56.7
+    },
+    {
+     "fiscal_quarter": "Q1 FY25",
+     "rr_p50": 2273.6,
+     "net_new_p50": 245.2,
+     "yoy_pct_p50": 57.1
+    },
+    {
+     "fiscal_quarter": "Q2 FY25",
+     "rr_p50": 2584.7,
+     "net_new_p50": 312.9,
+     "yoy_pct_p50": 59.9
+    },
+    {
+     "fiscal_quarter": "Q3 FY25",
+     "rr_p50": 2934.4,
+     "net_new_p50": 347.9,
+     "yoy_pct_p50": 63.0
+    },
+    {
+     "fiscal_quarter": "Q4 FY25",
+     "rr_p50": 3244.5,
+     "net_new_p50": 309.0,
+     "yoy_pct_p50": 60.0
+    },
+    {
+     "fiscal_quarter": "Q1 FY26",
+     "rr_p50": 3639.4,
+     "net_new_p50": 397.0,
+     "yoy_pct_p50": 60.1
+    },
+    {
+     "fiscal_quarter": "Q2 FY26",
+     "rr_p50": 4073.1,
+     "net_new_p50": 435.4,
+     "yoy_pct_p50": 57.6
+    },
+    {
+     "fiscal_quarter": "Q3 FY26",
+     "rr_p50": 4828.2,
+     "net_new_p50": 754.9,
+     "yoy_pct_p50": 64.6
+    },
+    {
+     "fiscal_quarter": "Q4 FY26",
+     "rr_p50": 5519.1,
+     "net_new_p50": 691.7,
+     "yoy_pct_p50": 70.2
+    },
+    {
+     "fiscal_quarter": "Q1 FY27",
+     "rr_p50": 6428.8,
+     "net_new_p50": 900.9,
+     "yoy_pct_p50": 76.6
+    },
+    {
+     "fiscal_quarter": "Q2 FY27",
+     "rr_p50": 7480.5,
+     "net_new_p50": 1055.6,
+     "yoy_pct_p50": 83.4
+    },
+    {
+     "fiscal_quarter": "Q3 FY27",
+     "rr_p50": 8647.1,
+     "net_new_p50": 1168.4,
+     "yoy_pct_p50": 78.9
+    },
+    {
+     "fiscal_quarter": "Q4 FY27",
+     "rr_p50": 10025.8,
+     "net_new_p50": 1391.7,
+     "yoy_pct_p50": 81.6
+    }
+   ]
+  },
+  "irregular_1pct": {
+   "diagnostics": {
+    "rhat_max": 1.0047256206825739,
+    "divergences": 1
+   },
+   "quarters": [
+    {
+     "fiscal_quarter": "Q4 FY24",
+     "rr_p50": 2045.4,
+     "net_new_p50": 234.0,
+     "yoy_pct_p50": 58.7
+    },
+    {
+     "fiscal_quarter": "Q1 FY25",
+     "rr_p50": 2317.2,
+     "net_new_p50": 271.1,
+     "yoy_pct_p50": 61.4
+    },
+    {
+     "fiscal_quarter": "Q2 FY25",
+     "rr_p50": 2636.1,
+     "net_new_p50": 317.7,
+     "yoy_pct_p50": 63.9
+    },
+    {
+     "fiscal_quarter": "Q3 FY25",
+     "rr_p50": 2953.3,
+     "net_new_p50": 317.5,
+     "yoy_pct_p50": 62.8
+    },
+    {
+     "fiscal_quarter": "Q4 FY25",
+     "rr_p50": 3262.1,
+     "net_new_p50": 308.5,
+     "yoy_pct_p50": 59.4
+    },
+    {
+     "fiscal_quarter": "Q1 FY26",
+     "rr_p50": 3626.8,
+     "net_new_p50": 364.2,
+     "yoy_pct_p50": 56.4
+    },
+    {
+     "fiscal_quarter": "Q2 FY26",
+     "rr_p50": 4073.5,
+     "net_new_p50": 447.8,
+     "yoy_pct_p50": 54.6
+    },
+    {
+     "fiscal_quarter": "Q3 FY26",
+     "rr_p50": 4763.9,
+     "net_new_p50": 690.6,
+     "yoy_pct_p50": 61.3
+    },
+    {
+     "fiscal_quarter": "Q4 FY26",
+     "rr_p50": 5483.2,
+     "net_new_p50": 719.7,
+     "yoy_pct_p50": 68.0
+    },
+    {
+     "fiscal_quarter": "Q1 FY27",
+     "rr_p50": 6406.4,
+     "net_new_p50": 923.1,
+     "yoy_pct_p50": 76.6
+    },
+    {
+     "fiscal_quarter": "Q2 FY27",
+     "rr_p50": 7436.6,
+     "net_new_p50": 1033.6,
+     "yoy_pct_p50": 82.5
+    },
+    {
+     "fiscal_quarter": "Q3 FY27",
+     "rr_p50": 8624.3,
+     "net_new_p50": 1187.0,
+     "yoy_pct_p50": 81.0
+    },
+    {
+     "fiscal_quarter": "Q4 FY27",
+     "rr_p50": 10026.5,
+     "net_new_p50": 1398.7,
+     "yoy_pct_p50": 82.8
+    }
+   ]
+  },
+  "irregular_4pct": {
+   "diagnostics": {
+    "rhat_max": 1.0058697603049604,
+    "divergences": 17
+   },
+   "quarters": [
+    {
+     "fiscal_quarter": "Q4 FY24",
+     "rr_p50": 1993.1,
+     "net_new_p50": 154.7,
+     "yoy_pct_p50": 57.0
+    },
+    {
+     "fiscal_quarter": "Q1 FY25",
+     "rr_p50": 2235.6,
+     "net_new_p50": 241.7,
+     "yoy_pct_p50": 57.7
+    },
+    {
+     "fiscal_quarter": "Q2 FY25",
+     "rr_p50": 2634.5,
+     "net_new_p50": 398.2,
+     "yoy_pct_p50": 65.4
+    },
+    {
+     "fiscal_quarter": "Q3 FY25",
+     "rr_p50": 3005.2,
+     "net_new_p50": 372.1,
+     "yoy_pct_p50": 63.3
+    },
+    {
+     "fiscal_quarter": "Q4 FY25",
+     "rr_p50": 3257.3,
+     "net_new_p50": 252.4,
+     "yoy_pct_p50": 63.5
+    },
+    {
+     "fiscal_quarter": "Q1 FY26",
+     "rr_p50": 3639.4,
+     "net_new_p50": 384.3,
+     "yoy_pct_p50": 63.0
+    },
+    {
+     "fiscal_quarter": "Q2 FY26",
+     "rr_p50": 4040.7,
+     "net_new_p50": 403.3,
+     "yoy_pct_p50": 53.3
+    },
+    {
+     "fiscal_quarter": "Q3 FY26",
+     "rr_p50": 4813.1,
+     "net_new_p50": 771.0,
+     "yoy_pct_p50": 60.2
+    },
+    {
+     "fiscal_quarter": "Q4 FY26",
+     "rr_p50": 5469.5,
+     "net_new_p50": 655.6,
+     "yoy_pct_p50": 67.9
+    },
+    {
+     "fiscal_quarter": "Q1 FY27",
+     "rr_p50": 6445.0,
+     "net_new_p50": 972.2,
+     "yoy_pct_p50": 76.9
+    },
+    {
+     "fiscal_quarter": "Q2 FY27",
+     "rr_p50": 7380.2,
+     "net_new_p50": 936.0,
+     "yoy_pct_p50": 82.5
+    },
+    {
+     "fiscal_quarter": "Q3 FY27",
+     "rr_p50": 8352.3,
+     "net_new_p50": 972.0,
+     "yoy_pct_p50": 73.5
+    },
+    {
+     "fiscal_quarter": "Q4 FY27",
+     "rr_p50": 9583.7,
+     "net_new_p50": 1239.3,
+     "yoy_pct_p50": 74.9
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,106 @@
+family,variant,lead,target,n_comps,n_positive,pooled_within_r,n_obs,per_comp,passes,kind
+github_repos,share_peermed,0,relative revenue YoY,5,2,0.17779802130940708,126,CFLT r=+0.05 (n=16); DDOG r=-0.03 (n=27); ESTC r=+0.71 (n=30); MDB r=-0.03 (n=30); SNOW r=-0.15 (n=23),False,relative
+github_repos,share_peermed,1,relative revenue YoY,5,2,0.15561453710096326,122,CFLT r=-0.05 (n=15); DDOG r=+0.07 (n=26); ESTC r=+0.66 (n=29); MDB r=-0.18 (n=30); SNOW r=-0.16 (n=22),False,relative
+github_repos,share_peermed,2,relative revenue YoY,5,2,0.09070758859616632,122,CFLT r=-0.41 (n=15); DDOG r=+0.11 (n=26); ESTC r=+0.57 (n=29); MDB r=-0.25 (n=30); SNOW r=-0.18 (n=22),False,relative
+github_repos,share_peers,0,relative revenue YoY,5,4,0.1899484750399037,126,CFLT r=+0.37 (n=16); DDOG r=+0.18 (n=27); ESTC r=+0.48 (n=30); MDB r=-0.33 (n=30); SNOW r=+0.22 (n=23),True,relative
+github_repos,share_peers,1,relative revenue YoY,5,4,0.2200359205138307,122,CFLT r=+0.34 (n=15); DDOG r=+0.29 (n=26); ESTC r=+0.54 (n=29); MDB r=-0.41 (n=30); SNOW r=+0.25 (n=22),True,relative
+github_repos,share_peers,2,relative revenue YoY,5,4,0.11453401453938615,122,CFLT r=+0.25 (n=15); DDOG r=+0.14 (n=26); ESTC r=+0.52 (n=29); MDB r=-0.46 (n=30); SNOW r=+0.07 (n=22),True,relative
+hn_hiring,per_total,0,own revenue YoY,5,4,0.11602786411028813,131,CFLT r=+0.30 (n=16); DDOG r=-0.10 (n=27); ESTC r=+0.00 (n=30); MDB r=+0.12 (n=35); SNOW r=+0.33 (n=23),True,absolute
+hn_hiring,per_total,1,own revenue YoY,5,4,0.15057198715534256,126,CFLT r=+0.27 (n=15); DDOG r=-0.04 (n=26); ESTC r=+0.03 (n=29); MDB r=+0.16 (n=34); SNOW r=+0.38 (n=22),True,absolute
+hn_hiring,per_total,2,own revenue YoY,5,5,0.17316041416662833,126,CFLT r=+0.29 (n=15); DDOG r=+0.20 (n=26); ESTC r=+0.08 (n=29); MDB r=+0.10 (n=34); SNOW r=+0.23 (n=22),True,absolute
+hn_hiring,share_peermed,0,relative revenue YoY,5,3,0.16941060826919846,126,CFLT r=-0.25 (n=16); DDOG r=-0.11 (n=27); ESTC r=+0.34 (n=30); MDB r=+0.29 (n=30); SNOW r=+0.23 (n=23),False,relative
+hn_hiring,share_peermed,1,relative revenue YoY,5,4,0.1273462851986973,122,CFLT r=-0.00 (n=15); DDOG r=+0.07 (n=26); ESTC r=+0.19 (n=29); MDB r=+0.00 (n=30); SNOW r=+0.23 (n=22),True,relative
+hn_hiring,share_peermed,2,relative revenue YoY,5,3,0.12904928389784545,122,CFLT r=-0.30 (n=15); DDOG r=+0.44 (n=26); ESTC r=+0.12 (n=29); MDB r=+0.23 (n=30); SNOW r=-0.08 (n=22),False,relative
+hn_hiring,share_peers,0,relative revenue YoY,5,3,0.194087855557238,126,CFLT r=-0.13 (n=16); DDOG r=-0.12 (n=27); ESTC r=+0.35 (n=30); MDB r=+0.31 (n=30); SNOW r=+0.30 (n=23),False,relative
+hn_hiring,share_peers,1,relative revenue YoY,5,4,0.12259645704669514,122,CFLT r=+0.09 (n=15); DDOG r=-0.08 (n=26); ESTC r=+0.16 (n=29); MDB r=+0.13 (n=30); SNOW r=+0.25 (n=22),True,relative
+hn_hiring,share_peers,2,relative revenue YoY,5,4,0.14716809243827217,122,CFLT r=-0.17 (n=15); DDOG r=+0.37 (n=26); ESTC r=+0.09 (n=29); MDB r=+0.19 (n=30); SNOW r=+0.07 (n=22),True,relative
+hn_mentions,per_total,0,own revenue YoY,5,3,-0.024110249514421762,131,CFLT r=-0.36 (n=16); DDOG r=+0.06 (n=27); ESTC r=+0.06 (n=30); MDB r=-0.19 (n=35); SNOW r=+0.19 (n=23),False,absolute
+hn_mentions,per_total,1,own revenue YoY,5,2,-0.03715035393527071,126,CFLT r=-0.32 (n=15); DDOG r=-0.12 (n=26); ESTC r=+0.12 (n=29); MDB r=-0.06 (n=34); SNOW r=+0.13 (n=22),False,absolute
+hn_mentions,per_total,2,own revenue YoY,5,3,0.08556986978048448,126,CFLT r=-0.33 (n=15); DDOG r=+0.02 (n=26); ESTC r=+0.20 (n=29); MDB r=-0.12 (n=34); SNOW r=+0.44 (n=22),False,absolute
+hn_mentions,share_peermed,0,relative revenue YoY,5,5,0.15413516692333745,126,CFLT r=+0.24 (n=16); DDOG r=+0.16 (n=27); ESTC r=+0.16 (n=30); MDB r=+0.23 (n=30); SNOW r=+0.15 (n=23),True,relative
+hn_mentions,share_peermed,1,relative revenue YoY,5,4,0.03978129106191068,122,CFLT r=+0.09 (n=15); DDOG r=-0.12 (n=26); ESTC r=+0.01 (n=29); MDB r=+0.14 (n=30); SNOW r=+0.19 (n=22),True,relative
+hn_mentions,share_peermed,2,relative revenue YoY,5,4,0.2143395472630776,122,CFLT r=-0.46 (n=15); DDOG r=+0.22 (n=26); ESTC r=+0.03 (n=29); MDB r=+0.39 (n=30); SNOW r=+0.70 (n=22),True,relative
+hn_mentions,share_peers,0,relative revenue YoY,5,5,0.2784770000404862,126,CFLT r=+0.23 (n=16); DDOG r=+0.50 (n=27); ESTC r=+0.28 (n=30); MDB r=+0.09 (n=30); SNOW r=+0.36 (n=23),True,relative
+hn_mentions,share_peers,1,relative revenue YoY,5,5,0.14666253010525526,122,CFLT r=+0.15 (n=15); DDOG r=+0.12 (n=26); ESTC r=+0.09 (n=29); MDB r=+0.23 (n=30); SNOW r=+0.31 (n=22),True,relative
+hn_mentions,share_peers,2,relative revenue YoY,5,4,0.2825572476584529,122,CFLT r=-0.31 (n=15); DDOG r=+0.22 (n=26); ESTC r=+0.04 (n=29); MDB r=+0.33 (n=30); SNOW r=+0.76 (n=22),True,relative
+npm,share_peermed,0,relative revenue YoY,5,2,0.02801755297882129,62,CFLT r=-0.79 (n=10); DDOG r=+0.21 (n=13); ESTC r=+0.66 (n=13); MDB r=-0.22 (n=13); SNOW r=-0.13 (n=13),False,relative
+npm,share_peermed,1,relative revenue YoY,5,2,-0.005618367198334388,57,CFLT r=-0.84 (n=9); DDOG r=+0.26 (n=12); ESTC r=+0.33 (n=12); MDB r=-0.09 (n=12); SNOW r=-0.12 (n=12),False,relative
+npm,share_peermed,2,relative revenue YoY,5,3,0.053525669029229915,52,CFLT r=-0.73 (n=8); DDOG r=+0.52 (n=11); ESTC r=-0.17 (n=11); MDB r=+0.36 (n=11); SNOW r=+0.02 (n=11),False,relative
+npm,share_peers,0,relative revenue YoY,5,3,-0.0029323732632577496,62,CFLT r=-0.50 (n=10); DDOG r=+0.09 (n=13); ESTC r=+0.24 (n=13); MDB r=-0.26 (n=13); SNOW r=+0.15 (n=13),False,relative
+npm,share_peers,1,relative revenue YoY,5,3,0.015018135438259358,57,CFLT r=-0.58 (n=9); DDOG r=+0.07 (n=12); ESTC r=+0.17 (n=12); MDB r=-0.18 (n=12); SNOW r=+0.28 (n=12),False,relative
+npm,share_peers,2,relative revenue YoY,5,4,0.08578387534302036,52,CFLT r=+0.02 (n=8); DDOG r=+0.36 (n=11); ESTC r=+0.04 (n=11); MDB r=-0.08 (n=11); SNOW r=+0.21 (n=11),True,relative
+pypi_basket,share_peermed_pip,0,relative revenue YoY,5,2,-0.0944322195351929,126,CFLT r=+0.32 (n=16); DDOG r=-0.28 (n=27); ESTC r=-0.21 (n=30); MDB r=-0.29 (n=30); SNOW r=+0.25 (n=23),False,relative
+pypi_basket,share_peermed_pip,1,relative revenue YoY,5,2,-0.23774954944204213,122,CFLT r=+0.41 (n=15); DDOG r=-0.49 (n=26); ESTC r=-0.34 (n=29); MDB r=-0.44 (n=30); SNOW r=+0.16 (n=22),False,relative
+pypi_basket,share_peermed_pip,2,relative revenue YoY,5,1,-0.23046893516290354,122,CFLT r=+0.34 (n=15); DDOG r=-0.20 (n=26); ESTC r=-0.36 (n=29); MDB r=-0.39 (n=30); SNOW r=-0.00 (n=22),False,relative
+pypi_basket,share_peers_all,0,relative revenue YoY,5,2,-0.03573544988124377,126,CFLT r=+0.49 (n=16); DDOG r=-0.19 (n=27); ESTC r=-0.30 (n=30); MDB r=-0.06 (n=30); SNOW r=+0.28 (n=23),False,relative
+pypi_basket,share_peers_all,1,relative revenue YoY,5,2,-0.12628519098279622,122,CFLT r=+0.41 (n=15); DDOG r=-0.11 (n=26); ESTC r=-0.37 (n=29); MDB r=-0.25 (n=30); SNOW r=+0.26 (n=22),False,relative
+pypi_basket,share_peers_all,2,relative revenue YoY,5,2,-0.10325924440292042,122,CFLT r=+0.39 (n=15); DDOG r=+0.32 (n=26); ESTC r=-0.34 (n=29); MDB r=-0.26 (n=30); SNOW r=-0.06 (n=22),False,relative
+pypi_basket,share_peers_pip,0,relative revenue YoY,5,2,-0.033808158953410675,126,CFLT r=+0.04 (n=16); DDOG r=-0.06 (n=27); ESTC r=-0.29 (n=30); MDB r=-0.03 (n=30); SNOW r=+0.29 (n=23),False,relative
+pypi_basket,share_peers_pip,1,relative revenue YoY,5,3,-0.14116222286675223,122,CFLT r=+0.15 (n=15); DDOG r=+0.02 (n=26); ESTC r=-0.39 (n=29); MDB r=-0.26 (n=30); SNOW r=+0.27 (n=22),False,relative
+pypi_basket,share_peers_pip,2,relative revenue YoY,5,2,-0.13742046109389558,122,CFLT r=+0.28 (n=15); DDOG r=+0.36 (n=26); ESTC r=-0.39 (n=29); MDB r=-0.28 (n=30); SNOW r=-0.16 (n=22),False,relative
+pypi_client,share_basket_pip,0,own revenue YoY,5,4,0.25214478243692245,131,CFLT r=+0.35 (n=16); DDOG r=+0.44 (n=27); ESTC r=-0.01 (n=30); MDB r=+0.17 (n=35); SNOW r=+0.37 (n=23),True,absolute
+pypi_client,share_basket_pip,1,own revenue YoY,5,4,0.22421264990017695,126,CFLT r=+0.51 (n=15); DDOG r=+0.40 (n=26); ESTC r=-0.06 (n=29); MDB r=+0.10 (n=34); SNOW r=+0.44 (n=22),True,absolute
+pypi_client,share_basket_pip,2,own revenue YoY,5,4,0.2601461335326521,126,CFLT r=+0.71 (n=15); DDOG r=+0.49 (n=26); ESTC r=-0.08 (n=29); MDB r=+0.07 (n=34); SNOW r=+0.44 (n=22),True,absolute
+pypi_client,share_peermed_pip,0,relative revenue YoY,5,2,-0.10718311067307872,126,CFLT r=-0.04 (n=16); DDOG r=+0.09 (n=27); ESTC r=-0.28 (n=30); MDB r=+0.10 (n=30); SNOW r=-0.28 (n=23),False,relative
+pypi_client,share_peermed_pip,1,relative revenue YoY,5,2,-0.18775403890061237,122,CFLT r=+0.16 (n=15); DDOG r=+0.05 (n=26); ESTC r=-0.42 (n=29); MDB r=-0.04 (n=30); SNOW r=-0.32 (n=22),False,relative
+pypi_client,share_peermed_pip,2,relative revenue YoY,5,1,-0.21037336831549283,122,CFLT r=+0.29 (n=15); DDOG r=-0.08 (n=26); ESTC r=-0.44 (n=29); MDB r=-0.03 (n=30); SNOW r=-0.42 (n=22),False,relative
+pypi_client,share_peers_all,0,relative revenue YoY,5,4,0.03853199474053571,126,CFLT r=+0.46 (n=16); DDOG r=+0.04 (n=27); ESTC r=-0.10 (n=30); MDB r=+0.06 (n=30); SNOW r=+0.12 (n=23),True,relative
+pypi_client,share_peers_all,1,relative revenue YoY,5,3,-0.03533204280109281,122,CFLT r=+0.36 (n=15); DDOG r=+0.10 (n=26); ESTC r=-0.18 (n=29); MDB r=-0.17 (n=30); SNOW r=+0.06 (n=22),False,relative
+pypi_client,share_peers_all,2,relative revenue YoY,5,2,-0.013358327391883721,122,CFLT r=+0.28 (n=15); DDOG r=+0.38 (n=26); ESTC r=-0.25 (n=29); MDB r=-0.21 (n=30); SNOW r=-0.14 (n=22),False,relative
+pypi_client,share_peers_pip,0,relative revenue YoY,5,4,0.07255787856653881,126,CFLT r=+0.10 (n=16); DDOG r=+0.22 (n=27); ESTC r=-0.11 (n=30); MDB r=+0.09 (n=30); SNOW r=+0.11 (n=23),True,relative
+pypi_client,share_peers_pip,1,relative revenue YoY,5,3,-0.025721740853798743,122,CFLT r=+0.14 (n=15); DDOG r=+0.23 (n=26); ESTC r=-0.21 (n=29); MDB r=-0.19 (n=30); SNOW r=+0.06 (n=22),False,relative
+pypi_client,share_peers_pip,2,relative revenue YoY,5,2,-0.04653048237280853,122,CFLT r=+0.21 (n=15); DDOG r=+0.37 (n=26); ESTC r=-0.31 (n=29); MDB r=-0.25 (n=30); SNOW r=-0.26 (n=22),False,relative
+pypi_client,share_sqlpeers_all,0,relative revenue YoY,1,1,0.148076639784042,23,SNOW r=+0.15 (n=23),False,relative
+pypi_client,share_sqlpeers_all,1,relative revenue YoY,1,1,0.08048504790182759,22,SNOW r=+0.08 (n=22),False,relative
+pypi_client,share_sqlpeers_all,2,relative revenue YoY,1,0,-0.21198230136293753,22,SNOW r=-0.21 (n=22),False,relative
+pypi_client,share_sqlpeers_pip,0,relative revenue YoY,1,1,0.13183582688045853,23,SNOW r=+0.13 (n=23),False,relative
+pypi_client,share_sqlpeers_pip,1,relative revenue YoY,1,1,0.060828183797596934,22,SNOW r=+0.06 (n=22),False,relative
+pypi_client,share_sqlpeers_pip,2,relative revenue YoY,1,0,-0.2827400466948909,22,SNOW r=-0.28 (n=22),False,relative
+pypi_client,share_total_all,0,own revenue YoY,5,4,0.28939373627564247,131,CFLT r=+0.81 (n=16); DDOG r=+0.20 (n=27); ESTC r=-0.11 (n=30); MDB r=+0.50 (n=35); SNOW r=+0.44 (n=23),True,absolute
+pypi_client,share_total_all,1,own revenue YoY,5,4,0.2573617532693202,126,CFLT r=+0.82 (n=15); DDOG r=+0.22 (n=26); ESTC r=-0.15 (n=29); MDB r=+0.42 (n=34); SNOW r=+0.48 (n=22),True,absolute
+pypi_client,share_total_all,2,own revenue YoY,5,4,0.2800413441162916,126,CFLT r=+0.76 (n=15); DDOG r=+0.41 (n=26); ESTC r=-0.13 (n=29); MDB r=+0.38 (n=34); SNOW r=+0.42 (n=22),True,absolute
+pypi_dbt,share_basket_pip,0,own revenue YoY,1,1,0.6591957810043295,23,SNOW r=+0.66 (n=23),False,absolute
+pypi_dbt,share_basket_pip,1,own revenue YoY,1,1,0.7197954906401396,22,SNOW r=+0.72 (n=22),False,absolute
+pypi_dbt,share_basket_pip,2,own revenue YoY,1,1,0.7732815401205563,22,SNOW r=+0.77 (n=22),False,absolute
+pypi_dbt,share_peermed_pip,0,relative revenue YoY,1,1,0.27812886533371695,23,SNOW r=+0.28 (n=23),False,relative
+pypi_dbt,share_peermed_pip,1,relative revenue YoY,1,1,0.19495083422733206,22,SNOW r=+0.19 (n=22),False,relative
+pypi_dbt,share_peermed_pip,2,relative revenue YoY,1,1,0.03582752051498318,22,SNOW r=+0.04 (n=22),False,relative
+pypi_dbt,share_peers_all,0,relative revenue YoY,1,1,0.3649757415493799,23,SNOW r=+0.36 (n=23),False,relative
+pypi_dbt,share_peers_all,1,relative revenue YoY,1,1,0.29601913342971,22,SNOW r=+0.30 (n=22),False,relative
+pypi_dbt,share_peers_all,2,relative revenue YoY,1,1,0.17057125495779987,22,SNOW r=+0.17 (n=22),False,relative
+pypi_dbt,share_peers_pip,0,relative revenue YoY,1,1,0.36944798007415985,23,SNOW r=+0.37 (n=23),False,relative
+pypi_dbt,share_peers_pip,1,relative revenue YoY,1,1,0.29807407455010004,22,SNOW r=+0.30 (n=22),False,relative
+pypi_dbt,share_peers_pip,2,relative revenue YoY,1,1,0.1741759482473133,22,SNOW r=+0.17 (n=22),False,relative
+pypi_dbt,share_total_all,0,own revenue YoY,1,1,0.7632518898113058,23,SNOW r=+0.76 (n=23),False,absolute
+pypi_dbt,share_total_all,1,own revenue YoY,1,1,0.7935170242010505,22,SNOW r=+0.79 (n=22),False,absolute
+pypi_dbt,share_total_all,2,own revenue YoY,1,1,0.7912502419600516,22,SNOW r=+0.79 (n=22),False,absolute
+pypi_desktop,share_basket,0,own revenue YoY,5,4,-0.027211622417731243,131,CFLT r=+0.08 (n=16); DDOG r=+0.22 (n=27); ESTC r=-0.58 (n=30); MDB r=+0.28 (n=35); SNOW r=+0.08 (n=23),True,absolute
+pypi_desktop,share_basket,1,own revenue YoY,5,4,-0.08613004266312782,126,CFLT r=+0.09 (n=15); DDOG r=+0.09 (n=26); ESTC r=-0.56 (n=29); MDB r=+0.17 (n=34); SNOW r=+0.00 (n=22),True,absolute
+pypi_desktop,share_basket,2,own revenue YoY,5,3,-0.03302336606658933,126,CFLT r=-0.22 (n=15); DDOG r=+0.14 (n=26); ESTC r=-0.27 (n=29); MDB r=+0.03 (n=34); SNOW r=+0.12 (n=22),False,absolute
+pypi_desktop,share_peermed,0,relative revenue YoY,5,4,-0.06350535632285947,126,CFLT r=+0.58 (n=16); DDOG r=+0.57 (n=27); ESTC r=-0.51 (n=30); MDB r=+0.08 (n=30); SNOW r=+0.63 (n=23),True,relative
+pypi_desktop,share_peermed,1,relative revenue YoY,5,4,-0.16096558817280934,122,CFLT r=+0.56 (n=15); DDOG r=+0.49 (n=26); ESTC r=-0.64 (n=29); MDB r=+0.09 (n=30); SNOW r=+0.73 (n=22),True,relative
+pypi_desktop,share_peermed,2,relative revenue YoY,5,4,-0.09965789536359256,122,CFLT r=+0.61 (n=15); DDOG r=+0.36 (n=26); ESTC r=-0.57 (n=29); MDB r=+0.35 (n=30); SNOW r=+0.46 (n=22),True,relative
+pypi_desktop,share_peers,0,relative revenue YoY,5,4,0.16433638854855723,126,CFLT r=+0.55 (n=16); DDOG r=+0.64 (n=27); ESTC r=-0.43 (n=30); MDB r=+0.11 (n=30); SNOW r=+0.14 (n=23),True,relative
+pypi_desktop,share_peers,1,relative revenue YoY,5,3,-0.0033909931795481386,122,CFLT r=+0.42 (n=15); DDOG r=+0.51 (n=26); ESTC r=-0.52 (n=29); MDB r=-0.26 (n=30); SNOW r=+0.14 (n=22),False,relative
+pypi_desktop,share_peers,2,relative revenue YoY,5,3,0.02783162024159178,122,CFLT r=+0.38 (n=15); DDOG r=+0.49 (n=26); ESTC r=-0.49 (n=29); MDB r=-0.34 (n=30); SNOW r=+0.34 (n=22),False,relative
+sec_mentions,share_peermed,0,relative revenue YoY,3,3,0.3960391597467865,80,DDOG r=+0.63 (n=27); MDB r=+0.19 (n=30); SNOW r=+0.44 (n=23),True,relative
+sec_mentions,share_peermed,1,relative revenue YoY,3,3,0.33147187835449804,78,DDOG r=+0.37 (n=26); MDB r=+0.28 (n=30); SNOW r=+0.40 (n=22),True,relative
+sec_mentions,share_peermed,2,relative revenue YoY,3,3,0.27214056008619425,78,DDOG r=+0.27 (n=26); MDB r=+0.36 (n=30); SNOW r=+0.22 (n=22),True,relative
+sec_mentions,share_peers,0,relative revenue YoY,3,3,0.4682457291453469,80,DDOG r=+0.75 (n=27); MDB r=+0.23 (n=30); SNOW r=+0.56 (n=23),True,relative
+sec_mentions,share_peers,1,relative revenue YoY,3,3,0.3902539200304403,78,DDOG r=+0.49 (n=26); MDB r=+0.36 (n=30); SNOW r=+0.54 (n=22),True,relative
+sec_mentions,share_peers,2,relative revenue YoY,3,3,0.31767211870242756,78,DDOG r=+0.28 (n=26); MDB r=+0.45 (n=30); SNOW r=+0.50 (n=22),True,relative
+trends,share_peermed,0,relative revenue YoY,5,3,0.012392588893053448,117,CFLT r=-0.33 (n=14); DDOG r=+0.04 (n=27); ESTC r=+0.03 (n=26); MDB r=-0.05 (n=27); SNOW r=+0.08 (n=23),False,relative
+trends,share_peermed,1,relative revenue YoY,5,2,-0.10210005750841665,112,CFLT r=-0.43 (n=13); DDOG r=-0.15 (n=26); ESTC r=-0.29 (n=25); MDB r=+0.02 (n=26); SNOW r=+0.17 (n=22),False,relative
+trends,share_peermed,2,relative revenue YoY,5,2,0.013202664903112091,108,CFLT r=-0.34 (n=12); DDOG r=-0.23 (n=25); ESTC r=-0.50 (n=24); MDB r=+0.32 (n=25); SNOW r=+0.61 (n=22),False,relative
+trends,share_peers,0,relative revenue YoY,5,2,0.03501932752601884,117,CFLT r=-0.41 (n=14); DDOG r=+0.49 (n=27); ESTC r=-0.02 (n=26); MDB r=-0.15 (n=27); SNOW r=+0.13 (n=23),False,relative
+trends,share_peers,1,relative revenue YoY,5,3,-0.06195750043481737,112,CFLT r=-0.51 (n=13); DDOG r=+0.30 (n=26); ESTC r=-0.32 (n=25); MDB r=+0.05 (n=26); SNOW r=+0.20 (n=22),False,relative
+trends,share_peers,2,relative revenue YoY,5,2,0.04222578692798586,108,CFLT r=-0.33 (n=12); DDOG r=-0.02 (n=25); ESTC r=-0.53 (n=24); MDB r=+0.48 (n=25); SNOW r=+0.68 (n=22),False,relative
+wikipedia,per_total,0,own revenue YoY,5,3,0.08202723122171232,129,CFLT r=-0.65 (n=16); DDOG r=+0.01 (n=27); ESTC r=+0.62 (n=28); MDB r=+0.13 (n=35); SNOW r=-0.06 (n=23),False,absolute
+wikipedia,per_total,1,own revenue YoY,5,2,0.043636782839469486,124,CFLT r=-0.63 (n=15); DDOG r=-0.16 (n=26); ESTC r=+0.59 (n=27); MDB r=+0.14 (n=34); SNOW r=-0.05 (n=22),False,absolute
+wikipedia,per_total,2,own revenue YoY,5,3,0.08045286032245119,123,CFLT r=-0.55 (n=15); DDOG r=-0.19 (n=26); ESTC r=+0.51 (n=26); MDB r=+0.09 (n=34); SNOW r=+0.35 (n=22),False,absolute
+wikipedia,share_peermed,0,relative revenue YoY,5,2,0.25623058785388875,124,CFLT r=-0.13 (n=16); DDOG r=+0.45 (n=27); ESTC r=+0.51 (n=28); MDB r=-0.11 (n=30); SNOW r=-0.02 (n=23),False,relative
+wikipedia,share_peermed,1,relative revenue YoY,5,3,0.0903391518363474,120,CFLT r=-0.23 (n=15); DDOG r=+0.37 (n=26); ESTC r=+0.14 (n=27); MDB r=-0.32 (n=30); SNOW r=+0.07 (n=22),False,relative
+wikipedia,share_peermed,2,relative revenue YoY,5,3,0.15692825555667564,119,CFLT r=-0.36 (n=15); DDOG r=+0.19 (n=26); ESTC r=+0.18 (n=26); MDB r=-0.42 (n=30); SNOW r=+0.59 (n=22),False,relative
+wikipedia,share_peers,0,relative revenue YoY,5,4,0.2281790616156304,124,CFLT r=-0.06 (n=16); DDOG r=+0.29 (n=27); ESTC r=+0.33 (n=28); MDB r=+0.02 (n=30); SNOW r=+0.40 (n=23),True,relative
+wikipedia,share_peers,1,relative revenue YoY,5,2,0.08153445334371237,120,CFLT r=-0.10 (n=15); DDOG r=+0.32 (n=26); ESTC r=-0.06 (n=27); MDB r=-0.07 (n=30); SNOW r=+0.43 (n=22),False,relative
+wikipedia,share_peers,2,relative revenue YoY,5,3,0.16579772953712837,119,CFLT r=-0.27 (n=15); DDOG r=+0.32 (n=26); ESTC r=-0.02 (n=26); MDB r=+0.04 (n=30); SNOW r=+0.72 (n=22),False,relative

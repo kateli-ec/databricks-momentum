@@ -1,0 +1,5 @@
+family,variant,lead,target,panel_ratio,panel_comps_better,history_quarters,dbx_tests,dbx_share_improved,dbx_mae_base_pp,dbx_mae_signal_pp,passes_dbx
+cust_sec,share_peers_active,2,yoy,0.9481985420171708,3 of 4,32,13,0.76425,5.06388681941564,4.492378360533073,True
+cust_stories,share_peers_new,0,yoy,0.9578692423442456,4 of 5,27,13,0.123,5.06388681941564,5.684159969500496,False
+cust_stories,share_peers_active,0,yoy,0.9578848215019579,4 of 5,27,13,0.13425,5.06388681941564,5.642413386775538,False
+cust_sec,share_peers_new,2,yoy,0.9671296210062472,3 of 4,16,8,0.622,4.204791178850376,3.892894000523204,True

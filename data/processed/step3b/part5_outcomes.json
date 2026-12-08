@@ -1,0 +1,23 @@
+[
+ {
+  "id": "p5-credly",
+  "item": "Certification badges (Credly)",
+  "step": "Step 3b, Part 5",
+  "driver": "Acquisition",
+  "why": "Databricks issues its certifications on its own Accredible site, not Credly; neither archived nor live Credly pages show issued counts; Credly's terms forbid automated collection"
+ },
+ {
+  "id": "p5-stories-forecast",
+  "item": "Customer stories as a forecast input",
+  "step": "Step 3b, Part 5",
+  "driver": "Acquisition",
+  "why": "Passes the comps panel test (0.958x, 4 of 5) but worsens Databricks' forecast (helps in 13% of draws); Databricks roughly tripled story output from 2024, a marketing change rather than a customer change. Shown as an exhibit in 3e"
+ },
+ {
+  "id": "p5-bundles-forecast",
+  "item": "Databricks Asset Bundles on GitHub as a forecast input",
+  "step": "Step 3b, Part 5",
+  "driver": "Expansion",
+  "why": "Fails the probe rule (the product dates from 2023, so no history back to 2021, and there is no peer equivalent); public repositories only, so individuals dominate. Shown as a Databricks-only exhibit in 3d"
+ }
+]

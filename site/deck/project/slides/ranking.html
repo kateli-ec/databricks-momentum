@@ -1,0 +1,14 @@
+<section id="ranking" class="light foot" data-transition="fade">
+<p class="eyebrow">7 · Which signals earned a place</p>
+<h2>One signal passed with the expected sign: companies naming Databricks in SEC filings</h2>
+<div class="split">
+<div class="col-wide"><table class="t24"><tr><th style="width:55%">Signal (top 8 of 16)</th><th>Result</th><th>Peer error ratio</th></tr><tr class="hl"><td>SEC filings: companies naming a relationship</td><td>Predictive</td><td>0.95</td></tr><tr><td>npm SQL client share</td><td>Wrong sign: chance</td><td>0.97</td></tr><tr><td>PyPI client-library share</td><td>Wrong sign: chance</td><td>0.89</td></tr><tr><td>PyPI desktop installs share</td><td>Wrong sign: chance</td><td>0.98</td></tr><tr><td>Customer stories published</td><td>Tracks the story</td><td>0.96</td></tr><tr><td>GitHub new repositories share</td><td>Tracks the story</td><td>0.99</td></tr><tr><td>Hacker News mentions share</td><td>Not predictive</td><td>1.00</td></tr><tr><td>Hacker News job posts share</td><td>Not predictive</td><td>0.99</td></tr></table>
+<p class="note">Peer error ratio: forecast error with the signal ÷ without it, on listed peers; below 1 is better.</p></div>
+<div class="col-narrow stack">
+<div class="card dark"><p class="kpi light">416</p><p class="on-dark">tests used to choose, fixed in advance</p></div>
+<div class="card"><p>The SEC signal adds about +0.5 points to the base case (p = 0.17): monitored, not applied.</p></div>
+<div class="card"><p>Three download signals passed only with the wrong sign, so we treat them as chance.</p></div>
+</div></div>
+<p class="source">Sources: signal ranking (analyst dashboard tab 3g); registered tests and archive (tab 3h).</p>
+<aside>Momentum and disclosures tell us how much. The alternative data tells us why and where, and warns us if it changes. We tested 416 ways the free data could improve the number; one points the right way but is not significant. That is itself a finding: be sceptical of anyone selling a free-data signal for this company.</aside>
+</section>

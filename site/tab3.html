@@ -1,0 +1,485 @@
+<!-- TAB 3 -->
+<section id="signals" role="tabpanel" aria-labelledby="tab-signals" hidden>
+<p class="lede" id="sig-takeaway">Databricks' growth is mostly <b>existing customers spending more</b>. In January 2026, net revenue retention above 140% supplied at least <span class="num" data-draw="sv" data-source="cx_decomp" data-field="existing_pts" data-where="id=DBX-2026-01-31" data-fmt="int">—</span> of its <span class="num" data-draw="sv" data-source="cx_decomp" data-field="growth_pct" data-where="id=DBX-2026-01-31" data-fmt="pct0">—</span> growth. Its $1M+ customers grew <span class="num" data-draw="sv" data-source="cx_large" data-field="large_growth_pct" data-where="entity=DBX" data-fmt="pct0">—</span> in the year to July 2026, against <span class="num" data-draw="sv" data-source="cx_large" data-field="large_growth_pct" data-where="entity=SNOW" data-fmt="pct0">—</span> at Snowflake. We therefore group every signal by the growth driver it reflects: expansion, acquisition, or contraction. Free alternative data adds little beyond revenue momentum. Across <span class="num" data-draw="sv" data-source="sig_tests_total" data-fmt="int">—</span> tests, two expansion signals pass the registered one-quarter rules at the margin, and one acquisition signal passes the year-ahead test. A sign check added afterwards shows all three pass only through relationships with the opposite sign to their causal story (section 3g), so they are left out of the forecast and kept as monitors. The forecast rests on momentum and disclosures (research/step5_results.md).</p>
+<div class="kpis" id="sig-kpis">
+<div class="kpi"><div class="v" data-draw="sv" data-source="cx_decomp" data-field="existing_pts" data-where="id=DBX-2026-01-31" data-fmt="int">—</div><div class="l">Minimum points of growth from existing customers, Jan 2026 (total growth <span class="num" data-draw="sv" data-source="cx_decomp" data-field="growth_pct" data-where="id=DBX-2026-01-31" data-fmt="pct0">—</span>)</div></div>
+<div class="kpi"><div class="v" data-draw="sv" data-source="cx_large" data-field="large_growth_pct" data-where="entity=DBX" data-fmt="pct0">—</div><div class="l">Growth in $1M+ customers, year to Jul 2026 (Snowflake: <span class="num" data-draw="sv" data-source="cx_large" data-field="large_growth_pct" data-where="entity=SNOW" data-fmt="pct0">—</span>)</div></div>
+<div class="kpi"><div class="v" data-draw="sv" data-source="sig_evidence" data-field="dbx_draws_improved_pct" data-where="id=npm" data-fmt="pct0">—</div><div class="l">Draws where npm share lowers Databricks' QoQ forecast error (50% required)</div></div>
+<div class="kpi"><div class="v" data-draw="sv" data-source="sig_evidence" data-field="comps_ratio" data-where="id=desktop" data-fmt="r2">—</div><div class="l">PyPI desktop installs: comps error ratio, 4 quarters ahead (0.98 or lower passes)</div></div>
+</div>
+<div class="callout"><b>Free and public data only.</b> That excludes the sources an investor would normally buy for a private software company: card-transaction panels, cloud-spend panels, technographics, job-post panels and secondary-market prices. We cannot see which accounts pay, churn or convert. We therefore segment <i>signals</i> by the growth driver they reflect, not customers by account. Section 3h lists what was tried and set aside, and why.</div>
+<nav class="nav" id="nav3">
+<a href="#sig-know">What we know</a>
+<a href="#sig-target">3a · What drives growth</a>
+<a href="#sig-costs">3b · Cost structure</a>
+<a href="#sig-map">3c · Signals by driver, and the tests</a>
+<a href="#sig-model">3d · Expansion signals</a>
+<a href="#sig-acq">3e · Acquisition signals</a>
+<a href="#sig-core">3f · Contraction watch</a>
+<a href="#sig-score">3g · Scorecard</a>
+<a href="#sig-left">3h · Archive</a>
+</nav>
+
+<h2 id="sig-know">What we know, how sure we are, and where it goes</h2>
+<div class="callout ok"><b>Conclusion:</b> the growth story is solid; the signal story is thin. Growth, its drivers and its cost are well supported by disclosures and peer filings. The alternative-data signals describe share gains but add little to a forecast, and the three that passed the registered tests do so with the opposite sign to their causal story. Each row says where the evidence sits on this tab and where it goes in the deck and the investor dashboard.</div>
+<div class="card">
+<div class="tw" style="max-height:none">
+<table data-source="cx_findings" data-row-key="id">
+<thead><tr><th data-field="topic">Topic</th><th data-field="finding">Finding</th><th data-field="confidence">Confidence</th><th data-field="evidence">Evidence</th><th data-field="goes_to">Goes to</th></tr></thead>
+<tbody data-draw="cx-findings"></tbody>
+</table>
+</div>
+<p class="muted small">Deck and investor-dashboard plan: research/deliverables_plan.md. Slide numbers refer to that plan.</p>
+</div>
+
+<h2 id="sig-target">3a · What drives growth: existing customers more than new ones</h2>
+<div class="callout ok"><b>Conclusion:</b> Databricks' acceleration is company-specific. On every comp with exact or near-exact disclosures, most growth comes from existing customers. For Databricks the split can only be bounded, but the bounds and its large-customer counts point the same way. Expansion signals matter most, and a slowdown would most likely show first as customers optimising spend.</div>
+<p><b>Approach.</b> Growth ≈ (net revenue retention − 1) + revenue from customers added in the last year.</p>
+<ul>
+<li><b>Existing-customer part.</b> Retention covers expansion, contraction and churn among customers who were already there a year ago.</li>
+<li><b>New-customer part.</b> The residual.</li>
+<li><b>Comps.</b> Retention comes from every 10-Q and 10-K, kept as stated: exact, "approximately", or a floor such as "over 130%".</li>
+<li><b>Databricks.</b> It has stated retention "above 140%" since FY24. Its existing-customer part is therefore a floor, and its new-customer part a ceiling.</li>
+</ul>
+<div class="card">
+<h3>The growth to explain: Databricks' YoY growth, the peers' revenue growth, and the gap</h3>
+<div class="legend">
+<span><i class="sw" data-sw="0"></i>Databricks YoY (rebuilt run-rate, median)</span>
+<span><i class="sw" data-sw="1"></i>Peer average revenue YoY</span>
+<span><i class="sw" data-sw="2"></i>Gap, log points (band: 80% interval)</span>
+</div>
+<div class="chart dash-skeleton" id="sig-gap-chart" data-draw="sig-gap" data-source="sig_target" role="img" aria-label="Databricks YoY growth versus the peer average, with the gap and its 80% interval" style="min-height:320px"></div>
+<p class="muted small">The gap widened from about <span class="num" data-draw="sv" data-source="sig_gap_fy23" data-fmt="int">—</span> log points in FY23 to <span class="num" data-draw="sv" data-source="sig_target" data-field="gap_p50" data-where="fiscal_quarter=Q2 FY27" data-fmt="int">—</span> in Q2 FY27. Peers: Snowflake, MongoDB, Datadog, Elastic. Q3 FY27 is the forecast quarter and is not shown.</p>
+</div>
+<div class="grid" style="margin-top:var(--cds-gap-md)">
+<div class="card">
+<h3>Databricks: existing customers supplied at least 40 points a year</h3>
+<div class="chart dash-skeleton" data-draw="cx-decomp" data-entity="DBX" data-source="cx_decomp" role="img" aria-label="Databricks growth at each retention disclosure, split into the existing-customer floor and the new-customer ceiling" style="min-height:240px"></div>
+<div class="legend"><span><i class="sw" data-sw="1"></i>Existing-customer part (retention − 1), a floor</span><span><i class="sw" data-sw="0"></i>Total YoY growth (whisker: 80% interval)</span></div>
+<p class="muted small">Dates are the periods Databricks' retention statements refer to; the Dec 2021 statement is "above 150%". The gap between bar and dot is the most that new customers can have added.</p>
+</div>
+<div class="card">
+<h3>Snowflake, exact retention: new customers add only a few points at scale</h3>
+<div class="chart dash-skeleton" data-draw="cx-decomp" data-entity="SNOW" data-source="cx_decomp" role="img" aria-label="Snowflake growth each quarter split into the existing-customer part and the new-customer residual" style="min-height:240px"></div>
+<div class="legend"><span><i class="sw" data-sw="1"></i>Existing-customer part (retention − 1)</span><span><i class="sw" data-sw="0"></i>Total revenue YoY</span></div>
+<p class="muted small">Snowflake's retention is trailing-12-month product revenue, so it lags. In 2023 it exceeded revenue growth as customers optimised spend.</p>
+</div>
+</div>
+<div class="card" style="margin-top:var(--cds-gap-md)">
+<h3>Since 2024, by company: median growth and its split</h3>
+<div class="tw" style="max-height:none">
+<table data-source="cx_decomp_summary" data-row-key="entity">
+<thead><tr><th data-field="company">Company</th><th class="r" data-field="quarters">Quarters</th><th class="r" data-field="growth_pct">YoY growth</th><th class="r" data-field="existing_pts">From existing customers</th><th class="r" data-field="new_pts">From new customers</th><th class="r" data-field="new_share_pct">New share of growth</th><th data-field="nrr_basis">Retention basis</th></tr></thead>
+<tbody data-draw="cx-decomp-sum"></tbody>
+</table>
+</div>
+<p class="muted small">Medians over the quarters with a retention statement since Jan 2024. Datadog, MongoDB (before Jul 2024) and Confluent (before Jun 2024) mostly state floors or ceilings, so their split is a bound. Retention definitions differ: Snowflake uses product revenue; MongoDB, Datadog and Confluent use ARR; Elastic uses annualized spend.</p>
+</div>
+<div class="card" style="margin-top:var(--cds-gap-md)">
+<h3>Large customers: Databricks is adding them faster than any peer</h3>
+<div class="tw" style="max-height:none">
+<table data-source="cx_large" data-row-key="entity">
+<thead><tr><th data-field="company">Company</th><th data-field="period">Year to</th><th data-field="large_threshold">Large-customer tier</th><th class="r">A year earlier → now</th><th class="r" data-field="large_growth_pct">Large customers</th><th class="r" data-field="total_growth_pct">All customers</th><th class="r" data-field="revenue_growth_pct">Revenue</th><th data-field="basis">Basis</th></tr></thead>
+<tbody data-draw="cx-large"></tbody>
+</table>
+</div>
+<p class="muted small">Databricks also reports $10M+ customers: about 50 (Apr 2025), above 70 (Jan 2026) and above 100 (Jul 2026). Its revenue column is the rebuilt run-rate (tab 2). Peers' tiers differ: Snowflake counts $1M+, the others $100k+.</p>
+</div>
+<p><b>Result.</b> Since 2024, new customers added a median of 3–6 points of growth at Snowflake, MongoDB, Elastic and Confluent, 14–32% of growth. At Datadog the bound allows up to 15 points. For Databricks the new-customer part is at most 14 points in July 2025, rising to at most 28 in January 2026.</p>
+<p><b>Inference, not a measurement.</b> Databricks' growth reached <span class="num" data-draw="sv" data-source="cx_large" data-field="revenue_growth_pct" data-where="entity=DBX" data-fmt="pct0">—</span> in July 2026, while it repeats only "above 140%". If new customers added a peer-like 5–15 points, retention would be about 168–178%. Fast growth in $1M+ and $10M+ accounts is consistent with that: the acceleration looks driven by existing customers spending more, including on AI products.</p>
+
+<h2 id="sig-costs">3b · Cost structure: what the growth costs</h2>
+<div class="callout ok"><b>Conclusion:</b> Databricks is growing about twice as fast as Snowflake, the only peer at its scale, while generating positive free cash flow. Its gross margin, about 74% in FY26 by press reports, sits in the peer range but is falling as AI products grow. The comps spend 27–51% of revenue on sales and marketing; Databricks does not disclose its own.</div>
+<p><b>Approach.</b> We took the comps' income and cash-flow statements from SEC XBRL filings, values as filed, for every fiscal year and the trailing 12 months (TTM) to the latest quarter.</p>
+<ul>
+<li><b>Ratios.</b> Each line is shown as a share of revenue.</li>
+<li><b>Operating margin excluding stock compensation.</b> An approximation of the companies' non-GAAP figure, which also excludes other items.</li>
+<li><b>Databricks.</b> Shown only through its own statements and press reports of its investor materials.</li>
+</ul>
+<div class="card">
+<h3>Comps, latest period</h3>
+<div class="tw" style="max-height:none">
+<table data-source="cx_costs" data-row-key="entity">
+<thead><tr><th data-field="company">Company</th><th data-field="label">Period</th><th class="r" data-field="revenue_usd_m">Revenue</th><th class="r" data-field="revenue_growth_pct">Growth</th><th class="r" data-field="gross_margin_pct">Gross margin</th><th class="r" data-field="snm_pct">S&amp;M</th><th class="r" data-field="rnd_pct">R&amp;D</th><th class="r" data-field="gna_pct">G&amp;A</th><th class="r" data-field="op_margin_gaap_pct">Op. margin (GAAP)</th><th class="r" data-field="sbc_pct">Stock comp.</th><th class="r" data-field="op_margin_ex_sbc_pct">Op. margin ex stock comp.</th><th class="r" data-field="fcf_margin_pct">FCF margin</th></tr></thead>
+<tbody data-draw="cx-costs"></tbody>
+</table>
+</div>
+<p class="muted small">Confluent's last 10-K covers FY2025, so it has no TTM. Free cash flow = operating cash flow − capital expenditure, including capitalised software where tagged.</p>
+</div>
+<div class="grid" style="margin-top:var(--cds-gap-md)">
+<div class="card">
+<h3>Gross margin by fiscal year</h3>
+<div class="chart dash-skeleton" data-draw="cx-ratio" data-field="gross_margin_pct" data-source="cx_costs" role="img" aria-label="Gross margin by fiscal year for each comp" style="min-height:220px"></div>
+<p class="muted small">Databricks: subscription gross margin above 80% through FY25 (company statements); overall gross margin about 74% in FY26, against an earlier plan of 77% (press reports of investor materials).</p>
+</div>
+<div class="card">
+<h3>Sales and marketing, share of revenue</h3>
+<div class="chart dash-skeleton" data-draw="cx-ratio" data-field="snm_pct" data-source="cx_costs" role="img" aria-label="Sales and marketing expense as a share of revenue by fiscal year for each comp" style="min-height:220px"></div>
+<p class="muted small">The cost of winning and expanding customers. It has fallen at every comp as growth slowed.</p>
+</div>
+</div>
+<div class="card" style="margin-top:var(--cds-gap-md)">
+<h3>What Databricks has said about margins and cash flow</h3>
+<div class="tw" style="max-height:none">
+<table data-source="cx_dbx_costs" data-row-key="id">
+<thead><tr><th data-field="statement_date">Date</th><th data-field="measure">Measure</th><th data-field="shown">Value</th><th data-field="period">Period</th><th data-field="speaker">Source</th></tr></thead>
+<tbody data-draw="cx-costs-dbx"></tbody>
+</table>
+</div>
+</div>
+
+<h2 id="sig-map">3c · Signals mapped to the growth driver they reflect, and how each is tested</h2>
+<div class="callout ok"><b>Conclusion:</b> every signal is assigned to one driver. The signals that passed the forecast tests reflect expansion (client and pipeline downloads) and acquisition (desktop installs), but the sign check in 3g shows they pass only with the opposite sign to their causal story, so they are monitors, not forecast inputs. Acquisition signals track share-taking but do not improve the forecast. Contraction has no direct free signal, so the peers' retention trend is the watch item.</div>
+<p><b>Approach.</b> We assigned each signal to the driver it most plausibly reflects, then tested it under the same pre-registered rules. Where the data allows, a signal is split. PyPI downloads from Linux, mostly servers and pipelines, stand for expansion. Downloads from Windows and macOS, mostly individuals trying a product, stand for acquisition. The split is a proxy.</p>
+<div class="card">
+<div class="tw" style="max-height:none">
+<table data-source="cx_drivers" data-row-key="id">
+<thead><tr><th data-field="driver">Driver</th><th data-field="signal">Signal</th><th data-field="source">What it measures and where the data comes from</th><th data-field="role">Role</th><th data-field="evidence">Evidence</th><th data-field="caveat">Caveat</th></tr></thead>
+<tbody data-draw="cx-drivers"></tbody>
+</table>
+</div>
+<p class="muted small"><b>Free-tier contamination.</b> Databricks launched a Free Edition in June 2025. Downloads after that include users who do not pay, desktop installs most of all.</p>
+</div>
+<h3 id="sig-tests" style="margin-top:var(--cds-gap-lg)">How every signal is tested</h3>
+<p><b>Approach.</b> Every rule below was written down and committed before the data it governs was compared. A signal is chosen on public comps, whose revenue is known exactly, and only then checked on Databricks, whose revenue is rebuilt from disclosures with uncertainty (tab 2). The baseline in every forecast test is last quarter's growth relative to peers, a strong benchmark. Tests 1 and 2 are entry conditions; tests 3 to 9 produce the counts.</p>
+<div class="card">
+<div class="tw" style="max-height:none">
+<table data-source="cx_tests" data-row-key="id">
+<thead><tr><th data-field="test">Test</th><th data-field="rule">Rule</th><th class="r" data-field="tests">Tests run</th><th class="r" data-field="passes">Passes</th><th data-field="note">Note</th></tr></thead>
+<tbody data-draw="cx-tests"></tbody>
+</table>
+</div>
+<p class="muted small">Tests run counts every signal × variant × lead × target combination. The rules never required the signal to enter the model with its expected sign; the sign check in 3g was added afterwards to see how the passes arise.</p>
+</div>
+
+<h2 id="sig-model">3d · Expansion signals: passed at the margin, kept as monitors</h2>
+<div class="callout ok"><b>Conclusion:</b> two client-download shares pass a pre-registered test, each under one protocol only and each close to its bar. On Databricks both help only with the opposite sign to their causal story (sign check below and in 3g), so they are left out of the Step 5 forecast and kept as monitors (decided 2026-12-06).</div>
+<p><b>Approach.</b> Every rule was written down before any data was compared:</p>
+<ul>
+<li><b>Original protocol.</b> A signal must move with revenue at public comps, then lower the error of a rolling one-quarter-ahead forecast of Databricks' relative YoY growth in 70% of the 4,000 rebuilt-revenue draws.</li>
+<li><b>Extended protocol.</b> It adds a sequential (QoQ) target and a panel forecast test on five comps with exact revenue. A signal must cut pooled forecast error to 0.98× the baseline and help at most comps, then not hurt on Databricks.</li>
+</ul>
+<p>The baseline is last quarter's relative growth, a strong benchmark.</p>
+<div class="grid">
+<div class="card">
+<h3>npm: Databricks' share of seven SQL client packages</h3>
+<div class="chart dash-skeleton" data-draw="sig-line" data-signal="npm" data-show="DBX" data-source="sig_series" role="img" aria-label="Databricks share of seven npm SQL packages by quarter" style="min-height:220px"></div>
+<p><b>Result.</b> On comps it cuts pooled QoQ forecast error to <span class="num" data-draw="sv" data-source="sig_evidence" data-field="comps_ratio" data-where="id=npm" data-fmt="r3">—</span>× the baseline. On Databricks it lowers error in <span class="num" data-draw="sv" data-source="sig_evidence" data-field="dbx_draws_improved_pct" data-where="id=npm" data-fmt="pct0">—</span> of draws.</p>
+<p class="muted small">Provisional: npm history starts in 2022 for most packages, so the evidence rests on few points.</p>
+</div>
+<div class="card">
+<h3>PyPI: Databricks' share of pip downloads of seven client libraries</h3>
+<div class="chart dash-skeleton" data-draw="sig-line" data-signal="pypi" data-show="DBX" data-source="sig_series" role="img" aria-label="Databricks share of pip downloads of seven data-platform client libraries by quarter" style="min-height:220px"></div>
+<p><b>Result.</b> On Databricks it lowers YoY forecast error in <span class="num" data-draw="sv" data-source="sig_evidence" data-field="dbx_draws_improved_pct" data-where="id=pypi" data-fmt="pct0">—</span> of draws. In the comps panel test it does not beat the baseline (error ratio <span class="num" data-draw="sv" data-source="sig_evidence" data-field="comps_ratio" data-where="id=pypi" data-fmt="r2">—</span>), so its support comes from Databricks alone.</p>
+<p class="muted small">pip installs only: the uv installer's share of downloads swung from 40% to 77% and back in 2026 and distorts all-installer counts.</p>
+</div>
+</div>
+<div class="card" style="margin-top:var(--cds-gap-md)">
+<h3>The evidence behind each signal with a role in step 5</h3>
+<div class="tw" style="max-height:none">
+<table data-source="sig_evidence" data-row-key="id">
+<thead><tr><th>Signal</th><th data-field="protocol">Test</th><th class="r" data-field="comps_ratio">Comps error ratio</th><th class="r" data-field="comps_forecasts">Comps forecasts</th><th class="r" data-field="comps_better">Comps better</th><th class="r" data-field="dbx_draws_improved_pct">Databricks draws improved</th><th class="r">Databricks error, pp (baseline → signal)</th><th class="r" data-field="dbx_test_quarters">Databricks test quarters</th></tr></thead>
+<tbody data-draw="sig-evidence"></tbody>
+</table>
+</div>
+<p class="muted small">Error ratio: mean absolute forecast error with the signal ÷ without it; below 1 means the signal helps. Databricks error: median across draws, in percentage points of relative growth.</p>
+</div>
+<div class="callout"><b>Sign check:</b> on Databricks, both signals lower the forecast error only with a negative coefficient: a rising download share lowers the predicted growth, the opposite of the causal story. npm has the expected sign on comps; PyPI does not have it on either. The panels below show why: Databricks' download shares rose fastest in 2023–24, while its growth gap widened most in 2025–26. See 3g.</div>
+<div class="card" style="margin-top:var(--cds-gap-md)">
+<h3>npm SQL client share against revenue growth (QoQ, same quarter)</h3>
+<div class="chart dash-skeleton" data-draw="cx-sigrev" data-family="npm" data-source="cx_sigrev" role="img" aria-label="npm SQL client share against revenue growth (QoQ, same quarter): signal growth and revenue growth relative to peers, standardised, one panel per company" style="min-height:330px"></div>
+<div class="legend"><span><i class="sw" data-sw="0"></i>Signal growth</span><span><i class="sw" style="background:var(--color-fg)"></i>Revenue growth relative to peers (dashed; Databricks band: 80% interval)</span></div>
+<p class="muted small">The tested specification: QoQ log growth of the share, same quarter. Both series are standardised within each company (mean 0, one standard deviation = 1) so their co-movement can be read on one axis; r is the correlation of the unstandardised values. A correlation is not the forecast test: the tests also control for last quarter's growth.</p>
+</div>
+<div class="card" style="margin-top:var(--cds-gap-md)">
+<h3>PyPI client-library share against revenue growth (YoY, same quarter)</h3>
+<div class="chart dash-skeleton" data-draw="cx-sigrev" data-family="pypi_client" data-source="cx_sigrev" role="img" aria-label="PyPI client-library share against revenue growth (YoY, same quarter): signal growth and revenue growth relative to peers, standardised, one panel per company" style="min-height:330px"></div>
+<div class="legend"><span><i class="sw" data-sw="0"></i>Signal growth</span><span><i class="sw" style="background:var(--color-fg)"></i>Revenue growth relative to peers (dashed; Databricks band: 80% interval)</span></div>
+<p class="muted small">The tested specification: YoY log growth of the pip share, same quarter. Both series are standardised within each company (mean 0, one standard deviation = 1) so their co-movement can be read on one axis; r is the correlation of the unstandardised values. A correlation is not the forecast test: the tests also control for last quarter's growth.</p>
+</div>
+<div class="card" style="margin-top:var(--cds-gap-md)">
+<h3>All company-quarters: npm share growth against revenue growth relative to peers</h3>
+<div class="chart dash-skeleton" data-draw="cx-sigscatter" data-family="npm" data-source="cx_sigrev" role="img" aria-label="Scatter of npm share growth against revenue growth relative to peers, comps and Databricks" style="min-height:260px"></div>
+<div class="legend"><span><i class="sw" data-sw="0"></i>Databricks</span><span><i class="sw" data-sw="1"></i>Snowflake</span><span><i class="sw" data-sw="3"></i>MongoDB</span><span><i class="sw" data-sw="4"></i>Datadog</span><span><i class="sw" data-sw="5"></i>Elastic</span><span><i class="sw" data-sw="6"></i>Confluent</span></div>
+<p class="muted small">Axes clipped at the 97th percentile of absolute values. The slide 5 exhibit.</p>
+</div>
+<div class="grid" style="margin-top:var(--cds-gap-md)">
+<div class="card">
+<h3>Linux versus laptop: Databricks' share of customer tooling downloads</h3>
+<div class="chart dash-skeleton" data-draw="cx-osplit" data-source="cx_osplit" role="img" aria-label="Databricks share of Linux and of Windows plus macOS downloads of SQL connectors and dbt adapters, against Snowflake and BigQuery" style="min-height:230px"></div>
+<div class="legend"><span><i class="sw" data-sw="0"></i>Linux: servers and pipelines (expansion)</span><span><i class="sw" data-sw="2"></i>Windows and macOS: people trying the product (acquisition)</span></div>
+<p class="muted small">SQL connector plus dbt adapter, Databricks against the Snowflake and BigQuery equivalents; all installers. Linux is 97–99% of every package's downloads, so the client-library signals are, in effect, server and pipeline traffic. Desktop counts are small and include Free Edition users after June 2025. <b>Latest quarter:</b> an automated download source stopped in late August 2026 and removed far more of Databricks' downloads than its peers' (databricks-sql-connector Linux downloads fell about 67% from July to September, Snowflake's connector about 45%, BigQuery's about 15%). Shares in Q3 FY27 are therefore biased down for Databricks; read the last point with care.</p>
+</div>
+<div class="card">
+<h3>Product mix: Databricks package downloads by line, indexed to Q4 FY25 = 100</h3>
+<div class="chart dash-skeleton" data-draw="cx-mix" data-field="index" data-source="cx_mix" role="img" aria-label="Databricks AI, SQL and BI, and platform package downloads indexed to Q4 FY25, log scale" style="min-height:230px"></div>
+<p class="muted small">Log scale. AI: agents, vectorsearch, langchain, ai-bridge, openai, mcp. SQL and BI: sql-connector, sqlalchemy, dbt-databricks. Platform tooling: sdk, cli, connect. pip installs. Disclosed run-rates for comparison (tab 1): warehousing above $1.5B growing over 100% (Jul 2026), AI products above $1.4B (Jan 2026), Lakebase above $100M (Jul 2026, no package). The Q3 FY27 fall is the automated-source break described under the Linux chart, not a drop in use.</p>
+<div class="chart dash-skeleton" data-draw="cx-mix" data-field="share_pct" data-source="cx_mix" role="img" aria-label="Each product line's share of Databricks package downloads" style="min-height:200px"></div>
+<p class="muted small">Each line's share of the three lines' downloads.</p>
+</div>
+</div>
+<div class="card" style="margin-top:var(--cds-gap-md)">
+<h3>dbt adapters: Databricks' share rose from <span data-draw="sv" data-source="sig_series" data-field="value" data-where="signal=dbt&amp;entity=DBX&amp;fiscal_quarter=Q1 FY24" data-fmt="pct0">—</span> (Q1 FY24) to <span data-draw="sv" data-source="sig_series" data-field="value" data-where="signal=dbt&amp;entity=DBX&amp;fiscal_quarter=Q3 FY27" data-fmt="pct0">—</span> (Q3 FY27)</h3>
+<div class="chart dash-skeleton" data-draw="sig-line" data-signal="dbt" data-show="DBX,SNOW,BQ" data-source="sig_series" role="img" aria-label="Shares of pip downloads of the Databricks, Snowflake and BigQuery dbt adapters" style="min-height:220px"></div>
+<div class="legend"><span><i class="sw" data-sw="0"></i>Databricks</span><span><i class="sw" data-sw="1"></i>Snowflake</span><span><i class="sw" data-sw="2"></i>BigQuery</span></div>
+<p class="muted small">dbt is how analytics engineers build production SQL pipelines, so this measures Databricks winning warehouse work inside existing data teams. It is untestable as a predictor: only Snowflake has a public-company adapter.</p>
+</div>
+<div class="card" style="margin-top:var(--cds-gap-md)">
+<h3>Databricks Asset Bundles: public GitHub owners deploying with Databricks' production file format</h3>
+<div class="chart dash-skeleton" data-draw="cx-bundles" data-source="cx_bundles" role="img" aria-label="GitHub owners with a databricks.yml deployment file: active, starting, and organisations active, by quarter" style="min-height:220px"></div>
+<div class="legend"><span><i class="sw" data-sw="0"></i>Owners active (a commit to the file in the quarter)</span><span><i class="sw" data-sw="2"></i>Owners starting (first commit)</span><span><i class="sw" data-sw="3"></i>Organisations active</span></div>
+<p class="muted small">Databricks-only exhibit: there is no peer equivalent, and the format dates from 2023, so it cannot be tested. Public repositories only: production bundles mostly live in private ones, so individuals dominate and organisations are a small minority. Databricks' own organisations are excluded.</p>
+</div>
+
+<h2 id="sig-acq">3e · Acquisition signals: share-taking, not forecasting</h2>
+<div class="callout ok"><b>Conclusion:</b> Databricks is winning a growing share of new developers, public companies and employers. Desktop installs pass the year-ahead test on comps, but with the opposite sign to their causal story. Groups of companies built from SEC filings, job posts and customer stories show the same share gains but do not improve the Databricks forecast in a robust way. Customer stories help on comps but not on Databricks. The SEC groups pass as registered only because of funds reporting stakes in Databricks.</div>
+<div class="grid">
+<div class="card">
+<h3>Medium-term indicator: PyPI desktop installs</h3>
+<div class="chart dash-skeleton" data-draw="sig-line" data-signal="desktop" data-show="DBX,SNOW,BQ" data-source="sig_series" role="img" aria-label="Databricks, Snowflake and BigQuery shares of desktop downloads by quarter" style="min-height:220px"></div>
+<div class="legend"><span><i class="sw" data-sw="0"></i>Databricks</span><span><i class="sw" data-sw="1"></i>Snowflake</span><span><i class="sw" data-sw="2"></i>BigQuery</span></div>
+<p><b>Result.</b> On comps it cuts 4-quarter-ahead error to <span class="num" data-draw="sv" data-source="sig_evidence" data-field="comps_ratio" data-where="id=desktop" data-fmt="r2">—</span>× the baseline, better at <span class="num" data-draw="sv" data-source="sig_evidence" data-field="comps_better" data-where="id=desktop">—</span> comps. The Databricks check scores only <span class="num" data-draw="sv" data-source="sig_evidence" data-field="dbx_test_quarters" data-where="id=desktop" data-fmt="int">—</span> test point, so it informs step 5 scenarios, not the point forecast.</p>
+<p class="muted small">Windows and macOS downloads: individuals trying a product. Inflated by the Free Edition after June 2025.</p>
+</div>
+<div class="card">
+<h3>SEC filings: Databricks' share of companies naming a relationship</h3>
+<div class="chart dash-skeleton" data-draw="cx-groups" data-src="sec" data-field="active_share_pct" data-show="DBX,SNOW,MDB,DDOG" data-source="cx_groups" role="img" aria-label="Shares of public companies whose filings name a customer or partner relationship with each platform, trailing 12 months" style="min-height:220px"></div>
+<div class="legend"><span><i class="sw" data-sw="0"></i>Databricks</span><span><i class="sw" data-sw="1"></i>Snowflake</span><span><i class="sw" data-sw="3"></i>MongoDB</span><span><i class="sw" data-sw="4"></i>Datadog</span></div>
+<p class="muted small">Companies whose filings (annual, quarterly, current and registration reports) describe using or partnering with the platform over a trailing 12 months, by sentence-level keyword rules. A hand check found only 45% of "customer" sentences were real use, so customer and partner are combined. Includes funds and SPACs reporting a stake.</p>
+</div>
+<div class="card">
+<h3>HN job posts: Databricks' share of employers naming each platform</h3>
+<div class="chart dash-skeleton" data-draw="cx-groups" data-src="hn" data-field="active_share_pct" data-show="DBX,SNOW,BQ" data-source="cx_groups" role="img" aria-label="Shares of employers in Hacker News Who is hiring threads naming each platform, trailing 12 months" style="min-height:220px"></div>
+<div class="legend"><span><i class="sw" data-sw="0"></i>Databricks</span><span><i class="sw" data-sw="1"></i>Snowflake</span><span><i class="sw" data-sw="2"></i>BigQuery</span></div>
+<p class="muted small">The only company-group signal that tracks the peers' disclosed customer growth (correlation 0.32, positive at 4 of 5 comps). About 13 Databricks employers a year, so single quarters are noise.</p>
+</div>
+<div class="card">
+<h3>Customer stories: Databricks' share of newly published named customers</h3>
+<div class="chart dash-skeleton" data-draw="cx-groups" data-src="stories" data-field="new_share_pct" data-show="DBX,SNOW,MDB" data-source="cx_groups" role="img" aria-label="Shares of newly published customer stories over a trailing 12 months, Databricks, Snowflake and MongoDB" style="min-height:220px"></div>
+<div class="legend"><span><i class="sw" data-sw="0"></i>Databricks</span><span><i class="sw" data-sw="1"></i>Snowflake</span><span><i class="sw" data-sw="3"></i>MongoDB</span></div>
+<p class="muted small">Each vendor's case studies, dated by first capture in the Internet Archive. A story names a paying customer, but the count also reflects marketing output: Databricks roughly tripled production from 2024. Passes on comps, but worsens the Databricks forecast.</p>
+</div>
+<div class="card">
+<h3>Databricks' open roles: go-to-market leads</h3>
+<div class="chart dash-skeleton" data-draw="sig-roles" data-source="sig_roles" role="img" aria-label="Databricks open roles by function, split by region" style="min-height:150px"></div>
+<div class="legend"><span><i class="sw" data-sw="0"></i>US and Canada</span><span><i class="sw" data-sw="1"></i>EMEA</span><span><i class="sw" data-sw="2"></i>APAC</span><span><i class="sw" data-sw="3"></i>Latin America</span><span><i class="sw" data-sw="4"></i>Unspecified</span></div>
+<p class="muted small">Sales capacity for acquisition: go-to-market roles are <span class="num" data-draw="sv" data-source="cx_gtm" data-field="share_pct" data-where="id=go_to_market" data-fmt="pct0">—</span> of open roles. One snapshot of Databricks' public job board (Greenhouse), taken <span data-draw="sv" data-source="sig_roles" data-field="snapshot" data-where="id=go_to_market-USCA">—</span>, so it cannot be trended.</p>
+</div>
+</div>
+<div class="card" style="margin-top:var(--cds-gap-md)">
+<h3>PyPI desktop installs share against revenue growth four quarters later</h3>
+<div class="chart dash-skeleton" data-draw="cx-sigrev" data-family="pypi_desktop" data-source="cx_sigrev" role="img" aria-label="PyPI desktop installs share against revenue growth four quarters later: signal growth and revenue growth relative to peers, standardised, one panel per company" style="min-height:330px"></div>
+<div class="legend"><span><i class="sw" data-sw="0"></i>Signal growth</span><span><i class="sw" style="background:var(--color-fg)"></i>Revenue growth relative to peers (dashed; Databricks band: 80% interval)</span></div>
+<p class="muted small">The tested specification: YoY growth of the desktop share at quarter t against relative growth at t + 4; the revenue line is plotted at the target quarter. Both series are standardised within each company (mean 0, one standard deviation = 1) so their co-movement can be read on one axis; r is the correlation of the unstandardised values. A correlation is not the forecast test: the tests also control for last quarter's growth.</p>
+</div>
+<div class="card" style="margin-top:var(--cds-gap-md)">
+<h3>SEC relationship share against revenue growth two quarters later</h3>
+<div class="chart dash-skeleton" data-draw="cx-sigrev" data-family="cust_sec" data-source="cx_sigrev" role="img" aria-label="SEC relationship share against revenue growth two quarters later: signal growth and revenue growth relative to peers, standardised, one panel per company" style="min-height:330px"></div>
+<div class="legend"><span><i class="sw" data-sw="0"></i>Signal growth</span><span><i class="sw" style="background:var(--color-fg)"></i>Revenue growth relative to peers (dashed; Databricks band: 80% interval)</span></div>
+<p class="muted small">Active companies naming a relationship, share of peers, YoY, lead 2. Both series are standardised within each company (mean 0, one standard deviation = 1) so their co-movement can be read on one axis; r is the correlation of the unstandardised values. A correlation is not the forecast test: the tests also control for last quarter's growth.</p>
+</div>
+<div class="card" style="margin-top:var(--cds-gap-md)">
+<h3>HN employer share against revenue growth</h3>
+<div class="chart dash-skeleton" data-draw="cx-sigrev" data-family="cust_hn" data-source="cx_sigrev" role="img" aria-label="HN employer share against revenue growth: signal growth and revenue growth relative to peers, standardised, one panel per company" style="min-height:330px"></div>
+<div class="legend"><span><i class="sw" data-sw="0"></i>Signal growth</span><span><i class="sw" style="background:var(--color-fg)"></i>Revenue growth relative to peers (dashed; Databricks band: 80% interval)</span></div>
+<p class="muted small">Active employers naming the platform, share of peers, YoY, same quarter. Both series are standardised within each company (mean 0, one standard deviation = 1) so their co-movement can be read on one axis; r is the correlation of the unstandardised values. A correlation is not the forecast test: the tests also control for last quarter's growth.</p>
+</div>
+<div class="card" style="margin-top:var(--cds-gap-md)">
+<h3>Customer-story share against revenue growth</h3>
+<div class="chart dash-skeleton" data-draw="cx-sigrev" data-family="cust_stories" data-source="cx_sigrev" role="img" aria-label="Customer-story share against revenue growth: signal growth and revenue growth relative to peers, standardised, one panel per company" style="min-height:330px"></div>
+<div class="legend"><span><i class="sw" data-sw="0"></i>Signal growth</span><span><i class="sw" style="background:var(--color-fg)"></i>Revenue growth relative to peers (dashed; Databricks band: 80% interval)</span></div>
+<p class="muted small">Newly published named customers, share of peers, YoY, same quarter. Both series are standardised within each company (mean 0, one standard deviation = 1) so their co-movement can be read on one axis; r is the correlation of the unstandardised values. A correlation is not the forecast test: the tests also control for last quarter's growth.</p>
+</div>
+<p><b>Approach for the company groups.</b> We built groups from public records rather than accounts:</p>
+<ul>
+<li><b>SEC filings:</b> public companies whose filings name the platform.</li>
+<li><b>Hacker News:</b> employers in the monthly "Who is hiring" threads.</li>
+<li><b>Federal contracts:</b> agencies awarding contracts that name it.</li>
+<li><b>Customer stories:</b> named customers in each vendor's published case studies.</li>
+</ul>
+<p>Each company is active for a year after a record. It is new if it had no earlier record, retained if it was also active a year before, and lapsed if it dropped out. Each source was then tested in two steps:</p>
+<ol>
+<li>Does it track the peers' disclosed customer counts and retention?</li>
+<li>Does it improve the revenue forecast under the Step 3 protocols?</li>
+</ol>
+<div class="grid">
+<div class="card">
+<h3>Step 1: does each source track the peers' customer metrics?</h3>
+<div class="tw" style="max-height:none">
+<table data-source="cx_validate_4a" data-row-key="id">
+<thead><tr><th data-field="source">Source</th><th data-field="pair">Signal vs yardstick</th><th class="r" data-field="pooled_spearman">Rank correlation</th><th class="r" data-field="comps_positive">Comps positive</th><th class="r" data-field="points">Points</th><th data-field="result">Result</th></tr></thead>
+<tbody data-draw="cx-4a"></tbody>
+</table>
+</div>
+<p class="muted small">Annual, non-overlapping fiscal years. A pass needs a pooled rank correlation of at least 0.3 and a positive one at 3 or more comps. Only Snowflake reports exact retention.</p>
+</div>
+<div class="card">
+<h3>Step 2: does it improve the revenue forecast?</h3>
+<div class="tw" style="max-height:none">
+<table data-source="cx_validate_4b" data-row-key="id">
+<thead><tr><th data-field="source">Source</th><th data-field="signal">Signal</th><th data-field="best_spec">Best spec</th><th class="r" data-field="best_ratio">Comps ratio</th><th class="r" data-field="best_comps_better">Comps better</th><th class="r" data-field="dbx_draws_improved_pct">Databricks draws improved</th><th class="r" data-field="horizon_ratio">4 quarters ahead</th><th data-field="result">Result</th></tr></thead>
+<tbody data-draw="cx-4b"></tbody>
+</table>
+</div>
+<p class="muted small"><b>Why the SEC pass is not used.</b> Without sentences that match only the word "invest" (funds, SPACs and holding companies reporting stakes), no SEC specification passes. The best ratio is <span class="num" data-draw="sv" data-source="cx_diag" data-field="best_ratio" data-where="id=sec-no-invest" data-fmt="r3">—</span> against a 0.98 bar. Those stakes track Databricks' fundraising, not its customers.</p>
+</div>
+</div>
+
+<h2 id="sig-core">3f · Contraction watch: customers optimising spend</h2>
+<div class="callout ok"><b>Conclusion:</b> consumption businesses slow down through existing customers optimising spend, not through cancellations. Snowflake's 2023 slowdown came almost entirely through retention, from 178% to 131%. Databricks has not disclosed a retention figure other than "above 140%" since FY24, so the peers' trend and the tracked exhibits below are the watch items.</div>
+<div class="card">
+<h3>Net revenue retention, as each company states it</h3>
+<div class="chart dash-skeleton" data-draw="cx-nrr" data-source="cx_decomp" role="img" aria-label="Net revenue retention over time for Databricks and the comps; filled markers are exact or approximate values, open markers are floors or ceilings" style="min-height:260px"></div>
+<p class="muted small">Filled markers: exact or "approximately". Open markers: floors ("over 130%") or ceilings ("slightly below 120%"). Solid line: Snowflake, the only comp with exact values throughout.</p>
+</div>
+<p><b>Early-warning rule.</b> Fixed before any status was computed, on Databricks' share in the latest complete quarter:</p>
+<ul>
+<li><b>Warning:</b> the share falls below its low of the previous four quarters.</li>
+<li><b>Watch:</b> otherwise, the share is below the previous quarter or the year-ago quarter.</li>
+<li><b>On track:</b> neither.</li>
+</ul>
+<div class="card">
+<h3>Early-warning status, latest complete quarter</h3>
+<div class="tw" style="max-height:none">
+<table data-source="sig_watch" data-row-key="signal">
+<thead><tr><th>Exhibit</th><th data-field="fiscal_quarter">Quarter</th><th class="r" data-field="share_pct">Databricks' share</th><th class="r" data-field="prev_quarter_pct">Previous quarter</th><th class="r" data-field="year_ago_pct">Year ago</th><th class="r" data-field="low_prev4_pct">Low of previous 4</th><th data-field="status">Status</th></tr></thead>
+<tbody data-draw="sig-watch"></tbody>
+</table>
+</div>
+<p class="muted small">The rule is descriptive and untested as a predictor. Quarter-to-quarter noise is large (the Hacker News share has moved by 5 points or more in a quarter), so a single "watch" is not a signal on its own. The PyPI-based statuses (desktop installs, dbt adapters) for Q3 FY27 are affected by the automated-source break of late August 2026, which removed more of Databricks' downloads than its peers' (3d, Linux chart).</p>
+</div>
+<div class="grid" style="margin-top:var(--cds-gap-md)">
+<div class="card">
+<h3>GitHub: Databricks' share of new repositories</h3>
+<div class="chart dash-skeleton" data-draw="sig-line" data-signal="github" data-show="DBX,SNOW,BQ" data-source="sig_series" role="img" aria-label="Shares of new public GitHub repositories mentioning each platform" style="min-height:200px"></div>
+<div class="legend"><span><i class="sw" data-sw="0"></i>Databricks</span><span><i class="sw" data-sw="1"></i>Snowflake</span><span><i class="sw" data-sw="2"></i>BigQuery</span></div>
+<p class="muted small">Every platform's raw count jumped in 2025–26, most likely AI-generated repositories; the share cancels the common part.</p>
+</div>
+<div class="card">
+<h3>Hacker News: Databricks' share of mentions</h3>
+<div class="chart dash-skeleton" data-draw="sig-line" data-signal="hn" data-show="DBX,SNOW" data-source="sig_series" role="img" aria-label="Shares of Hacker News mentions for Databricks and Snowflake" style="min-height:200px"></div>
+<div class="legend"><span><i class="sw" data-sw="0"></i>Databricks</span><span><i class="sw" data-sw="1"></i>Snowflake</span></div>
+<p class="muted small">Mindshare among developers. Moves with relative revenue at all five comps in the same quarter, but does not improve the Databricks forecast.</p>
+</div>
+</div>
+<details>
+<summary>GitHub and Hacker News against revenue growth</summary>
+<div class="card" style="margin-top:var(--cds-gap-md)">
+<h3>GitHub new-repository share against revenue growth a quarter later</h3>
+<div class="chart dash-skeleton" data-draw="cx-sigrev" data-family="github_repos" data-source="cx_sigrev" role="img" aria-label="GitHub new-repository share against revenue growth a quarter later: signal growth and revenue growth relative to peers, standardised, one panel per company" style="min-height:330px"></div>
+<div class="legend"><span><i class="sw" data-sw="0"></i>Signal growth</span><span><i class="sw" style="background:var(--color-fg)"></i>Revenue growth relative to peers (dashed; Databricks band: 80% interval)</span></div>
+<p class="muted small">Share of peers, YoY, lead 1. Both series are standardised within each company (mean 0, one standard deviation = 1) so their co-movement can be read on one axis; r is the correlation of the unstandardised values. A correlation is not the forecast test: the tests also control for last quarter's growth.</p>
+</div>
+<div class="card" style="margin-top:var(--cds-gap-md)">
+<h3>Hacker News mention share against revenue growth two quarters later</h3>
+<div class="chart dash-skeleton" data-draw="cx-sigrev" data-family="hn_mentions" data-source="cx_sigrev" role="img" aria-label="Hacker News mention share against revenue growth two quarters later: signal growth and revenue growth relative to peers, standardised, one panel per company" style="min-height:330px"></div>
+<div class="legend"><span><i class="sw" data-sw="0"></i>Signal growth</span><span><i class="sw" style="background:var(--color-fg)"></i>Revenue growth relative to peers (dashed; Databricks band: 80% interval)</span></div>
+<p class="muted small">Share of peers, YoY, lead 2. Both series are standardised within each company (mean 0, one standard deviation = 1) so their co-movement can be read on one axis; r is the correlation of the unstandardised values. A correlation is not the forecast test: the tests also control for last quarter's growth.</p>
+</div>
+</details>
+
+<h2 id="sig-score">3g · Scorecard: every signal, every test</h2>
+<div class="callout ok"><b>Conclusion:</b> of <span class="num" data-draw="sv" data-source="sig_tests_total" data-fmt="int">—</span> tests used to choose, two specifications pass every one-quarter rule robustly and one passes the 4-quarter test. A handful of passes near the bar is about what chance could produce, and the sign check below shows all three pass through relationships with the opposite sign to their causal story. No signal drives the forecast.</div>
+<div class="card">
+<div class="tw">
+<table data-source="sig_scorecard" data-row-key="id">
+<thead><tr><th data-field="signal">Signal</th><th data-field="tier">Tier</th><th class="r" data-field="orig_draws_improved_pct">Original: Databricks draws improved</th><th class="r" data-field="ext_ratio_qoq">Extended: comps ratio, QoQ</th><th class="r" data-field="ext_ratio_yoy">Extended: comps ratio, YoY</th><th class="r" data-field="ext_dbx_draws_improved_pct">Extended: Databricks draws improved</th><th class="r" data-field="hz_ratio">4 quarters ahead: comps ratio</th><th data-field="result">Result</th><th data-field="caveat">Caveat</th></tr></thead>
+<tbody data-draw="sig-score"></tbody>
+</table>
+</div>
+<p class="muted small">Developer and attention signals from Step 3. The customer-group signals are scored in section 3e. Ratios are the best relative specification per family with at least 3 comps (error with the signal ÷ without; 0.98 or lower passes).</p>
+</div>
+<div class="card" style="margin-top:var(--cds-gap-md)">
+<h3>How many tests were run</h3>
+<div class="tw" style="max-height:none">
+<table data-source="sig_tests" data-row-key="stage">
+<thead><tr><th data-field="stage">Stage</th><th class="r" data-field="tests">Tests</th><th class="r" data-field="passes">Passes</th><th data-field="used_to_choose">Used to choose?</th></tr></thead>
+<tbody data-draw="sig-tests"></tbody>
+</table>
+</div>
+<p class="muted small">Original stage 1 only checks the direction of each relationship; its passes are candidates, not selections.</p>
+</div>
+<div class="card" style="margin-top:var(--cds-gap-md)">
+<h3>Sign check: does each signal enter the model the way its causal story says?</h3>
+<div class="tw" style="max-height:none">
+<table data-source="cx_signcheck" data-row-key="id">
+<thead><tr><th data-field="signal">Signal</th><th data-field="target">Specification</th><th class="r" data-field="comps_coef_sign">Coefficient on comps</th><th class="r" data-field="dbx_expected_sign_pct">Databricks draws with expected sign</th><th data-field="verdict">Result</th></tr></thead>
+<tbody data-draw="cx-signcheck"></tbody>
+</table>
+</div>
+<p class="muted small"><b>Approach.</b> The tested model (company intercept + last quarter's relative growth + the signal), fitted on all data: pooled across comps, and on each of Databricks' 4,000 draws. Every signal's expected sign is positive. This is a diagnostic added after the tests, not a registered rule. <b>Result.</b> The three signals that passed (npm, PyPI client, desktop installs) all pass through a negative coefficient on Databricks, and PyPI and desktop also on comps. The signals with the expected sign throughout (SEC relationships, customer stories, GitHub) do not pass the forecast tests robustly. <b>Implication.</b> No free signal has shown that more activity means faster growth beyond momentum; the three are left out of the Step 5 forecast and kept as monitors (decided 2026-12-06).</p>
+</div>
+
+<h2 id="sig-left">3h · Archive: tried, not used, and why</h2>
+<div class="callout"><b>Conclusion:</b> these were built and tested, and set aside for the reason given. They are kept so that the record of what was tried is complete.</div>
+<div class="card">
+<div class="tw">
+<table data-source="cx_archive" data-row-key="id">
+<thead><tr><th data-field="item">Item</th><th data-field="driver">Driver</th><th data-field="step">Step</th><th data-field="why">Why it was set aside</th></tr></thead>
+<tbody data-draw="cx-archive"></tbody>
+</table>
+</div>
+</div>
+<details>
+<summary>Archived charts</summary>
+<div class="grid">
+<div class="card">
+<h3>SEC filing mentions (all mentions), share of companies</h3>
+<div class="chart dash-skeleton" data-draw="sig-line" data-signal="sec" data-show="DBX,SNOW,MDB,DDOG" data-source="sig_series" role="img" aria-label="Shares of companies mentioning Databricks, Snowflake, MongoDB and Datadog in SEC filings" style="min-height:200px"></div>
+<p class="muted small">Replaced by the relationship groups in 3e. Every mention counts here, including competitor lists and risk factors.</p>
+</div>
+<div class="card">
+<h3>Federal contract awards naming Databricks</h3>
+<div class="chart dash-skeleton" data-draw="sig-fed" data-source="sig_fed" role="img" aria-label="Federal prime contract awards naming Databricks by quarter" style="min-height:200px"></div>
+<p class="muted small">Lumpy: a single award can dominate a year. The agency groups that replaced it pass no test either.</p>
+</div>
+<div class="card">
+<h3>Hacker News job posts: share of all posts</h3>
+<div class="chart dash-skeleton" data-draw="sig-line" data-signal="hnjobs" data-show="DBX,SNOW" data-source="sig_series" role="img" aria-label="Shares of Hacker News job posts naming Databricks and Snowflake products" style="min-height:200px"></div>
+<p class="muted small">Replaced by the employer groups in 3e, which count each employer once.</p>
+</div>
+<div class="card">
+<h3>Google Trends and Wikipedia</h3>
+<div class="chart dash-skeleton" data-draw="sig-line" data-signal="trends" data-show="DBX,SNOW" data-source="sig_series" role="img" aria-label="Shares of Google Trends search interest for Databricks and Snowflake" style="min-height:160px" data-h="160"></div>
+<div class="chart dash-skeleton" data-draw="sig-line" data-signal="wiki" data-show="DBX" data-source="sig_series" role="img" aria-label="Databricks Wikipedia views relative to the median company article" style="min-height:140px" data-h="140"></div>
+<p class="muted small">Above: Google Trends share of seven company topics; every topic falls after Aug 2026. Below: Databricks article views ÷ the median company article.</p>
+</div>
+</div>
+<div class="grid3">
+<div class="card"><h3>PyPI downloads, all packages</h3><div class="chart dash-skeleton" data-draw="sig-plat" data-key="pypi_downloads" data-source="sig_platform" role="img" aria-label="Total PyPI downloads by year" style="min-height:180px"></div><p class="muted small">*2026 runs to November. Totals measure the platform, not any vendor.</p></div>
+<div class="card"><h3>Stack Overflow questions, all tags</h3><div class="chart dash-skeleton" data-draw="sig-plat" data-key="so_questions" data-source="sig_platform" role="img" aria-label="Stack Overflow questions by year" style="min-height:180px"></div><p class="muted small">Collapsed from 2023, very likely as developers moved to AI assistants.</p></div>
+<div class="card"><h3>English Wikipedia views per month</h3><div class="chart dash-skeleton" data-draw="sig-plat" data-key="wiki_monthly_views" data-source="sig_platform" role="img" aria-label="Average monthly English Wikipedia views by year" style="min-height:180px"></div><p class="muted small">Average of the year's months.</p></div>
+</div>
+</details>
+<details>
+<summary>Sources left out, and why</summary>
+<div class="card">
+<p class="small muted">"Paid only" ✓ means no free source with history exists; ✗ means a free source exists but failed for the reason given.</p>
+<div class="tw">
+<table data-source="sig_leftout" data-row-key="idea">
+<thead><tr><th data-field="idea">Idea</th><th data-field="tells">What it could tell us</th><th data-field="paid_only">Paid only</th><th data-field="reason">Reason besides cost</th></tr></thead>
+<tbody data-draw="sig-left"></tbody>
+</table>
+</div>
+<h3 style="margin-top:var(--cds-gap-md)">If we could buy data: what to buy first, and the question it settles</h3>
+<div class="tw" style="max-height:none">
+<table data-source="cx_paid" data-row-key="id">
+<thead><tr><th class="r" data-field="priority">Priority</th><th data-field="dataset">Dataset</th><th data-field="question">Question it settles</th><th data-field="why">Why it ranks here</th></tr></thead>
+<tbody data-draw="cx-paid"></tbody>
+</table>
+</div>
+<p class="small">Also considered and not done: revenue by individual customer (not public); Free Edition or trial sign-ups (not disclosed); G2, TrustRadius and Gartner Peer Insights reviews (scraping breaks their terms); company job boards scanned across employers (current only, no history); cloud marketplace listings (few reviews, private offers invisible).</p>
+</div>
+</details>
+<details>
+<summary>How the signals were selected, and where to read more</summary>
+<div class="card">
+<ul>
+<li><b>Rules first.</b> The candidate list, selection rules, extended protocol, 4-quarter test, customer-group plan and early-warning rule were each committed to the repository before the data they govern was compared.</li>
+<li><b>Choose on comps, confirm on Databricks.</b> Comps have exact revenue and disclosed customer metrics. Databricks has about 20 estimated quarters, used in every one of its 4,000 rebuilt-revenue draws.</li>
+<li><b>Out of sample only.</b> Every score comes from rolling forecasts in which each fit uses only data available at the forecast date.</li>
+<li><b>Notes.</b> research/step3_candidates.md and step3b_customer_plan.md (rules), step3_cleaning.md (data issues), step3_screening.md and step3b_results.md (results), step4_dashboard.md (tiers and the early-warning rule), and DECISIONS.md.</li>
+</ul>
+</div>
+</details>
+</section>

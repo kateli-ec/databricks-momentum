@@ -1,0 +1,49 @@
+id,sample,h,vs,loss,subsample,n,cases,mean_d,stat,p,p_share_draws_lt05
+comps-h1-M1-abs-HAC,comps,1,M1,abs,all dates (HAC),17,80.0000,0.2445,0.6678,0.5138,
+comps-h1-M1-sq-HAC,comps,1,M1,sq,all dates (HAC),17,80.0000,3.3258,0.8984,0.3823,
+comps-h1-B2-abs-HAC,comps,1,B2,abs,all dates (HAC),17,80.0000,-0.4954,-0.9583,0.3521,
+comps-h1-B2-sq-HAC,comps,1,B2,sq,all dates (HAC),17,80.0000,-3.9014,-0.7480,0.4653,
+comps-h1-B3-abs-HAC,comps,1,B3,abs,all dates (HAC),17,80.0000,-0.6430,-1.2645,0.2242,
+comps-h1-B3-sq-HAC,comps,1,B3,sq,all dates (HAC),17,80.0000,-6.1080,-1.1660,0.2607,
+comps-h2-M1-abs-HAC,comps,2,M1,abs,all dates (HAC),16,75.0000,0.5138,0.5268,0.6060,
+comps-h2-M1-abs-even,comps,2,M1,abs,non-overlapping even,8,,0.8040,0.7219,0.4937,
+comps-h2-M1-abs-odd,comps,2,M1,abs,non-overlapping odd,8,,0.2235,0.2342,0.8216,
+comps-h2-M1-sq-HAC,comps,2,M1,sq,all dates (HAC),16,75.0000,16.6027,1.0675,0.3026,
+comps-h2-M1-sq-even,comps,2,M1,sq,non-overlapping even,8,,21.3838,1.0735,0.3187,
+comps-h2-M1-sq-odd,comps,2,M1,sq,non-overlapping odd,8,,11.8215,0.8760,0.4101,
+comps-h2-B2-abs-HAC,comps,2,B2,abs,all dates (HAC),16,75.0000,-1.0371,-0.8931,0.3859,
+comps-h2-B2-abs-even,comps,2,B2,abs,non-overlapping even,8,,0.1036,0.0804,0.9382,
+comps-h2-B2-abs-odd,comps,2,B2,abs,non-overlapping odd,8,,-2.1779,-1.6602,0.1408,
+comps-h2-B2-sq-HAC,comps,2,B2,sq,all dates (HAC),16,75.0000,-7.8389,-0.4189,0.6813,
+comps-h2-B2-sq-even,comps,2,B2,sq,non-overlapping even,8,,9.5690,0.4455,0.6694,
+comps-h2-B2-sq-odd,comps,2,B2,sq,non-overlapping odd,8,,-25.2468,-1.2270,0.2595,
+comps-h2-B3-abs-HAC,comps,2,B3,abs,all dates (HAC),16,75.0000,-1.5131,-1.5063,0.1528,
+comps-h2-B3-abs-even,comps,2,B3,abs,non-overlapping even,8,,-0.3682,-0.3072,0.7676,
+comps-h2-B3-abs-odd,comps,2,B3,abs,non-overlapping odd,8,,-2.6581,-2.3759,0.0492,
+comps-h2-B3-sq-HAC,comps,2,B3,sq,all dates (HAC),16,75.0000,-16.3619,-1.0323,0.3183,
+comps-h2-B3-sq-even,comps,2,B3,sq,non-overlapping even,8,,-0.9054,-0.0461,0.9645,
+comps-h2-B3-sq-odd,comps,2,B3,sq,non-overlapping odd,8,,-31.8184,-1.8209,0.1114,
+databricks-h1-M1-abs-HAC,databricks,1,M1,abs,all origins (HAC),21,21.0000,-2.0221,-2.0398,0.0548,0.5182
+databricks-h1-M1-sq-HAC,databricks,1,M1,sq,all origins (HAC),21,21.0000,-26.5802,-2.1204,0.0467,0.6028
+databricks-h1-B2-abs-HAC,databricks,1,B2,abs,all origins (HAC),21,21.0000,0.1233,0.1240,0.9025,0.0105
+databricks-h1-B2-sq-HAC,databricks,1,B2,sq,all origins (HAC),21,21.0000,0.9140,0.1060,0.9166,0.0040
+databricks-h1-B3-abs-HAC,databricks,1,B3,abs,all origins (HAC),21,21.0000,-0.1273,-0.1461,0.8853,0.0243
+databricks-h1-B3-sq-HAC,databricks,1,B3,sq,all origins (HAC),21,21.0000,-1.6043,-0.2081,0.8372,0.0208
+databricks-h2-M1-abs-HAC,databricks,2,M1,abs,all origins (HAC),20,20.0000,-4.0534,-2.2402,0.0372,0.7385
+databricks-h2-M1-abs-even,databricks,2,M1,abs,non-overlapping even,10,,-4.0072,-2.4525,0.0366,0.4577
+databricks-h2-M1-abs-odd,databricks,2,M1,abs,non-overlapping odd,10,,-4.1457,-1.5557,0.1542,0.2532
+databricks-h2-M1-sq-HAC,databricks,2,M1,sq,all origins (HAC),20,20.0000,-72.0481,-2.8911,0.0094,0.7630
+databricks-h2-M1-sq-even,databricks,2,M1,sq,non-overlapping even,10,,-63.9490,-4.1825,0.0024,0.4708
+databricks-h2-M1-sq-odd,databricks,2,M1,sq,non-overlapping odd,10,,-80.5600,-1.8866,0.0918,0.2215
+databricks-h2-B2-abs-HAC,databricks,2,B2,abs,all origins (HAC),20,20.0000,-1.0368,-0.7573,0.4582,0.0467
+databricks-h2-B2-abs-even,databricks,2,B2,abs,non-overlapping even,10,,-1.0431,-0.4952,0.6323,0.0278
+databricks-h2-B2-abs-odd,databricks,2,B2,abs,non-overlapping odd,10,,-0.9464,-0.6875,0.5091,0.0105
+databricks-h2-B2-sq-HAC,databricks,2,B2,sq,all origins (HAC),20,20.0000,-18.9144,-1.6031,0.1254,0.0432
+databricks-h2-B2-sq-even,databricks,2,B2,sq,non-overlapping even,10,,-17.0646,-1.5309,0.1602,0.0165
+databricks-h2-B2-sq-odd,databricks,2,B2,sq,non-overlapping odd,10,,-18.3071,-0.4961,0.6317,0.0080
+databricks-h2-B3-abs-HAC,databricks,2,B3,abs,all origins (HAC),20,20.0000,-1.2561,-1.0171,0.3219,0.0902
+databricks-h2-B3-abs-even,databricks,2,B3,abs,non-overlapping even,10,,-1.4802,-1.1840,0.2668,0.0750
+databricks-h2-B3-abs-odd,databricks,2,B3,abs,non-overlapping odd,10,,-1.0013,-0.3659,0.7229,0.0245
+databricks-h2-B3-sq-HAC,databricks,2,B3,sq,all origins (HAC),20,20.0000,-22.8928,-1.1325,0.2715,0.0803
+databricks-h2-B3-sq-even,databricks,2,B3,sq,non-overlapping even,10,,-23.3605,-0.9350,0.3742,0.0530
+databricks-h2-B3-sq-odd,databricks,2,B3,sq,non-overlapping odd,10,,-20.6010,-0.7854,0.4524,0.0192

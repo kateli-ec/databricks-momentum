@@ -1,0 +1,12 @@
+family,variant,lead,target,history_quarters,overlap_quarters,first,last,n_test,mae_base_pp,mae_signal_pp,share_draws_improved,passes_history,passes_fit,redundant_with
+github_repos,share_peers,1,relative YoY,42,21,Q2 FY22,Q2 FY27,13,5.06388681941564,5.430665667702779,0.08575,True,False,
+hn_hiring,per_total,2,own YoY,43,21,Q2 FY22,Q2 FY27,13,3.7672063773958513,4.627418579799701,0.0925,True,False,
+hn_hiring,share_peers,2,relative YoY,43,21,Q2 FY22,Q2 FY27,13,5.06388681941564,5.316962117006399,0.2265,True,False,
+hn_mentions,share_peers,2,relative YoY,43,21,Q2 FY22,Q2 FY27,13,5.06388681941564,4.943560666369802,0.5325,True,False,
+npm,share_peers,2,relative YoY,12,10,Q1 FY25,Q2 FY27,2,5.8293536528396945,6.564703826138056,0.18725,True,False,
+pypi_client,share_total_all,0,own YoY,16,16,Q3 FY23,Q2 FY27,8,4.683074328477357,4.288108605832686,0.7605,True,True,pypi_client (r=0.96)
+pypi_client,share_peers_pip,0,relative YoY,16,16,Q3 FY23,Q2 FY27,8,4.204791178850376,3.7412583568060933,0.71875,True,True,pypi_client (r=0.96)
+pypi_desktop,share_basket,0,own YoY,16,16,Q3 FY23,Q2 FY27,8,4.683074328477357,4.760859670821443,0.461,True,False,
+pypi_desktop,share_peers,0,relative YoY,16,16,Q3 FY23,Q2 FY27,8,4.204791178850376,4.999286935779359,0.08275,True,False,
+sec_mentions,share_peers,0,relative YoY,34,21,Q2 FY22,Q2 FY27,13,5.06388681941564,5.486618763562999,0.16875,True,False,
+wikipedia,share_peers,0,relative YoY,40,21,Q2 FY22,Q2 FY27,13,5.06388681941564,5.228360883834397,0.20175,True,False,

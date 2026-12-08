@@ -1,0 +1,58 @@
+source_url: https://www.databricks.com/company/newsroom/press-releases/databricks-growth-draws-400-million-series-f-investment-and-6-2-billion-valuation
+fetched_url: https://www.databricks.com/company/newsroom/press-releases/databricks-growth-draws-400-million-series-f-investment-and-6-2-billion-valuation
+retrieved_at: 2026-12-05T20:23:44Z
+
+Databricks’ Growth Draws $400 Million Series F Investment and $6.2 Billion Valuation
+Skip to main content
+Databricks’ Growth Draws $400 Million Series F Investment and $6.2 Billion Valuation
+October 22, 2019
+SAN FRANCISCO – October 22, 2019
+–
+Databricks
+, the leader in unified data analytics, today announced a $400 million investment to continue powering its market-leading growth and rapid customer adoption. This Series F round, led by Andreessen Horowitz's Late Stage Venture Fund, is intended to accelerate innovation and scale across the globe, and values Databricks at $6.2 billion. Andreessen Horowitz is joined by major new investors including funds and accounts managed by BlackRock, Inc., funds and accounts advised by T. Rowe Price Associates, Inc., and Tiger Global Management. The company has grown annual recurring revenue (ARR) well over 2.5x over the past year and has gone from almost no revenue to a $200 million revenue run rate in less than four years.
+“Data teams at thousands of organizations globally are now leveraging our Unified Data Analytics Platform to solve their toughest problems,” said Ali Ghodsi, co-founder and CEO at Databricks. “Our bets on massive data processing, machine learning, open source and the shift to the cloud are all playing out in the market and resulting in enormous and rapidly growing global customer demand. As a result, Databricks is among the fastest growing enterprise software cloud companies on record.”
+The new investment will allow the company to scale R&D and continue its rapid global expansion. Specifically, Databricks will:
+Invest 100 million Euros in its recently announced European Development Center in Amsterdam over the next three years; this engineering hub has already grown 3x over the past two years.
+Build dedicated engineering teams to advance the popular open source technologies it invented recently for data management and machine learning: Delta Lake, MLflow, and Koalas.
+Fuel its rapid and accelerating global growth, which includes expansion in Europe, Middle East and Africa; Asia Pacific; and Latin America.
+“Databricks' net revenue retention is astounding,” said David George, general partner at Andreessen Horowitz. “Why? Because customers love the product. Beyond that, they've followed up their breakthrough Spark technology with an amazing series of open source innovations including Delta Lake, MLflow, and Koalas.”
+Investors that participated in this funding round included Alkeon Capital Management, Andreessen Horowitz, funds and accounts managed by BlackRock Inc., Coatue Management, Dragoneer Investment Group, Geodesic, Green Bay Ventures, Microsoft Corporation, New Enterprise Associates (NEA), funds and accounts advised by T. Rowe Price Associates, Inc. and Tiger Global Management.
+About Databricks
+Databricks helps data teams solve the world’s toughest problems. As the leader in Unified Data Analytics, Databricks helps organizations make all their data ready for analytics, empower data-driven decisions across the organization, and rapidly adopt machine learning to outpace the competition. The company’s global customer base has thousands of organizations including Comcast, Shell, Expedia, and Regeneron. Databricks is venture-backed and founded by the original creators of popular open source projects, including Apache Spark, Delta Lake and MLflow. To learn more, follow Databricks on
+Twitter
+,
+LinkedIn
+and
+Facebook
+.
+Apache, Apache Spark and Spark are trademarks of the
+Apache Software Foundation
+.
+Copyright © 2019 Delta Lake, a Series of LF Projects, LLC. For web site terms of use, trademark policy and other project policies please see
+https://lfprojects.org
+.
+Media Contact
+:
+Amanda King
+Matter Communications
+M: 469-585-9387
+Databricks@matternow.com
+Contact our press team
+Press inquiries:
+press@databricks.com
+Press Kit
+Explore our press kit for company news, info, logos, photos and more.
+Share this article
+Latest Press Releases
+November 17, 2026
+Databricks Grows Canadian Business More Than 125%, Commits to Training More Than 50,000 People in Data and AI
+Read now
+November 11, 2026
+Databricks Launches New Always-on Genie: Autonomous AI for Complex Enterprise Work
+Read now
+November 11, 2026
+Databricks to Invest ~$3 Billion Across Europe and the Middle East to Accelerate Enterprise AI Adoption
+Read now
+Ready to become a data + AI company?
+Try Databricks for free
+Talk to an expert

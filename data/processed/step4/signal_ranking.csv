@@ -1,0 +1,17 @@
+rank,id,signal,dbx_1q_share_improved_pct,comps_panel_best_ratio,comps_4q_ratio,registered_pass,passes_where,sign_check,tier,tier_label
+1,cust_sec,SEC filings: companies naming a relationship,76.425,0.948,1.031,True,comps panel + Databricks confirmation,Expected sign on comps and Databricks,1,Predictive
+2,npm,npm SQL client share,82.275,0.974,,True,comps panel + Databricks confirmation,Expected sign on comps; opposite on Databricks,2,Passes a test with the wrong sign (treated as chance)
+3,pypi_client,PyPI client-library share,71.875,0.890,1.075,True,one-quarter Databricks test,Opposite sign on comps,2,Passes a test with the wrong sign (treated as chance)
+4,pypi_desktop,PyPI desktop installs share,8.275,0.980,0.858,True,four-quarter comps test,Opposite sign on comps,2,Passes a test with the wrong sign (treated as chance)
+5,cust_stories,Customer stories published,13.425,0.958,1.044,False,,Expected sign on comps and Databricks,3,"Tracks the story, not predictive"
+6,github_repos,GitHub new repositories share,8.575,0.991,1.448,False,,Expected sign on comps and Databricks,3,"Tracks the story, not predictive"
+7,hn_mentions,Hacker News mentions share,53.250,0.999,0.988,False,,Opposite sign on comps,4,Not predictive
+8,hn_hiring,Hacker News job posts share,22.650,0.993,1.029,False,,not checked,4,Not predictive
+9,wikipedia,Wikipedia page views share,20.175,0.976,1.105,False,,not checked,4,Not predictive
+10,sec_mentions,SEC filing mentions share,16.875,0.985,1.084,False,,not checked,4,Not predictive
+11,trends,Google Trends share,,0.986,1.004,False,,not checked,4,Not predictive
+12,pypi_basket,PyPI package baskets share,,0.991,1.166,False,,not checked,4,Not predictive
+13,composite,Equal-weight composite of signals,,1.015,1.095,False,,not checked,4,Not predictive
+14,cust_hn,HN job posts: active employers,,0.998,0.999,False,,Opposite sign on comps,4,Not predictive
+15,cust_fed,Federal agencies with awards,,0.990,1.042,False,,not checked,4,Not predictive
+16,tranco,Website traffic rank (Tranco),,1.001,,False,,not checked,4,Not predictive

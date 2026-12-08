@@ -1,0 +1,22 @@
+threshold,company,quarter,run_rate_m,yoy_pct,basis
+$1B,SNOW,2021-07-31,1089,104.4,SEC EDGAR quarterly revenue x4
+$2B,SNOW,2022-10-31,2228,66.6,SEC EDGAR quarterly revenue x4
+$3B,SNOW,2024-01-31,3099,31.5,SEC EDGAR quarterly revenue x4
+$4B,SNOW,2025-04-30,4168,25.7,SEC EDGAR quarterly revenue x4
+$5B,SNOW,2026-01-31,5136,30.1,SEC EDGAR quarterly revenue x4
+$6B,SNOW,2026-07-31,6187,35.1,SEC EDGAR quarterly revenue x4
+$1B,DDOG,2021-09-30,1082,74.9,SEC EDGAR quarterly revenue x4
+$2B,DDOG,2023-06-30,2038,25.4,SEC EDGAR quarterly revenue x4
+$3B,DDOG,2025-03-31,3046,24.6,SEC EDGAR quarterly revenue x4
+$4B,DDOG,2026-03-31,4026,32.2,SEC EDGAR quarterly revenue x4
+$1B,MDB,2022-01-31,1066,55.8,SEC EDGAR quarterly revenue x4
+$2B,MDB,2024-10-31,2118,22.3,SEC EDGAR quarterly revenue x4
+$3B,MDB,2026-07-31,3087,30.5,SEC EDGAR quarterly revenue x4
+$1B,ESTC,2022-07-31,1000,29.5,SEC EDGAR quarterly revenue x4
+$1B,Databricks,2022-07-31,1052,74.6,Rebuilt run-rate (median of the reconstruction)
+$2B,Databricks,2024-01-31,2030,58.2,Rebuilt run-rate (median of the reconstruction)
+$3B,Databricks,2025-01-31,3258,60.4,Rebuilt run-rate (median of the reconstruction)
+$4B,Databricks,2025-07-31,4051,54.1,Rebuilt run-rate (median of the reconstruction)
+$5B,Databricks,2026-01-31,5473,67.9,Rebuilt run-rate (median of the reconstruction)
+$6B,Databricks,2026-04-30,6406,76.1,Rebuilt run-rate (median of the reconstruction)
+$7B,Databricks,2026-07-31,7405,82.7,Rebuilt run-rate (median of the reconstruction)

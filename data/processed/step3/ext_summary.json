@@ -1,0 +1,8 @@
+{
+  "panel_tests": 208,
+  "panel_passes": 2,
+  "frozen_choices": 2,
+  "passing_all": [
+    "npm/share_peers/lead0/qoq (relative)"
+  ]
+}

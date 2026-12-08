@@ -1,0 +1,13 @@
+id,fiscal_quarter,quarter_end,status,scenario,model,percentile,description,run_rate,yoy_pct,net_new,net_new_basis
+Q3 FY27-Bear,Q3 FY27,2026-10-31,nowcast,Bear,C2,10,10th percentile of the calibrated range: the base case with a bad miss,7840.41609312804,63.7359964010536,429.603282683773,vs Jul 31 2026
+Q3 FY27-Base,Q3 FY27,2026-10-31,nowcast,Base,C2,50,Median of six simple models (C2): growth cools slightly,8437.99012299237,76.17366395583002,1038.1202920193564,vs Jul 31 2026
+Q3 FY27-Bull,Q3 FY27,2026-10-31,nowcast,Bull,C2,90,90th percentile of the calibrated range,8932.40144906441,86.66569274284043,1466.627974365148,vs Jul 31 2026
+Q3 FY27-Lead fades like peers,Q3 FY27,2026-10-31,nowcast,Lead fades like peers,M1,50,"Registered model (momentum + peers), median",8393.45533282508,75.3161968326757,988.964243228128,vs Jul 31 2026
+Q4 FY27-Bear,Q4 FY27,2027-01-31,forecast,Bear,C2,10,10th percentile of the calibrated range: the base case with a bad miss,8277.319988128658,51.2226888342545,296.7439835642799,vs Oct 31 2026
+Q4 FY27-Base,Q4 FY27,2027-01-31,forecast,Base,C2,50,Median of six simple models (C2): growth cools slightly,9498.488549764596,73.42009389502181,1001.8576775034917,vs Oct 31 2026
+Q4 FY27-Bull,Q4 FY27,2027-01-31,forecast,Bull,C2,90,90th percentile of the calibrated range,10254.480444216182,87.21011038748638,1542.8082870814783,vs Oct 31 2026
+Q4 FY27-Lead fades like peers,Q4 FY27,2027-01-31,forecast,Lead fades like peers,M1,50,"Registered model (momentum + peers), median",9229.984982853643,69.02917933237356,806.3845749146931,vs Oct 31 2026
+Q2 FY28-Bear,Q2 FY28,2027-07-31,extrapolation,Bear,C2,10,10th percentile of the calibrated range: the base case with a bad miss,9664.523246556988,31.69010959477793,2316.148054144661,vs Jul 31 2026 (12 months)
+Q2 FY28-Base,Q2 FY28,2027-07-31,extrapolation,Base,C2,50,Median of six simple models (C2): growth cools slightly,12013.718500218358,62.36284056038044,4615.796090888142,vs Jul 31 2026 (12 months)
+Q2 FY28-Bull,Q2 FY28,2027-07-31,extrapolation,Bull,C2,90,90th percentile of the calibrated range,13915.922826800354,86.72721325596353,6449.391278689557,vs Jul 31 2026 (12 months)
+Q2 FY28-Lead fades like peers,Q2 FY28,2027-07-31,extrapolation,Lead fades like peers,M1,50,"Registered model (momentum + peers), median",11543.038314612066,55.74696917487911,4129.299498753736,vs Jul 31 2026 (12 months)

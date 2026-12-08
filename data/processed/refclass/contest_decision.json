@@ -1,0 +1,17 @@
+{
+  "base": "C2",
+  "base_qualifiers": [
+    "C2"
+  ],
+  "downside": "M1",
+  "refclass_companies": 36,
+  "refclass_cases_h1": 173,
+  "refclass_dates_h1": 42,
+  "scenario_origins": 28,
+  "scenario_companies": 20,
+  "scenario_shares": {
+    "a: at least 1.25x the record": 0.214,
+    "b: between the trailing-year average and 1.25x the record": 0.25,
+    "c: below the trailing-year average": 0.536
+  }
+}

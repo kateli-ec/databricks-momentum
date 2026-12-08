@@ -1,0 +1,12 @@
+family,variant,lead,target,n_comps,n_positive,pooled_within_r,n_obs,per_comp,passes,kind
+github_repos,share_peers,1,relative revenue YoY,5,4,0.2200359205138307,122,CFLT r=+0.34 (n=15); DDOG r=+0.29 (n=26); ESTC r=+0.54 (n=29); MDB r=-0.41 (n=30); SNOW r=+0.25 (n=22),True,relative
+hn_hiring,per_total,2,own revenue YoY,5,5,0.17316041416662833,126,CFLT r=+0.29 (n=15); DDOG r=+0.20 (n=26); ESTC r=+0.08 (n=29); MDB r=+0.10 (n=34); SNOW r=+0.23 (n=22),True,absolute
+hn_hiring,share_peers,2,relative revenue YoY,5,4,0.14716809243827217,122,CFLT r=-0.17 (n=15); DDOG r=+0.37 (n=26); ESTC r=+0.09 (n=29); MDB r=+0.19 (n=30); SNOW r=+0.07 (n=22),True,relative
+hn_mentions,share_peers,2,relative revenue YoY,5,4,0.2825572476584529,122,CFLT r=-0.31 (n=15); DDOG r=+0.22 (n=26); ESTC r=+0.04 (n=29); MDB r=+0.33 (n=30); SNOW r=+0.76 (n=22),True,relative
+npm,share_peers,2,relative revenue YoY,5,4,0.08578387534302036,52,CFLT r=+0.02 (n=8); DDOG r=+0.36 (n=11); ESTC r=+0.04 (n=11); MDB r=-0.08 (n=11); SNOW r=+0.21 (n=11),True,relative
+pypi_client,share_total_all,0,own revenue YoY,5,4,0.28939373627564247,131,CFLT r=+0.81 (n=16); DDOG r=+0.20 (n=27); ESTC r=-0.11 (n=30); MDB r=+0.50 (n=35); SNOW r=+0.44 (n=23),True,absolute
+pypi_client,share_peers_pip,0,relative revenue YoY,5,4,0.07255787856653881,126,CFLT r=+0.10 (n=16); DDOG r=+0.22 (n=27); ESTC r=-0.11 (n=30); MDB r=+0.09 (n=30); SNOW r=+0.11 (n=23),True,relative
+pypi_desktop,share_basket,0,own revenue YoY,5,4,-0.027211622417731243,131,CFLT r=+0.08 (n=16); DDOG r=+0.22 (n=27); ESTC r=-0.58 (n=30); MDB r=+0.28 (n=35); SNOW r=+0.08 (n=23),True,absolute
+pypi_desktop,share_peers,0,relative revenue YoY,5,4,0.16433638854855723,126,CFLT r=+0.55 (n=16); DDOG r=+0.64 (n=27); ESTC r=-0.43 (n=30); MDB r=+0.11 (n=30); SNOW r=+0.14 (n=23),True,relative
+sec_mentions,share_peers,0,relative revenue YoY,3,3,0.4682457291453469,80,DDOG r=+0.75 (n=27); MDB r=+0.23 (n=30); SNOW r=+0.56 (n=23),True,relative
+wikipedia,share_peers,0,relative revenue YoY,5,4,0.2281790616156304,124,CFLT r=-0.06 (n=16); DDOG r=+0.29 (n=27); ESTC r=+0.33 (n=28); MDB r=+0.02 (n=30); SNOW r=+0.40 (n=23),True,relative

@@ -1,0 +1,106 @@
+family,variant,lead,target,history_quarters,overlap_quarters,first,last,n_test,mae_base_pp,mae_signal_pp,share_draws_improved,passes_history,passes_fit,redundant_with
+github_repos,share_peermed,0,relative YoY,42,21,Q2 FY22,Q2 FY27,13,5.06388681941564,5.541652614155229,0.08875,True,False,
+github_repos,share_peermed,1,relative YoY,42,21,Q2 FY22,Q2 FY27,13,5.06388681941564,4.87439143403454,0.6345,True,False,
+github_repos,share_peermed,2,relative YoY,42,21,Q2 FY22,Q2 FY27,13,5.06388681941564,5.394713119325435,0.1775,True,False,
+github_repos,share_peers,0,relative YoY,42,21,Q2 FY22,Q2 FY27,13,5.06388681941564,5.589523851959753,0.0745,True,False,
+github_repos,share_peers,1,relative YoY,42,21,Q2 FY22,Q2 FY27,13,5.06388681941564,5.430665667702779,0.08575,True,False,
+github_repos,share_peers,2,relative YoY,42,21,Q2 FY22,Q2 FY27,13,5.06388681941564,5.116147871338876,0.4485,True,False,
+hn_hiring,per_total,0,own YoY,43,21,Q2 FY22,Q2 FY27,13,3.7672063773958513,3.9646131206876225,0.18,True,False,
+hn_hiring,per_total,1,own YoY,43,21,Q2 FY22,Q2 FY27,13,3.7672063773958513,3.9538678790056387,0.32325,True,False,
+hn_hiring,per_total,2,own YoY,43,21,Q2 FY22,Q2 FY27,13,3.7672063773958513,4.627418579799701,0.0925,True,False,
+hn_hiring,share_peermed,0,relative YoY,41,21,Q2 FY22,Q2 FY27,13,5.06388681941564,4.984925634086671,0.53025,True,False,
+hn_hiring,share_peermed,1,relative YoY,41,21,Q2 FY22,Q2 FY27,13,5.06388681941564,5.334579946000264,0.13775,True,False,
+hn_hiring,share_peermed,2,relative YoY,41,21,Q2 FY22,Q2 FY27,13,5.06388681941564,5.2583266469546075,0.25625,True,False,
+hn_hiring,share_peers,0,relative YoY,43,21,Q2 FY22,Q2 FY27,13,5.06388681941564,5.032933701712499,0.4635,True,False,
+hn_hiring,share_peers,1,relative YoY,43,21,Q2 FY22,Q2 FY27,13,5.06388681941564,5.3091175847261525,0.1605,True,False,
+hn_hiring,share_peers,2,relative YoY,43,21,Q2 FY22,Q2 FY27,13,5.06388681941564,5.316962117006399,0.2265,True,False,
+hn_mentions,per_total,0,own YoY,43,21,Q2 FY22,Q2 FY27,13,3.7672063773958513,4.095989719314741,0.1005,True,False,
+hn_mentions,per_total,1,own YoY,43,21,Q2 FY22,Q2 FY27,13,3.7672063773958513,4.002817901751553,0.287,True,False,
+hn_mentions,per_total,2,own YoY,43,21,Q2 FY22,Q2 FY27,13,3.7672063773958513,3.7909031849080557,0.37825,True,False,
+hn_mentions,share_peermed,0,relative YoY,43,21,Q2 FY22,Q2 FY27,13,5.06388681941564,5.102070039415436,0.3685,True,False,
+hn_mentions,share_peermed,1,relative YoY,43,21,Q2 FY22,Q2 FY27,13,5.06388681941564,5.123334201401378,0.338,True,False,
+hn_mentions,share_peermed,2,relative YoY,43,21,Q2 FY22,Q2 FY27,13,5.06388681941564,5.172708973121642,0.30825,True,False,
+hn_mentions,share_peers,0,relative YoY,43,21,Q2 FY22,Q2 FY27,13,5.06388681941564,5.057906820017853,0.3955,True,False,
+hn_mentions,share_peers,1,relative YoY,43,21,Q2 FY22,Q2 FY27,13,5.06388681941564,5.0947163368254555,0.36825,True,False,
+hn_mentions,share_peers,2,relative YoY,43,21,Q2 FY22,Q2 FY27,13,5.06388681941564,4.943560666369802,0.5325,True,False,
+npm,share_peermed,0,relative YoY,12,12,Q3 FY24,Q2 FY27,4,4.3877420267869285,4.850859192413788,0.235,True,False,
+npm,share_peermed,1,relative YoY,12,11,Q4 FY24,Q2 FY27,3,4.777807674260641,5.255904181048149,0.251,True,False,
+npm,share_peermed,2,relative YoY,12,10,Q1 FY25,Q2 FY27,2,5.8293536528396945,6.576009965630168,0.1845,True,False,
+npm,share_peers,0,relative YoY,12,12,Q3 FY24,Q2 FY27,4,4.3877420267869285,4.997473606782162,0.16225,True,False,
+npm,share_peers,1,relative YoY,12,11,Q4 FY24,Q2 FY27,3,4.777807674260641,5.2631607161460225,0.23325,True,False,
+npm,share_peers,2,relative YoY,12,10,Q1 FY25,Q2 FY27,2,5.8293536528396945,6.564703826138056,0.18725,True,False,
+pypi_basket,share_peermed_pip,0,relative YoY,26,21,Q2 FY22,Q2 FY27,13,5.06388681941564,5.573013376911433,0.06475,True,False,
+pypi_basket,share_peermed_pip,1,relative YoY,26,21,Q2 FY22,Q2 FY27,13,5.06388681941564,5.203785812442916,0.36125,True,False,
+pypi_basket,share_peermed_pip,2,relative YoY,26,21,Q2 FY22,Q2 FY27,13,5.06388681941564,5.197027111712446,0.22975,True,False,
+pypi_basket,share_peers_all,0,relative YoY,26,21,Q2 FY22,Q2 FY27,13,5.06388681941564,5.487249341351879,0.08025,True,False,
+pypi_basket,share_peers_all,1,relative YoY,26,21,Q2 FY22,Q2 FY27,13,5.06388681941564,5.367601486248617,0.12825,True,False,
+pypi_basket,share_peers_all,2,relative YoY,26,21,Q2 FY22,Q2 FY27,13,5.06388681941564,5.2337519791242055,0.19475,True,False,
+pypi_basket,share_peers_pip,0,relative YoY,26,21,Q2 FY22,Q2 FY27,13,5.06388681941564,5.50726490624074,0.09,True,False,
+pypi_basket,share_peers_pip,1,relative YoY,26,21,Q2 FY22,Q2 FY27,13,5.06388681941564,5.268647148458064,0.26625,True,False,
+pypi_basket,share_peers_pip,2,relative YoY,26,21,Q2 FY22,Q2 FY27,13,5.06388681941564,5.215998802065902,0.21425,True,False,
+pypi_client,share_basket_pip,0,own YoY,16,16,Q3 FY23,Q2 FY27,8,4.683074328477357,4.160467973960682,0.774,True,True,pypi_client (r=1.00)
+pypi_client,share_basket_pip,1,own YoY,16,15,Q4 FY23,Q2 FY27,7,4.831501267712657,4.403917133256835,0.8275,True,True,pypi_client (r=1.00)
+pypi_client,share_basket_pip,2,own YoY,16,14,Q1 FY24,Q2 FY27,6,4.795908869455295,5.066992945781986,0.28675,True,False,pypi_client (r=1.00)
+pypi_client,share_peermed_pip,0,relative YoY,16,16,Q3 FY23,Q2 FY27,8,4.204791178850376,3.8388325314144587,0.67275,True,False,pypi_client (r=1.00)
+pypi_client,share_peermed_pip,1,relative YoY,16,15,Q4 FY23,Q2 FY27,7,4.180976659790033,3.8046298267838146,0.74025,True,True,pypi_client (r=1.00)
+pypi_client,share_peermed_pip,2,relative YoY,16,14,Q1 FY24,Q2 FY27,6,4.476953619810946,4.760035266505428,0.33575,True,False,pypi_client (r=1.00)
+pypi_client,share_peers_all,0,relative YoY,16,16,Q3 FY23,Q2 FY27,8,4.204791178850376,4.1313650978443945,0.532,True,False,pypi_client (r=1.00)
+pypi_client,share_peers_all,1,relative YoY,16,15,Q4 FY23,Q2 FY27,7,4.180976659790033,4.022559279222275,0.63425,True,False,pypi_client (r=1.00)
+pypi_client,share_peers_all,2,relative YoY,16,14,Q1 FY24,Q2 FY27,6,4.476953619810946,4.519827147593343,0.51275,True,False,pypi_client (r=1.00)
+pypi_client,share_peers_pip,0,relative YoY,16,16,Q3 FY23,Q2 FY27,8,4.204791178850376,3.7412583568060933,0.71875,True,True,pypi_client (r=1.00)
+pypi_client,share_peers_pip,1,relative YoY,16,15,Q4 FY23,Q2 FY27,7,4.180976659790033,3.6975136893132325,0.819,True,True,pypi_client (r=1.00)
+pypi_client,share_peers_pip,2,relative YoY,16,14,Q1 FY24,Q2 FY27,6,4.476953619810946,4.471513399735035,0.5185,True,False,pypi_client (r=1.00)
+pypi_client,share_sqlpeers_all,0,relative YoY,16,16,Q3 FY23,Q2 FY27,8,4.204791178850376,4.186584482458995,0.4955,True,False,pypi_client (r=1.00)
+pypi_client,share_sqlpeers_all,1,relative YoY,16,15,Q4 FY23,Q2 FY27,7,4.180976659790033,4.076293287635993,0.60075,True,False,pypi_client (r=1.00)
+pypi_client,share_sqlpeers_all,2,relative YoY,16,14,Q1 FY24,Q2 FY27,6,4.476953619810946,4.473194255043169,0.54825,True,False,pypi_client (r=1.00)
+pypi_client,share_sqlpeers_pip,0,relative YoY,16,16,Q3 FY23,Q2 FY27,8,4.204791178850376,3.7142821811543913,0.73425,True,True,pypi_client (r=1.00)
+pypi_client,share_sqlpeers_pip,1,relative YoY,16,15,Q4 FY23,Q2 FY27,7,4.180976659790033,3.7742926374977834,0.77575,True,True,pypi_client (r=1.00)
+pypi_client,share_sqlpeers_pip,2,relative YoY,16,14,Q1 FY24,Q2 FY27,6,4.476953619810946,4.462349762914741,0.506,True,False,pypi_client (r=1.00)
+pypi_client,share_total_all,0,own YoY,16,16,Q3 FY23,Q2 FY27,8,4.683074328477357,4.288108605832686,0.7605,True,True,pypi_client (r=1.00)
+pypi_client,share_total_all,1,own YoY,16,15,Q4 FY23,Q2 FY27,7,4.831501267712657,4.4580620846871115,0.7925,True,True,pypi_client (r=1.00)
+pypi_client,share_total_all,2,own YoY,16,14,Q1 FY24,Q2 FY27,6,4.795908869455295,5.00300785384559,0.37375,True,False,pypi_client (r=1.00)
+pypi_dbt,share_basket_pip,0,own YoY,14,14,Q1 FY24,Q2 FY27,6,4.795908869455295,5.27029594060571,0.06775,True,False,
+pypi_dbt,share_basket_pip,1,own YoY,14,13,Q2 FY24,Q2 FY27,5,5.178503023253886,5.93637170027404,0.1325,True,False,
+pypi_dbt,share_basket_pip,2,own YoY,14,12,Q3 FY24,Q2 FY27,4,5.332281564819149,5.349553649331595,0.534,True,False,
+pypi_dbt,share_peermed_pip,0,relative YoY,14,14,Q1 FY24,Q2 FY27,6,4.476953619810946,4.832659312667152,0.2125,True,False,
+pypi_dbt,share_peermed_pip,1,relative YoY,14,13,Q2 FY24,Q2 FY27,5,4.801992843540353,5.534501016072382,0.0875,True,False,
+pypi_dbt,share_peermed_pip,2,relative YoY,14,12,Q3 FY24,Q2 FY27,4,4.3877420267869285,5.071027939150216,0.19625,True,False,
+pypi_dbt,share_peers_all,0,relative YoY,14,14,Q1 FY24,Q2 FY27,6,4.476953619810946,5.135217600330141,0.03975,True,False,
+pypi_dbt,share_peers_all,1,relative YoY,14,13,Q2 FY24,Q2 FY27,5,4.801992843540353,5.696275276022702,0.0375,True,False,
+pypi_dbt,share_peers_all,2,relative YoY,14,12,Q3 FY24,Q2 FY27,4,4.3877420267869285,4.982062920018062,0.18625,True,False,
+pypi_dbt,share_peers_pip,0,relative YoY,14,14,Q1 FY24,Q2 FY27,6,4.476953619810946,5.143192776717415,0.03975,True,False,
+pypi_dbt,share_peers_pip,1,relative YoY,14,13,Q2 FY24,Q2 FY27,5,4.801992843540353,5.685102665450954,0.03725,True,False,
+pypi_dbt,share_peers_pip,2,relative YoY,14,12,Q3 FY24,Q2 FY27,4,4.3877420267869285,5.024941812154744,0.188,True,False,
+pypi_dbt,share_total_all,0,own YoY,14,14,Q1 FY24,Q2 FY27,6,4.795908869455295,5.187091156626218,0.131,True,False,
+pypi_dbt,share_total_all,1,own YoY,14,13,Q2 FY24,Q2 FY27,5,5.178503023253886,5.641504561150394,0.17225,True,False,
+pypi_dbt,share_total_all,2,own YoY,14,12,Q3 FY24,Q2 FY27,4,5.332281564819149,5.567553243603365,0.437,True,False,
+pypi_desktop,share_basket,0,own YoY,16,16,Q3 FY23,Q2 FY27,8,4.683074328477357,4.760859670821443,0.461,True,False,
+pypi_desktop,share_basket,1,own YoY,16,15,Q4 FY23,Q2 FY27,7,4.831501267712657,5.214562263581332,0.22825,True,False,
+pypi_desktop,share_basket,2,own YoY,16,14,Q1 FY24,Q2 FY27,6,4.795908869455295,5.22163364918902,0.165,True,False,
+pypi_desktop,share_peermed,0,relative YoY,16,16,Q3 FY23,Q2 FY27,8,4.204791178850376,4.716932094510293,0.2,True,False,
+pypi_desktop,share_peermed,1,relative YoY,16,15,Q4 FY23,Q2 FY27,7,4.180976659790033,5.260812557441151,0.0495,True,False,
+pypi_desktop,share_peermed,2,relative YoY,16,14,Q1 FY24,Q2 FY27,6,4.476953619810946,5.281071045029614,0.071,True,False,
+pypi_desktop,share_peers,0,relative YoY,16,16,Q3 FY23,Q2 FY27,8,4.204791178850376,4.999286935779359,0.08275,True,False,
+pypi_desktop,share_peers,1,relative YoY,16,15,Q4 FY23,Q2 FY27,7,4.180976659790033,4.810327199197058,0.12,True,False,
+pypi_desktop,share_peers,2,relative YoY,16,14,Q1 FY24,Q2 FY27,6,4.476953619810946,4.928317175319381,0.1275,True,False,
+sec_mentions,share_peermed,0,relative YoY,34,21,Q2 FY22,Q2 FY27,13,5.06388681941564,5.32571119151594,0.31025,True,False,sec_mentions (r=0.93)
+sec_mentions,share_peermed,1,relative YoY,34,21,Q2 FY22,Q2 FY27,13,5.06388681941564,5.307187737821393,0.271,True,False,sec_mentions (r=0.93)
+sec_mentions,share_peermed,2,relative YoY,34,21,Q2 FY22,Q2 FY27,13,5.06388681941564,4.614193195045351,0.754,True,True,sec_mentions (r=0.93)
+sec_mentions,share_peers,0,relative YoY,34,21,Q2 FY22,Q2 FY27,13,5.06388681941564,5.486618763562999,0.16875,True,False,sec_mentions (r=0.93)
+sec_mentions,share_peers,1,relative YoY,34,21,Q2 FY22,Q2 FY27,13,5.06388681941564,5.1687627027915015,0.38875,True,False,sec_mentions (r=0.93)
+sec_mentions,share_peers,2,relative YoY,34,21,Q2 FY22,Q2 FY27,13,5.06388681941564,4.069764671670375,0.92075,True,True,sec_mentions (r=0.93)
+trends,share_peermed,0,relative YoY,26,21,Q2 FY22,Q2 FY27,13,5.06388681941564,5.368186849903464,0.177,True,False,
+trends,share_peermed,1,relative YoY,26,21,Q2 FY22,Q2 FY27,13,5.06388681941564,5.477678198410349,0.08625,True,False,
+trends,share_peermed,2,relative YoY,26,21,Q2 FY22,Q2 FY27,13,5.06388681941564,5.72758409953134,0.097,True,False,
+trends,share_peers,0,relative YoY,26,21,Q2 FY22,Q2 FY27,13,5.06388681941564,5.155832067546104,0.31975,True,False,
+trends,share_peers,1,relative YoY,26,21,Q2 FY22,Q2 FY27,13,5.06388681941564,5.092047995305286,0.36425,True,False,
+trends,share_peers,2,relative YoY,26,21,Q2 FY22,Q2 FY27,13,5.06388681941564,5.222609110262061,0.19625,True,False,
+wikipedia,per_total,0,own YoY,40,21,Q2 FY22,Q2 FY27,13,3.7672063773958513,4.444174950103013,0.0735,True,False,
+wikipedia,per_total,1,own YoY,40,21,Q2 FY22,Q2 FY27,13,3.7672063773958513,3.879734982340424,0.3825,True,False,
+wikipedia,per_total,2,own YoY,40,21,Q2 FY22,Q2 FY27,13,3.7672063773958513,4.051175556069651,0.17275,True,False,
+wikipedia,share_peermed,0,relative YoY,40,21,Q2 FY22,Q2 FY27,13,5.06388681941564,5.1339787145209455,0.3895,True,False,
+wikipedia,share_peermed,1,relative YoY,40,21,Q2 FY22,Q2 FY27,13,5.06388681941564,5.434592299480108,0.12725,True,False,
+wikipedia,share_peermed,2,relative YoY,40,21,Q2 FY22,Q2 FY27,13,5.06388681941564,5.317158538452266,0.18375,True,False,
+wikipedia,share_peers,0,relative YoY,40,21,Q2 FY22,Q2 FY27,13,5.06388681941564,5.228360883834397,0.20175,True,False,
+wikipedia,share_peers,1,relative YoY,40,21,Q2 FY22,Q2 FY27,13,5.06388681941564,4.948563705191806,0.55125,True,False,
+wikipedia,share_peers,2,relative YoY,40,21,Q2 FY22,Q2 FY27,13,5.06388681941564,5.155084939506505,0.3175,True,False,

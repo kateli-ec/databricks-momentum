@@ -1,0 +1,68 @@
+year,company,period_end,run_rate_usd_m,yoy_pct,basis,source_url,in_peer_set,peer_share_pct
+2018,Teradata,2018-12-31,2352.0,-6.1,SEC EDGAR quarterly revenue x4,https://data.sec.gov/api/xbrl/companyfacts/CIK0000816761.json,True,63.5
+2018,Cloudera,2019-01-31,578.1,36.7,SEC EDGAR quarterly revenue x4,https://data.sec.gov/api/xbrl/companyfacts/CIK0001535379.json,True,15.6
+2018,MongoDB,2019-01-31,341.9,51.2,SEC EDGAR quarterly revenue x4,https://data.sec.gov/api/xbrl/companyfacts/CIK0001441816.json,True,9.2
+2018,Elastic,2019-01-31,283.3,69.9,SEC EDGAR quarterly revenue x4,https://data.sec.gov/api/xbrl/companyfacts/CIK0001707753.json,True,7.6
+2018,Databricks,2019-01-31,149.7,,Rebuilt run-rate (median of the reconstruction),data/processed/step2/databricks_quarterly.csv,True,4.0
+2019,Teradata,2019-12-31,1976.0,-16.0,SEC EDGAR quarterly revenue x4,https://data.sec.gov/api/xbrl/companyfacts/CIK0000816761.json,True,45.7
+2019,Cloudera,2020-01-31,846.9,46.5,SEC EDGAR quarterly revenue x4,https://data.sec.gov/api/xbrl/companyfacts/CIK0001535379.json,True,19.6
+2019,MongoDB,2020-01-31,494.1,44.5,SEC EDGAR quarterly revenue x4,https://data.sec.gov/api/xbrl/companyfacts/CIK0001441816.json,True,11.4
+2019,Datadog,2019-12-31,454.6,,SEC EDGAR quarterly revenue x4,https://data.sec.gov/api/xbrl/companyfacts/CIK0001561550.json,False,
+2019,Elastic,2020-01-31,452.7,59.8,SEC EDGAR quarterly revenue x4,https://data.sec.gov/api/xbrl/companyfacts/CIK0001707753.json,True,10.5
+2019,Snowflake,2019-10-31,292.0,,SEC EDGAR quarterly revenue x4,https://data.sec.gov/api/xbrl/companyfacts/CIK0001640147.json,True,6.8
+2019,Databricks,2020-01-31,259.8,73.4,Rebuilt run-rate (median of the reconstruction),data/processed/step2/databricks_quarterly.csv,True,6.0
+2020,Teradata,2020-12-31,1964.0,-0.6,SEC EDGAR quarterly revenue x4,https://data.sec.gov/api/xbrl/companyfacts/CIK0000816761.json,True,36.4
+2020,Palantir,2020-12-31,1288.4,,SEC EDGAR quarterly revenue x4,https://data.sec.gov/api/xbrl/companyfacts/CIK0001321655.json,False,
+2020,Cloudera,2021-01-31,906.3,7.0,SEC EDGAR quarterly revenue x4,https://data.sec.gov/api/xbrl/companyfacts/CIK0001535379.json,True,16.8
+2020,Snowflake,2021-01-31,761.9,,SEC EDGAR quarterly revenue x4,https://data.sec.gov/api/xbrl/companyfacts/CIK0001640147.json,True,14.1
+2020,Datadog,2020-12-31,710.1,56.2,SEC EDGAR quarterly revenue x4,https://data.sec.gov/api/xbrl/companyfacts/CIK0001561550.json,False,
+2020,MongoDB,2021-01-31,684.0,38.4,SEC EDGAR quarterly revenue x4,https://data.sec.gov/api/xbrl/companyfacts/CIK0001441816.json,True,12.7
+2020,Elastic,2021-01-31,628.5,38.8,SEC EDGAR quarterly revenue x4,https://data.sec.gov/api/xbrl/companyfacts/CIK0001707753.json,True,11.6
+2020,Databricks,2021-01-31,456.5,75.8,Rebuilt run-rate (median of the reconstruction),data/processed/step2/databricks_quarterly.csv,True,8.5
+2021,Teradata,2021-12-31,1900.0,-3.3,SEC EDGAR quarterly revenue x4,https://data.sec.gov/api/xbrl/companyfacts/CIK0000816761.json,True,28.3
+2021,Palantir,2021-12-31,1731.5,34.4,SEC EDGAR quarterly revenue x4,https://data.sec.gov/api/xbrl/companyfacts/CIK0001321655.json,False,
+2021,Snowflake,2022-01-31,1535.1,101.5,SEC EDGAR quarterly revenue x4,https://data.sec.gov/api/xbrl/companyfacts/CIK0001640147.json,True,22.9
+2021,Datadog,2021-12-31,1304.8,83.7,SEC EDGAR quarterly revenue x4,https://data.sec.gov/api/xbrl/companyfacts/CIK0001561550.json,False,
+2021,MongoDB,2022-01-31,1066.0,55.8,SEC EDGAR quarterly revenue x4,https://data.sec.gov/api/xbrl/companyfacts/CIK0001441816.json,True,15.9
+2021,Elastic,2022-01-31,895.8,42.5,SEC EDGAR quarterly revenue x4,https://data.sec.gov/api/xbrl/companyfacts/CIK0001707753.json,True,13.3
+2021,Databricks,2022-01-31,837.7,83.5,Rebuilt run-rate (median of the reconstruction),data/processed/step2/databricks_quarterly.csv,True,12.5
+2021,Confluent,2021-12-31,479.7,,SEC EDGAR quarterly revenue x4,https://data.sec.gov/api/xbrl/companyfacts/CIK0001699838.json,True,7.1
+2022,Snowflake,2023-01-31,2356.0,53.5,SEC EDGAR quarterly revenue x4,https://data.sec.gov/api/xbrl/companyfacts/CIK0001640147.json,True,27.2
+2022,Palantir,2022-12-31,2034.5,17.5,SEC EDGAR quarterly revenue x4,https://data.sec.gov/api/xbrl/companyfacts/CIK0001321655.json,False,
+2022,Datadog,2022-12-31,1877.6,43.9,SEC EDGAR quarterly revenue x4,https://data.sec.gov/api/xbrl/companyfacts/CIK0001561550.json,False,
+2022,Teradata,2022-12-31,1808.0,-4.8,SEC EDGAR quarterly revenue x4,https://data.sec.gov/api/xbrl/companyfacts/CIK0000816761.json,True,20.9
+2022,MongoDB,2023-01-31,1445.2,35.6,SEC EDGAR quarterly revenue x4,https://data.sec.gov/api/xbrl/companyfacts/CIK0001441816.json,True,16.7
+2022,Databricks,2023-01-31,1283.1,53.1,Rebuilt run-rate (median of the reconstruction),data/processed/step2/databricks_quarterly.csv,True,14.8
+2022,Elastic,2023-01-31,1098.3,22.6,SEC EDGAR quarterly revenue x4,https://data.sec.gov/api/xbrl/companyfacts/CIK0001707753.json,True,12.7
+2022,Confluent,2022-12-31,674.7,40.6,SEC EDGAR quarterly revenue x4,https://data.sec.gov/api/xbrl/companyfacts/CIK0001699838.json,True,7.8
+2023,Snowflake,2024-01-31,3098.8,31.5,SEC EDGAR quarterly revenue x4,https://data.sec.gov/api/xbrl/companyfacts/CIK0001640147.json,True,28.3
+2023,Palantir,2023-12-31,2433.4,19.6,SEC EDGAR quarterly revenue x4,https://data.sec.gov/api/xbrl/companyfacts/CIK0001321655.json,False,
+2023,Datadog,2023-12-31,2358.6,25.6,SEC EDGAR quarterly revenue x4,https://data.sec.gov/api/xbrl/companyfacts/CIK0001561550.json,False,
+2023,Databricks,2024-01-31,2030.2,58.2,Rebuilt run-rate (median of the reconstruction),data/processed/step2/databricks_quarterly.csv,True,18.5
+2023,MongoDB,2024-01-31,1832.0,26.8,SEC EDGAR quarterly revenue x4,https://data.sec.gov/api/xbrl/companyfacts/CIK0001441816.json,True,16.7
+2023,Teradata,2023-12-31,1828.0,1.1,SEC EDGAR quarterly revenue x4,https://data.sec.gov/api/xbrl/companyfacts/CIK0000816761.json,True,16.7
+2023,Elastic,2024-01-31,1311.8,19.4,SEC EDGAR quarterly revenue x4,https://data.sec.gov/api/xbrl/companyfacts/CIK0001707753.json,True,12.0
+2023,Confluent,2023-12-31,852.7,26.4,SEC EDGAR quarterly revenue x4,https://data.sec.gov/api/xbrl/companyfacts/CIK0001699838.json,True,7.8
+2024,Snowflake,2025-01-31,3947.1,27.4,SEC EDGAR quarterly revenue x4,https://data.sec.gov/api/xbrl/companyfacts/CIK0001640147.json,True,29.0
+2024,Palantir,2024-12-31,3310.1,36.0,SEC EDGAR quarterly revenue x4,https://data.sec.gov/api/xbrl/companyfacts/CIK0001321655.json,False,
+2024,Databricks,2025-01-31,3258.4,60.4,Rebuilt run-rate (median of the reconstruction),data/processed/step2/databricks_quarterly.csv,True,23.9
+2024,Datadog,2024-12-31,2950.9,25.1,SEC EDGAR quarterly revenue x4,https://data.sec.gov/api/xbrl/companyfacts/CIK0001561550.json,False,
+2024,MongoDB,2025-01-31,2193.6,19.7,SEC EDGAR quarterly revenue x4,https://data.sec.gov/api/xbrl/companyfacts/CIK0001441816.json,True,16.1
+2024,Teradata,2024-12-31,1636.0,-10.5,SEC EDGAR quarterly revenue x4,https://data.sec.gov/api/xbrl/companyfacts/CIK0000816761.json,True,12.0
+2024,Elastic,2025-01-31,1528.3,16.5,SEC EDGAR quarterly revenue x4,https://data.sec.gov/api/xbrl/companyfacts/CIK0001707753.json,True,11.2
+2024,Confluent,2024-12-31,1044.9,22.5,SEC EDGAR quarterly revenue x4,https://data.sec.gov/api/xbrl/companyfacts/CIK0001699838.json,True,7.7
+2025,Palantir,2025-12-31,5627.2,70.0,SEC EDGAR quarterly revenue x4,https://data.sec.gov/api/xbrl/companyfacts/CIK0001321655.json,False,
+2025,Databricks,2026-01-31,5473.1,67.9,Rebuilt run-rate (median of the reconstruction),data/processed/step2/databricks_quarterly.csv,True,30.2
+2025,Snowflake,2026-01-31,5136.0,30.1,SEC EDGAR quarterly revenue x4,https://data.sec.gov/api/xbrl/companyfacts/CIK0001640147.json,True,28.3
+2025,Datadog,2025-12-31,3812.8,29.2,SEC EDGAR quarterly revenue x4,https://data.sec.gov/api/xbrl/companyfacts/CIK0001561550.json,False,
+2025,MongoDB,2026-01-31,2780.3,26.7,SEC EDGAR quarterly revenue x4,https://data.sec.gov/api/xbrl/companyfacts/CIK0001441816.json,True,15.3
+2025,Elastic,2026-01-31,1799.5,17.7,SEC EDGAR quarterly revenue x4,https://data.sec.gov/api/xbrl/companyfacts/CIK0001707753.json,True,9.9
+2025,Teradata,2025-12-31,1684.0,2.9,SEC EDGAR quarterly revenue x4,https://data.sec.gov/api/xbrl/companyfacts/CIK0000816761.json,True,9.3
+2025,Confluent,2025-12-31,1259.3,20.5,SEC EDGAR quarterly revenue x4,https://data.sec.gov/api/xbrl/companyfacts/CIK0001699838.json,True,6.9
+2026,Palantir,2026-09-30,9253.6,95.9,SEC EDGAR quarterly revenue x4,https://data.sec.gov/api/xbrl/companyfacts/CIK0001321655.json,False,
+2026,Databricks,2026-07-31,7405.2,82.7,Rebuilt run-rate (median of the reconstruction),data/processed/step2/databricks_quarterly.csv,True,35.2
+2026,Snowflake,2026-10-31,6941.5,43.1,SEC EDGAR quarterly revenue x4,https://data.sec.gov/api/xbrl/companyfacts/CIK0001640147.json,True,33.0
+2026,Datadog,2026-09-30,4788.4,35.2,SEC EDGAR quarterly revenue x4,https://data.sec.gov/api/xbrl/companyfacts/CIK0001561550.json,False,
+2026,MongoDB,2026-10-31,3126.8,24.4,SEC EDGAR quarterly revenue x4,https://data.sec.gov/api/xbrl/companyfacts/CIK0001441816.json,True,14.9
+2026,Elastic,2026-10-31,1983.8,17.1,SEC EDGAR quarterly revenue x4,https://data.sec.gov/api/xbrl/companyfacts/CIK0001707753.json,True,9.4
+2026,Teradata,2026-09-30,1596.0,-4.1,SEC EDGAR quarterly revenue x4,https://data.sec.gov/api/xbrl/companyfacts/CIK0000816761.json,True,7.6

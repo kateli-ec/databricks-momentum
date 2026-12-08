@@ -1,0 +1,12 @@
+period_end,segment,value_usd_m,is_floor,stated_yoy_pct,source_type,source_url,value_usd
+2025-07-31,AI products,1000.0,True,,company,https://www.databricks.com/company/newsroom/press-releases/databricks-surpasses-4b-revenue-run-rate-exceeding-1b-ai-revenue,1000000000.0
+2025-10-31,AI products,1000.0,True,,company,https://www.databricks.com/company/newsroom/press-releases/databricks-surpasses-4-8b-revenue-run-rate-growing-55-year-over-year,1000000000.0
+2026-01-31,AI products,1400.0,True,,company,https://www.databricks.com/company/newsroom/press-releases/databricks-grows-65-yoy-surpasses-5-4-billion-revenue-run-rate,1400000000.0
+2026-06-16,AI products,1700.0,False,,press,https://www.cnbc.com/2026/06/16/databricks-revenue-growth-tops-80percent-to-6point9-billion-annualized.html,1700000000.0
+2026-07-31,Lakebase,100.0,True,,company,https://www.databricks.com/company/newsroom/press-releases/databricks-grows-80-yoy-surpasses-7b-revenue-run-rate-scales,100000000.0
+2023-04-30,Data warehousing (SQL),100.0,True,,press,https://news.bloomberglaw.com/capital-markets/databricks-says-annual-revenue-jumped-60-to-top-1-billion,100000000.0
+2024-01-31,Data warehousing (SQL),250.0,True,200.0,press,https://techcrunch.com/?p=2676323,250000000.0
+2024-06-12,Data warehousing (SQL),400.0,True,,press,https://www.nbcmiami.com/news/business/money-report/databricks-tells-investors-annualized-revenue-will-reach-2-4-billion-at-midway-point-of-year/3336372/,400000000.0
+2024-12-17,Data warehousing (SQL),600.0,False,150.0,company,https://www.databricks.com/company/newsroom/press-releases/databricks-raising-10b-series-j-investment-62b-valuation,600000000.0
+2025-10-31,Data warehousing (SQL),1000.0,True,,company,https://www.databricks.com/company/newsroom/press-releases/databricks-surpasses-4-8b-revenue-run-rate-growing-55-year-over-year,1000000000.0
+2026-07-31,Data warehousing (SQL),1500.0,True,100.0,company,https://www.databricks.com/company/newsroom/press-releases/databricks-grows-80-yoy-surpasses-7b-revenue-run-rate-scales,1500000000.0

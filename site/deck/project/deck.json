@@ -1,0 +1,64 @@
+{
+ "v": 5,
+ "createdOnFiles": {
+  "v": 1,
+  "at": "2026-12-07T01:25:30Z"
+ },
+ "lists": "css",
+ "format": {
+  "v": 1,
+  "shared": [
+   "project/deck.css"
+  ]
+ },
+ "title": "Databricks: ARR momentum and outlook",
+ "order": [
+  "cover",
+  "call",
+  "approach",
+  "known",
+  "money",
+  "compete",
+  "signals",
+  "ranking",
+  "now",
+  "forecast",
+  "watch",
+  "limits",
+  "decisions"
+ ],
+ "cover": "cover",
+ "sections": {
+  "s1": {
+   "description": "The answer: growth cools slightly; run-rate near $9.5B by January",
+   "start": "cover"
+  },
+  "s2": {
+   "description": "What the company has disclosed and how it makes money",
+   "start": "known"
+  },
+  "s3": {
+   "description": "What the free data can and cannot tell us",
+   "start": "signals"
+  },
+  "s4": {
+   "description": "The forecast, what to watch and the limits",
+   "start": "forecast"
+  },
+  "s5": {
+   "description": "Appendix: key decisions",
+   "start": "decisions"
+  }
+ },
+ "faces": {
+  "space-grotesk": {
+   "family": "Space Grotesk",
+   "href": "https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300..700&family=Inter:wght@400;600&display=swap"
+  },
+  "inter": {
+   "family": "Inter",
+   "href": "https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300..700&family=Inter:wght@400;600&display=swap"
+  }
+ },
+ "designSystems": []
+}

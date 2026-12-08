@@ -1,0 +1,249 @@
+<section id="model" role="tabpanel" aria-labelledby="tab-model" hidden>
+<h2 id="fc-top">4 · The forecast model: what goes in, what was tried, and how far to trust it</h2>
+<p class="lede">The base case has Databricks' growth cooling slightly, from 83% in July to about <b>76% at Oct 31 2026 ($8.44B)</b> and <b>73% at Jan 31 2027 ($9.50B)</b>. It is C2, the median of six simple models, chosen by a registered contest on 36 fast-growing software companies. There it beat "growth holds" clearly (p = 0.002 one quarter ahead, below 0.001 two quarters ahead), and on Databricks' own history it is level with it. Growth holding at 81% ($8.66B and $9.93B) is the upside reference. It needs a record quarter about 25% above the last, which the reference class managed about one time in five. The downside, the lead fading the way peers' leads did, is <b>$8.39B</b> and <b>$9.23B</b>. Headline figures are medians of the forecast distribution, the same basis as the ranges.</p>
+<div class="callout"><b>What changed on Dec 6, 2026.</b> This tab first showed growth holds (B1) as the base case. A registered contest on a wider reference class (4e, 4f) replaced it with C2. B1 is kept as "growth holds". The five-comp backtest in 4d-4e is unchanged and is still shown; the contest is added beside it. Errors in the contest table are in log points of YoY growth (100 × the change in log growth), close to percentage points at these growth rates.</div>
+<nav class="nav" aria-label="Sections of tab 4">
+<a href="#fc-target">4a · What we forecast</a>
+<a href="#fc-vars">4b · Variables</a>
+<a href="#fc-models">4c · Models considered</a>
+<a href="#fc-valid">4d · How we validated</a>
+<a href="#fc-results">4e · Results</a>
+<a href="#fc-choice">4f · The choice</a>
+<a href="#fc-out">4g · The forecast</a>
+<a href="#fc-skeptic">4h · What a sceptic would ask</a>
+</nav>
+
+<h2 id="fc-target">4a · What we forecast</h2>
+<div class="callout ok"><b>Conclusion:</b> we forecast Databricks' YoY run-rate growth two quarters out and convert it to a level on each of 4,000 rebuilt paths, so the uncertainty in the history carries into the forecast.</div>
+<div class="defs">
+<div><b>Quantity</b>Annualised revenue run-rate, its YoY growth and net-new ARR, at Databricks' fiscal quarter ends.</div>
+<div><b>Horizons</b>Oct 31 2026: a nowcast (the quarter has ended; the peers have reported). Jan 31 2027: one quarter ahead. Jul 31 2027: a labelled extrapolation, not validated.</div>
+<div><b>Jump-off</b>Jul 31 2026, the last quarter anchored by a disclosure (more than $7B, more than 80% growth). Rebuilt median $7.41B, up 83%.</div>
+<div><b>Growth, not levels</b>Every model forecasts YoY log growth. The level is the year-ago rebuilt level times the growth, on the same path.</div>
+<div><b>Uncertainty</b>Two sources: the 4,000 rebuilt paths (what the history was) and the model's own out-of-sample errors on comps (how wrong a forecast tends to be).</div>
+<div><b>Written first</b>Models, backtest and selection rule were committed before any fit (research/step5_plan.md). Changes since are logged in DECISIONS.md.</div>
+</div>
+
+<h2 id="fc-vars">4b · Variables: what goes into the model, and what does not</h2>
+<div class="callout ok"><b>Conclusion:</b> the base case is the median of six models, and none of them uses more than two inputs: Databricks' own recent growth or run-rate, its peers' growth, and fade rates fitted on comps or the reference class. The alternative data was tested (416 tests) and none of it earned a place. The data that would matter most, such as bookings, quarterly retention and cloud spend, is not public for a private company.</div>
+<div class="card">
+<h3>In plain terms: how many variables, and are they tangled up?</h3>
+<p><b>Each model uses one or two inputs.</b> Four of the six models in the base case are simple rules with nothing estimated from data. Two, momentum + peers and growth fades, have one slope and one intercept each, fitted on other companies. The base case takes the median of the six each quarter, which needs no weights.</p>
+<div class="tw" style="max-height:none">
+<table>
+<thead><tr><th>Model</th><th>Inputs</th><th>Anything fitted to data?</th></tr></thead>
+<tbody>
+<tr><td><b>Median of six (C2)</b> (base case)</td><td>The six models below, plus net-new over the last year</td><td>No weights: the median of the six forecasts each quarter.</td></tr>
+<tr><td><b>Growth holds (B1)</b> (upside reference)</td><td>Databricks' latest YoY growth</td><td>No. It is a rule: next year's growth = this year's growth.</td></tr>
+<tr><td><b>Hold net-new, YoY form (NN)</b></td><td>Run-rate added over the last year</td><td>No. It is a rule.</td></tr>
+<tr><td><b>Growth fades (FADE)</b></td><td>Databricks' latest YoY growth</td><td>Yes: one slope and one intercept per horizon, fitted on the 36-company reference class.</td></tr>
+<tr><td><b>Hold net-new</b></td><td>Run-rate added in the latest quarter</td><td>No. It is a rule.</td></tr>
+<tr><td><b>Hold sequential growth</b></td><td>Latest quarter-on-quarter growth</td><td>No. It is a rule.</td></tr>
+<tr><td><b>Momentum + peers</b> (downside)</td><td>Peers' growth, and Databricks' lead over them</td><td>Yes: one slope and one intercept per horizon (five comps for the downside; the reference class inside C2).</td></tr>
+</tbody>
+</table>
+</div>
+<p><b>Why correlated inputs are a problem.</b> If two inputs tend to move together, a regression cannot tell which one deserves the credit. Its estimates then swing around from sample to sample; this is called multicollinearity. A company's own growth and its peers' growth do move together: across <span data-draw="sv" data-source="fc_facts" data-field="value" data-where="id=panel_rows" data-fmt="int"></span> comp-quarters their correlation is <span data-draw="sv" data-source="fc_facts" data-field="value" data-where="id=corr_own_peer" data-fmt="r2"></span> (1 would mean they move in lockstep).</p>
+<p><b>How the model avoids it.</b> Momentum + peers does not put both growth rates side by side. It splits a company's growth into two pieces: <i>own growth = peers' growth + lead</i>. Peers' growth is passed through as it is, with its weight fixed at 1, so nothing is estimated for it. Only the lead gets a fitted number. With one fitted slope on one input, there is nothing for two inputs to fight over. After the split, the lead and peers' growth are only weakly related (correlation <span data-draw="sv" data-source="fc_facts" data-field="value" data-where="id=corr_lead_peer" data-fmt="r2"></span>).</p>
+<p><b>Why so few inputs.</b> We have about 20 estimated Databricks quarters and about 100 comp cases. Every input a model adds brings its own estimation noise, and with this little data the noise usually outweighs what the input adds. For the same reason, each of the 416 alternative-data tests added one signal at a time to a simple baseline.</p>
+</div>
+<div class="card" style="margin-top:var(--cds-gap-md)">
+<h3>Every variable: what it is, where it comes from, and where it is used</h3>
+<div class="tw" style="max-height:none">
+<table data-source="fc_vars" data-row-key="id">
+<thead><tr><th data-field="role">Role</th><th data-field="variable">Variable</th><th data-field="definition">Definition</th><th data-field="source">Source</th><th data-field="latest">Latest value</th><th data-field="used_in">Used in</th></tr></thead>
+<tbody data-draw="fc-vars"></tbody>
+</table>
+</div>
+</div>
+
+<h2 id="fc-models">4c · Models considered</h2>
+<div class="callout ok"><b>Conclusion:</b> every model is a simple rule or a one-input linear regression, and the base case is their median. They are simple on purpose: with this little data, simple models usually forecast better than complex ones, and a median of several usually beats any one of them. The model we would build next lets each company's lead fade at its own speed.</div>
+<div class="card">
+<h3>In plain terms: what each model does</h3>
+<div class="defs">
+<div><b>Median of six (C2), the base case</b>Each quarter, take the six forecasts below (with hold net-new also in its YoY form, NN, and growth fading at the reference-class pace, FADE) and use the middle one. No weights are fitted, so it cannot be tuned to the test.</div>
+<div><b>Hold growth (B1), "growth holds"</b>Next year's growth equals this year's. If Databricks grew 83% in the year to July, the forecast for the year to October is also about 83%. Nothing is fitted.</div>
+<div><b>Hold net-new (B2)</b>The dollars of run-rate added each quarter stay the same as in the latest quarter. Because the base keeps getting bigger, the growth rate slowly falls.</div>
+<div><b>Hold sequential growth (B3)</b>Quarter-on-quarter growth stays the same as in the latest quarter.</div>
+<div><b>Momentum + peers (M1), the downside</b>Start from how fast the peers are growing. Add Databricks' lead over them, shrunk the way leads have shrunk at other companies. On the comps, a lead keeps <span data-draw="sv" data-source="fc_facts" data-field="value" data-where="id=keep_h1" data-fmt="pct0"></span> of its size after one quarter, <span data-draw="sv" data-source="fc_facts" data-field="value" data-where="id=keep_h2" data-fmt="pct0"></span> after two and <span data-draw="sv" data-source="fc_facts" data-field="value" data-where="id=keep_h4" data-fmt="pct0"></span> after four.</div>
+</div>
+<p style="margin-top:var(--cds-gap-md)"><b>What type of model is each?</b></p>
+<ul>
+<li><b>Naive rules (B1, B2, B3).</b> These are the standard benchmark in forecasting. Any fancier model has to beat them on forecasts it did not see, or it is not worth using.</li>
+<li><b>A linear regression (M1).</b> Technically an autoregression: a variable predicted from its own earlier value. It predicts the lead a few quarters later from today's lead, fitted on <span data-draw="sv" data-source="fc_facts" data-field="value" data-where="id=pairs_h1" data-fmt="int"></span> comp observations pooled across companies.</li>
+<li><b>A state-space trend model (Step 2).</b> It tracks the rebuilt run-rate's underlying trend and gave the October nowcast we wrote down in advance.</li>
+<li><b>One-signal panel regressions (Steps 3–4).</b> A baseline plus one alternative-data series, pooled over comps. There were 416 of them, and none was adopted.</li>
+</ul>
+<p><b>What we did not build, and why.</b> Machine learning needs far more than about 100 cases. A Databricks-only time-series model would mostly learn the smoothing in our rebuild. Two other ideas were not considered until this review: growth that slows as a company gets bigger, which matters most for Jul 2027, and a bottom-up build, which is impossible without quarterly customer counts. The table lists every model, with its result or the reason it was not built.</p>
+</div>
+<div class="card" style="margin-top:var(--cds-gap-md)">
+<h3>Every model considered</h3>
+<div class="tw" style="max-height:none">
+<table data-source="fc_models" data-row-key="id">
+<thead><tr><th data-field="model">Model</th><th data-field="rule">Rule</th><th data-field="status">Status</th><th data-field="result">Result</th><th data-field="why">Why</th></tr></thead>
+<tbody data-draw="fc-models"></tbody>
+</table>
+</div>
+<p class="muted small">Error figures are the average miss in points of YoY growth, one / two quarters ahead.</p>
+</div>
+
+<h2 id="fc-valid">4d · How we validated</h2>
+<div class="callout ok"><b>Conclusion:</b> every score comes from forecasts a model could really have made at the time. It saw only data from before the forecast date, and every model was graded on the same cases. The comps, which report exact revenue, decide the winner; Databricks is the check.</div>
+<div class="card">
+<h3>In plain terms: grade a forecaster on predictions made in advance</h3>
+<p>You would not judge a weather forecaster by asking them to explain yesterday's weather. You would ask what they predicted on Monday for Tuesday, and whether they were right. We test models the same way. Go back in time, show a model only what was known then, let it forecast, and compare the forecast with what actually happened. Then repeat this many times.</p>
+<ol class="steps">
+<li><b>Pick the test subjects.</b> Databricks is private, so its past quarters are our own rebuild. Testing only on it would partly test the rebuild. The main test therefore uses <span data-draw="sv" data-source="fc_facts" data-field="value" data-where="id=n_comps" data-fmt="int"></span> public companies that report exact quarterly revenue: Snowflake, MongoDB, Datadog, Elastic and Confluent.</li>
+<li><b>Go back in time and freeze the clock.</b> Pick a past quarter-end, the "origin", and hide everything after it. Momentum + peers is the only model with fitted numbers, and it is refitted using only data from before the origin.</li>
+<li><b>Forecast.</b> From the origin, each model forecasts growth one and two quarters ahead. The one look ahead allowed is peers' growth one quarter ahead, because public peers report before Databricks discloses. That is exactly what we know today for the October nowcast. Beyond that, peers' growth is held flat.</li>
+<li><b>Unfreeze the clock and grade.</b> Compare each forecast with what actually happened (worked example below).</li>
+<li><b>Roll forward and repeat.</b> Move the origin forward one quarter and do it again. Each company needs three years of history first, so the origins run from <span data-draw="sv" data-source="fc_facts" data-field="value" data-where="id=first_origin"></span> to <span data-draw="sv" data-source="fc_facts" data-field="value" data-where="id=last_origin"></span>. That gives <span data-draw="sv" data-source="fc_facts" data-field="value" data-where="id=cases_h1" data-fmt="int"></span> one-quarter and <span data-draw="sv" data-source="fc_facts" data-field="value" data-where="id=cases_h2" data-fmt="int"></span> two-quarter forecasts per model. This is called a rolling-origin backtest, the standard test for time series.</li>
+<li><b>Keep the race fair.</b> Every model is graded on exactly the same company and date pairs. If one model cannot forecast a case, no model is graded on it, so no model can look good by skipping hard quarters.</li>
+<li><b>Grade on three things:</b> how far off a model is, whether it misses in the same direction, and whether its ranges are honest (defined below).</li>
+</ol>
+</div>
+<div class="card" style="margin-top:var(--cds-gap-md)">
+<h3>Worked example: Snowflake, forecasting from January 2024</h3>
+<div class="tw" style="max-height:none">
+<table data-source="fc_example" data-row-key="id">
+<thead><tr><th data-field="model">Model</th><th data-field="h">Forecast for</th><th class="r" data-field="forecast_pct">Forecast YoY growth</th><th class="r" data-field="actual_pct">What happened</th><th class="r" data-field="miss_pp">Miss</th></tr></thead>
+<tbody data-draw="fc-example"></tbody>
+</table>
+</div>
+<p class="muted small">One real case from the backtest. Each model saw only Snowflake's data up to January 2024 and the comps up to the same date. Every number here is one of the cases behind the error figures in 4e.</p>
+</div>
+<div class="card" style="margin-top:var(--cds-gap-md)">
+<h3>The three grades</h3>
+<div class="defs">
+<div><b>Error</b>The average miss, in points of growth, ignoring direction. In the example, hold growth forecast <span data-draw="sv" data-source="fc_example" data-field="forecast_pct" data-where="id=B1-h1" data-fmt="pct1"></span> against an actual <span data-draw="sv" data-source="fc_example" data-field="actual_pct" data-where="id=B1-h1" data-fmt="pct1"></span>: a miss of about <span data-draw="sv" data-source="fc_example" data-field="miss_pp" data-where="id=B1-h1" data-fmt="text"></span> points. Lower is better.</div>
+<div><b>Bias</b>Whether a model keeps missing the same way. We average actual minus forecast, keeping the sign. Near zero is good. A large positive number means the model keeps guessing too low.</div>
+<div><b>Coverage</b>Whether the ranges are honest. When a model says "80% chance the answer is in this range", the answer should land inside about 8 times in 10. Each range is built only from misses the model made before that date, and only once it has at least 20 of them.</div>
+</div>
+</div>
+<div class="card" style="margin-top:var(--cds-gap-md)">
+<h3>Then the Databricks check, and what we deliberately did not do</h3>
+<ul>
+<li><b>The Databricks check.</b> The same steps run on Databricks' rebuilt history: <span data-draw="sv" data-source="fc_facts" data-field="value" data-where="id=dbx_h1" data-fmt="int"></span> one-quarter and <span data-draw="sv" data-source="fc_facts" data-field="value" data-where="id=dbx_h2" data-fmt="int"></span> two-quarter origins, each repeated on all 4,000 rebuilt versions of its history. The comps pick the winner; this check asks whether the winner also works on Databricks. Here it did not (4f).</li>
+<li><b>No random cross-validation.</b> Shuffling quarters into random test groups lets a model learn from the future, so it looks better than it is.</li>
+<li><b>No tuning to the test.</b> The models and the rule for picking a winner were written down before any test ran (research/step5_plan.md).</li>
+<li><b>A limit to keep in mind.</b> Neighbouring forecasts overlap: YoY growth for one quarter shares three quarters with the next. The <span data-draw="sv" data-source="fc_facts" data-field="value" data-where="id=cases_h1" data-fmt="int"></span> forecasts therefore behave more like the <span data-draw="sv" data-source="fc_facts" data-field="value" data-where="id=dates_h1" data-fmt="int"></span> distinct dates, or fewer. Significance tests group by date, and gaps under about 1 point should be read as noise.</li>
+</ul>
+</div>
+
+<h2 id="fc-results">4e · Results</h2>
+<div class="callout"><b>Conclusion:</b> on the five comps, momentum + peers was the most accurate model but the least accurate on Databricks, where it guessed too low almost every time. Growth holds was nearly as good on the comps and showed no lean on Databricks, but on five comps the gaps were small enough to be luck. The registered contest on 36 companies settles it: the median of six (C2) beats every single model, clearly, and is level with growth holds on Databricks.</div>
+<div class="card">
+<h3>The registered contest: 36 fast-growing software companies, then Databricks</h3>
+<p><b>Approach.</b> The reference class is every SEC filer in software (SIC 7370-7379) whose revenue in some quarter was at least $250M (a $1B run-rate) and up 30% or more on a year earlier, kept if it sells software or cloud infrastructure mainly to businesses. That tag was set from the company's name and industry code only, before any growth path was looked at (36 companies; 173 one-quarter and 159 two-quarter cases on 42 and 39 dates). Each model forecasts from each origin using only earlier data, the same rolling-origin rule as 4d. The rule, written down before scoring (research/direction_contest.md): growth holds stays the base case unless another model beats it on the reference class with p &lt; 0.05 at both horizons and is no more than 1 point worse on Databricks at both. If several qualify, the lowest average reference-class error wins.</p>
+<div class="tw" style="max-height:none">
+<table data-source="fc_contest" data-row-key="id">
+<thead><tr><th data-field="model">Model</th><th class="r" data-field="rc_mae_h1">Reference class, 1q</th><th class="r" data-field="rc_mae_h2">Reference class, 2q</th><th class="r" data-field="dbx_mae_h1">Databricks, 1q</th><th class="r" data-field="dbx_mae_h2">Databricks, 2q</th><th class="r" data-field="rc_bias_h1">Bias, reference class 1q</th><th class="r" data-field="dbx_bias_h1">Bias, Databricks 1q</th></tr></thead>
+<tbody data-draw="fc-contest"></tbody>
+</table>
+</div>
+<p class="muted small">Mean absolute error in log points of YoY growth; bold is the lowest in each column. Bias is actual minus forecast: negative means the model guessed too high. Databricks columns: 21 and 20 origins on the rebuilt history, median across the 4,000 paths. The p-value row tests C2 against B1 with a Diebold-Mariano test (Newey-West variance, small-sample correction), losses averaged by calendar quarter first.</p>
+<p><b>Result.</b> C2 has the lowest reference-class error at both horizons, and beats growth holds with p = 0.002 and p &lt; 0.001. On Databricks it is level with growth holds (p = 0.87 and 0.61). Momentum + peers is still too low on Databricks even when fitted on the wider class.</p>
+</div>
+<div class="card">
+<h3>Average miss by model: comps (open circle) against Databricks (filled dot)</h3>
+<div class="chart dash-skeleton" data-draw="fc-errs" data-source="fc_diag" role="img" aria-label="Mean absolute error of each model on comps and on Databricks, one and two quarters ahead" style="min-height:200px"></div>
+<p class="muted small">How to read it: each row is a model, and further left is better. A long line between the circle and the dot means the model behaves very differently on Databricks than on the comps, which is a warning sign. Hover for each model's lean and how often it guessed too low on Databricks.</p>
+</div>
+<div class="grid" style="margin-top:var(--cds-gap-md)">
+<div class="card">
+<h3>One quarter ahead: what each model predicted for Databricks at the time</h3>
+<div class="chart dash-skeleton" data-draw="fc-path" data-h="1" data-source="fc_path" role="img" aria-label="Rebuilt Databricks YoY growth against the one-quarter-ahead forecasts of hold growth and momentum plus peers" style="min-height:280px"></div>
+<div class="legend"><span><i class="sw" style="background:var(--color-fg)"></i>What happened (rebuilt)</span><span><i class="sw" data-sw="0"></i>Hold growth (dashed)</span><span><i class="sw" data-sw="2"></i>Momentum + peers (dotted)</span></div>
+</div>
+<div class="card">
+<h3>Two quarters ahead</h3>
+<div class="chart dash-skeleton" data-draw="fc-path" data-h="2" data-source="fc_path" role="img" aria-label="Rebuilt Databricks YoY growth against the two-quarter-ahead forecasts of hold growth and momentum plus peers" style="min-height:280px"></div>
+<div class="legend"><span><i class="sw" style="background:var(--color-fg)"></i>What happened (rebuilt)</span><span><i class="sw" data-sw="0"></i>Hold growth (dashed)</span><span><i class="sw" data-sw="2"></i>Momentum + peers (dotted)</span></div>
+</div>
+</div>
+<p class="muted small">How to read them: the black line is what happened, and the other lines are what each model predicted one or two quarters earlier. The dotted momentum + peers line sits below the black line almost everywhere: it guessed too low again and again. The dashed hold-growth line lags behind turns but misses in both directions.</p>
+<div class="card" style="margin-top:var(--cds-gap-md)">
+<h3>Every model, every grade</h3>
+<div class="tw" style="max-height:none">
+<table data-source="fc_diag" data-row-key="id">
+<thead><tr><th data-field="model">Model</th><th class="r" data-field="h">Quarters ahead</th><th class="r" data-field="comps_mae_pp">Comps error</th><th class="r" data-field="comps_bias_pp">Comps bias</th><th class="r" data-field="comps_cov80_pct">Comps 80% coverage</th><th class="r" data-field="dbx_mae_pp">Databricks error</th><th class="r" data-field="dbx_bias_pp">Databricks bias</th><th class="r" data-field="dbx_too_low">Too low</th><th class="r" data-field="dbx_cov80_pct">Databricks 80% coverage</th><th class="r" data-field="comps_cov80_cal_pct">Comps coverage, widened</th><th class="r" data-field="dbx_cov80_cal_pct">Databricks coverage, widened</th></tr></thead>
+<tbody data-draw="fc-diag"></tbody>
+</table>
+</div>
+<p class="muted small">How to read it:</p>
+<ul class="muted small">
+<li><b>Error:</b> average miss in points of growth; lower is better.</li>
+<li><b>Bias:</b> average of actual minus forecast. Positive means the model usually guessed too low.</li>
+<li><b>Too low:</b> how many times out of N the model guessed too low. A model with no lean does this about half the time.</li>
+<li><b>80% coverage:</b> how often the outcome landed in the model's 80% range. It should be about 80%.</li>
+<li><b>Widened:</b> coverage after stretching the ranges (4g). Only the two models used in the forecast are widened.</li>
+</ul>
+<p class="muted small">The average of hold growth and momentum + peers was worked out after the choice, as a diagnostic only.</p>
+</div>
+
+<h2 id="fc-choice">4f · The choice: how the base case was picked, twice</h2>
+<div class="callout ok"><b>Conclusion:</b> the base case is C2, picked by a rule written down before the contest was scored. It replaces growth holds, which we had chosen by judgement after the first rule's pick, momentum + peers, kept guessing too low on Databricks. Both earlier answers stay on the page: growth holds as the upside reference, momentum + peers as the downside.</div>
+<p><b>Round 2 (Dec 6, 2026, registered).</b> Growth holds needed a record quarter about 25% above the last, and the five-comp backtest could not tell the models apart. So we registered a contest on a wider reference class (4e) with a fixed decision rule and significance test. C2 met every condition. The contest ran after the first results were known, so it is not blind; but the reference class was screened by fixed SEC criteria and the rule was committed before scoring. The text below records round 1.</p>
+<ul>
+<li><b>What the rule said.</b> Momentum + peers would be the base case if it beat all three simple rules on the comps, both one and two quarters ahead. It did, by <span data-draw="sv" data-source="fc_facts" data-field="value" data-where="id=gain_h1" data-fmt="r2"></span> and <span data-draw="sv" data-source="fc_facts" data-field="value" data-where="id=gain_h2" data-fmt="r2"></span> points. That margin is tiny. A t statistic measures how sure we can be that a gap is real, and the usual bar is about 2. Here it is only <span data-draw="sv" data-source="fc_facts" data-field="value" data-where="id=t_h1" data-fmt="r2"></span> and <span data-draw="sv" data-source="fc_facts" data-field="value" data-where="id=t_h2" data-fmt="r2"></span>, so the win could easily be luck.</li>
+<li><b>What the Databricks check showed.</b> Momentum + peers guessed too low <span data-draw="sv" data-source="fc_diag" data-field="dbx_too_low" data-where="id=M1-h1" data-fmt="int"></span> times out of <span data-draw="sv" data-source="fc_diag" data-field="dbx_origins" data-where="id=M1-h1" data-fmt="int"></span>, by <span data-draw="sv" data-source="fc_diag" data-field="dbx_bias_pp" data-where="id=M1-h1"></span> points on average (<span data-draw="sv" data-source="fc_diag" data-field="dbx_bias_pp" data-where="id=M1-h2"></span> points two quarters ahead). That is not bad luck; it is a model whose key assumption does not fit this company. Even a version corrected for its own past misses did no better than hold growth.</li>
+<li><b>Why hold growth.</b> It guessed too low <span data-draw="sv" data-source="fc_diag" data-field="dbx_too_low" data-where="id=B1-h1" data-fmt="int"></span> times out of <span data-draw="sv" data-source="fc_diag" data-field="dbx_origins" data-where="id=B1-h1" data-fmt="int"></span>, about half, so it shows no lean on Databricks. It was the most accurate there two quarters ahead. And as the simplest possible model, it cannot have been tuned to the test.</li>
+<li><b>What breaking the rule costs.</b> We chose after seeing the Databricks results, which is exactly what writing the rule down was meant to prevent. To be open about it, both answers are published, the downside is the original rule's answer, and the change is logged in DECISIONS.md (decided 2026-12-06).</li>
+</ul>
+
+<h2 id="fc-out">4g · The forecast</h2>
+<div class="callout ok"><b>Conclusion:</b> the base case puts Databricks' run-rate at about $8.44B (+76%, 80% range $7.84-8.93B) at Oct 31 2026 and $9.50B (+73%, $8.28-10.25B) at Jan 31 2027. That needs about $1.04B of net-new in the October quarter, just above the record. If growth holds, it is $8.66B and $9.93B; if the lead fades like peers' leads did, $8.39B and $9.23B. The trend-only nowcast for October that we wrote down in advance ($8.53B) sits inside the base range. For Jul 31 2027, an extrapolation, read the span from $11.5B (lead fades) to $13.4B (growth holds); the base case is $12.0B.</div>
+<div class="card">
+<h3>Run-rate: rebuilt history and forecast</h3>
+<div class="chart tall dash-skeleton" data-draw="fc-fan" data-source="fc_fan" role="img" aria-label="Databricks run-rate, rebuilt history from 2023 and forecast to July 2027, with base-case ranges and the downside path" style="min-height:360px"></div>
+<div class="legend"><span><i class="sw" data-sw="0"></i>Base: median of six, C2 (dashed; bands are the 50% and 80% ranges)</span><span><i class="sw" data-sw="1"></i>Growth holds, B1 (dash-dot)</span><span><i class="sw" data-sw="2"></i>Downside: lead fades like peers (dotted)</span><span><i class="sw" style="background:var(--color-fg)"></i>Quarter ends near a disclosure</span></div>
+<p class="muted small">How to read it:</p>
+<ul class="muted small">
+<li><b>Solid line:</b> the rebuilt history.</li>
+<li><b>Dashed line:</b> the base case. The darker band is where the middle half of outcomes should fall, and the lighter band is where 8 in 10 should fall.</li>
+<li><b>Dotted line:</b> the downside.</li>
+<li><b>Shaded area on the right:</b> an extrapolation, not a tested forecast.</li>
+</ul>
+<p class="muted small">The bands were too narrow in testing, so they have been widened until they held the outcome 80% of the time on the comps (rule written down first). On Databricks, the widened bands held it <span data-draw="sv" data-source="fc_diag" data-field="dbx_cov80_cal_pct" data-where="id=B1-h1" data-fmt="pct0"></span> of the time one quarter ahead and <span data-draw="sv" data-source="fc_diag" data-field="dbx_cov80_cal_pct" data-where="id=B1-h2" data-fmt="pct0"></span> two quarters ahead. The downside's bands were not widened: on the comps they already held 80%, and its problem on Databricks is a lean, not width. For Jul 2027, read the two lines as a span rather than the base case alone.</p>
+</div>
+<div class="card" style="margin-top:var(--cds-gap-md)">
+<h3>Net-new ARR: how much each forecast needs Databricks to add</h3>
+<div class="chart dash-skeleton" data-draw="fc-netnew" data-source="fc_netnew" role="img" aria-label="Quarterly net-new ARR, rebuilt history and the base and downside forecasts for the October and January quarters" style="min-height:260px"></div>
+<div class="legend"><span><i class="sw" data-sw="0"></i>Rebuilt history, then base case C2 (lighter)</span><span><i class="sw" data-sw="2"></i>Downside</span><span><i class="sw" data-sw="1"></i>Growth holds</span></div>
+<p class="muted small">Net-new ARR is the run-rate added in one quarter; whiskers show the 80% range. The base case needs about $1.04B in the October quarter, just above the record (the latest added about $1.00B). Keeping growth at 81% would need about $1.26B, because the October quarter a year ago was unusually strong. The downside is close to Databricks adding what it added recently.</p>
+</div>
+<div class="card" style="margin-top:var(--cds-gap-md)">
+<h3>Scenarios</h3>
+<div class="tw" style="max-height:none">
+<table data-source="fc_scen" data-row-key="id">
+<thead><tr><th data-field="fiscal_quarter">Quarter</th><th data-field="scenario">Scenario</th><th class="r" data-field="run_rate">Run-rate</th><th class="r" data-field="yoy_pct">YoY</th><th class="r" data-field="net_new">Net-new</th><th data-field="net_new_basis">Net-new basis</th><th data-field="description">What it means</th></tr></thead>
+<tbody data-draw="fc-scen"></tbody>
+</table>
+</div>
+<p class="muted small">Bear and bull are 1-in-10 bad and good outcomes, using the widened ranges. Fiscal quarters: Q3 FY27 ends Oct 31 2026, Q4 FY27 ends Jan 31 2027 and Q2 FY28 ends Jul 31 2027.</p>
+</div>
+<div class="card" style="margin-top:var(--cds-gap-md)">
+<h3>Signposts: how we will know which scenario is playing out</h3>
+<div class="tw" style="max-height:none">
+<table data-source="fc_sign" data-row-key="id">
+<thead><tr><th data-field="signpost">Signpost</th><th data-field="bull_if">Points to bull if</th><th data-field="bear_if">Points to bear if</th><th data-field="reading">Latest reading</th><th data-field="lean">Leans</th></tr></thead>
+<tbody data-draw="fc-sign"></tbody>
+</table>
+</div>
+<p class="muted small">Signposts are things we can watch over the coming months. Each has a rule for what counts as good or bad news, written before the forecast ran. The alternative data shows up here rather than in the numbers, because none of it improved the forecast in testing (decision a). Today two lean bull, one bear and one neutral, so there is no clear lean.</p>
+</div>
+
+<h2 id="fc-skeptic">4h · What a sceptic would ask</h2>
+<div class="callout"><b>Conclusion:</b> the biggest open issue was that the first base case needed Databricks to add about 25% more run-rate in a quarter than it ever has; the registered contest replaced it with C2, which needs a quarter just above the record. The ranges, which were too narrow, have been widened under a rule written down first, and Jul 2027 is shown as a span from the downside to the base.</div>
+<div class="card">
+<p>These are the questions a sceptical investment committee would ask, each with our honest answer. "High" means the issue could change the call; "Medium" means it changes how much to trust it; "Low" means it is worth knowing but unlikely to matter.</p>
+<div class="tw" style="max-height:none">
+<table data-source="fc_checks" data-row-key="id">
+<thead><tr><th data-field="issue">Issue</th><th data-field="severity">Severity</th><th data-field="evidence">Evidence</th><th data-field="what_we_did">What we did</th><th data-field="open">Still open</th></tr></thead>
+<tbody data-draw="fc-checks"></tbody>
+</table>
+</div>
+<p class="muted small">Code: src/models/forecast.py (models, backtest, forecast) and src/models/forecast_diagnostics.py (the checks on this tab). Notes: research/step5_plan.md (written before fitting) and research/step5_results.md.</p>
+</div>
+</section>

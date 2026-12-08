@@ -1,0 +1,8 @@
+id,combination,members,how,note,cases_h1,mae_h1,cases_h2,mae_h2
+C2,"Median of six (C2, base case)","B1, B2, B3, NN, M1, FADE",median,Registered,173,7.35,159,10.88
+mean6,Mean of six,"B1, B2, B3, NN, M1, FADE",mean,Not registered,173,8.31,159,13.38
+med5,Median of five (drop NN),"B1, B2, B3, M1, FADE",median,Not registered; NN dropped only because it scored worst,173,7.23,159,10.33
+mean5,Mean of five (drop NN),"B1, B2, B3, M1, FADE",mean,Not registered; NN dropped only because it scored worst,173,7.27,159,11.31
+med3,"Median of B1, M1, FADE","B1, M1, FADE",median,Not registered,173,8.64,159,13.14
+C1,"Mean of B1, M1, FADE (C1)","B1, M1, FADE",mean,Registered,173,8.52,159,12.85
+B1,Growth holds (B1),B1,mean,Registered; the benchmark,173,8.59,159,14.48

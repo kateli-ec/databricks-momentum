@@ -1,0 +1,9 @@
+n,signal,construction,source,role
+1,SQL / integration adoption,"sql-connector + sqlalchemy + dbt-databricks, deflated by total PyPI",PyPI,Model (core)
+2,Share vs competitors,Signal 1 / snowflake-connector-python and / google-cloud-bigquery,PyPI,Model (core)
+3,Developer platform usage,databricks-connect + databricks-sdk net of mlflow-skinny,PyPI,Model
+4,AI product basket,"databricks-agents, -langchain, -openai, -vectorsearch, -mcp",PyPI,Dashboard (product mix)
+5,Lakebase basket,"@databricks/lakebase, @neondatabase/serverless, neonctl",npm,Dashboard (product mix)
+6,Open roles by department and region,"Greenhouse board, weekly snapshots from Dec 2026",Greenhouse,Dashboard only
+7,Search interest vs Snowflake,Google Trends topic IDs (not raw words),Google Trends,Supporting
+8,Category control,Snowflake / Datadog / MongoDB revenue growth; hyperscaler growth,SEC EDGAR,Model covariate

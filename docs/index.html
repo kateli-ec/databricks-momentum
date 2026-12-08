@@ -1,0 +1,61 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Databricks: revenue momentum and outlook</title><meta name="description" content="An alternative-data package and run-rate forecast for Databricks, built from free public sources.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%20viewBox%3D'0%200%2032%2032'%3E%3Crect%20width%3D'32'%20height%3D'32'%20rx%3D'7'%20fill%3D'%231d1c1a'%2F%3E%3Cpath%20d%3D'M7%2022%20L13%2015%20L18%2018%20L25%209'%20fill%3D'none'%20stroke%3D'%23f5f3ee'%20stroke-width%3D'3'%20stroke-linecap%3D'round'%20stroke-linejoin%3D'round'%2F%3E%3C%2Fsvg%3E"><link rel="stylesheet" href="assets/site.css"></head>
+<body class="landing">
+<header class="topbar"><div class="in">
+<a class="brand" href="index.html"><span class="mark" aria-hidden="true"></span>Databricks momentum</a>
+<nav aria-label="Site"><a href="investor/index.html"><span class="lg">Investor dashboard</span><span class="sm">Investor</span></a><a href="methods/index.html">Methods</a><a href="index.html#downloads">PDFs</a><a href="https://github.com/kateli-ec/databricks-momentum" class="gh">GitHub</a></nav>
+</div></header>
+<main>
+<section class="hero"><div class="in">
+<p class="eyebrow">Alternative data and a run-rate forecast · data to October 31 2026</p>
+<h1>Databricks is <em>decelerating gently</em> from a record pace</h1>
+<p class="lede">Run-rate growth slows from 83% in July 2026 to about 73% by January 2027, with run-rate near $9.50B. The base case needs about $1.00B added per quarter, at or just above the July record, so the slowdown is mostly the larger base.</p>
+<div class="tiles">
+<div class="tile"><div class="v">$7.41B</div><div class="l">Run-rate, July 2026 · up 83% (rebuilt)</div></div>
+<div class="tile"><div class="v">$1.00B</div><div class="l">Added in the quarter to July 2026, a record</div></div>
+<div class="tile"><div class="v">$8.44B</div><div class="l">Base case, October 2026 · up 76%</div></div>
+<div class="tile"><div class="v">$9.50B</div><div class="l">Base case, January 2027 · up 73%</div></div>
+</div>
+</div></section>
+
+<section class="dashes"><div class="in">
+<h2>Two dashboards</h2>
+<div class="dgrid">
+<article class="dcard">
+<a class="shot" href="investor/index.html"><img src="assets/investor.png" alt="Preview of the Investor dashboard" loading="lazy" width="1240" height="760"></a>
+<div class="body"><h3><a href="investor/index.html">Investor dashboard</a></h3><p>The answer for a deal team: the call, why growth lasts, what would change our view, and why to trust the numbers.</p><ul><li>The call: run-rate now, October and January, and three cases</li><li>Growth drivers: retention, new products, share gains</li><li>What to watch: five readings with thresholds fixed in advance</li></ul>
+<div class="actions"><a class="btn" href="investor/index.html">Open dashboard <span aria-hidden="true">→</span></a><a class="btn ghost" href="pdf/databricks-investor-dashboard.pdf">PDF</a></div></div>
+</article>
+<article class="dcard">
+<a class="shot" href="methods/index.html"><img src="assets/methods.png" alt="Preview of the Methods dashboard" loading="lazy" width="1240" height="760"></a>
+<div class="body"><h3><a href="methods/index.html">Methods dashboard</a></h3><p>The workings for a technical reader: how the history was rebuilt, how every signal tested and how the model was chosen.</p><ul><li>The run-rate rebuild and its validation</li><li>416 alternative-data tests and their results</li><li>The model contest and its back-tests</li></ul>
+<div class="actions"><a class="btn" href="methods/index.html">Open dashboard <span aria-hidden="true">→</span></a><a class="btn ghost" href="pdf/databricks-methods-dashboard.pdf">PDF</a></div></div>
+</article>
+</div>
+</div></section>
+
+<section class="how"><div class="in">
+<h2>How it was built</h2>
+<div class="cols">
+<div><span class="num">1</span><h3>Free public signals</h3><p>Package downloads, desktop installs, dbt adapters, GitHub, Hacker News, SEC filings that name Databricks, and its job board, each mapped to the business driver it should reflect. 416 tests, all out of sample and without look-ahead. One signal helped at the margin, so signals monitor the call rather than drive it.</p></div>
+<div><span class="num">2</span><h3>A rebuilt run-rate history</h3><p>Databricks is private and states its run-rate as rounded floors at irregular dates. We drew 4,000 monthly histories consistent with all 28 statements it re-read and with annual revenue. Tested on Snowflake, where the truth is known, the method was off by 1.3% on average, against 6.1% for straight lines through the statements.</p></div>
+<div><span class="num">3</span><h3>A model chosen in advance</h3><p>The base case is the median of six simple models. A rule written before scoring picked it, on 36 listed software companies at the same stage (173 one-quarter cases). Ranges are widened until back-tests catch the outcome about 80% of the time.</p></div>
+</div>
+</div></section>
+
+<section class="dl" id="downloads"><div class="in">
+<h2>PDF versions</h2>
+<div class="dlrow">
+<a class="dlcard" href="pdf/databricks-investor-dashboard.pdf"><span class="ext">PDF</span><span><b>Investor dashboard</b><small>All four tabs, print layout</small></span></a>
+<a class="dlcard" href="pdf/databricks-methods-dashboard.pdf"><span class="ext">PDF</span><span><b>Methods dashboard</b><small>All tabs with workings expanded</small></span></a>
+<a class="dlcard" href="https://github.com/kateli-ec/databricks-momentum"><span class="ext">Code</span><span><b>Repository</b><small>Code, data snapshots, tests, decision log</small></span></a>
+</div>
+<p class="note">This public version leaves out the revenue chart supplied confidentially with the case. It was only ever a check on the rebuild, never a model input.</p>
+</div></section>
+</main>
+<footer class="site"><div class="in">
+<span>Built from free public sources: company press releases, SEC filings, package downloads, GitHub and Hacker News.</span>
+<span><a href="https://github.com/kateli-ec/databricks-momentum">Code and data</a> · <a href="index.html#downloads">PDF versions</a></span>
+</div></footer>
+</body></html>

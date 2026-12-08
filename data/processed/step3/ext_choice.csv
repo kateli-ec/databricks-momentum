@@ -1,0 +1,3 @@
+family,variant,lead,target,kind,n_forecasts,n_comps_tested,mae_base_pp,mae_signal_pp,ratio,comps_better,per_comp,passes
+npm,share_peers,0,qoq,relative,17,5,2.6437847245801667,2.582854542707496,0.9769534254032932,4,CFLT 2.2->2.1; DDOG 1.4->1.3; ESTC 1.9->1.8; MDB 3.6->3.6; SNOW 3.9->3.8,True
+npm,share_peermed,0,yoy,relative,4,4,3.761690257952573,3.6624165522844336,0.9736092823011504,3,DDOG 0.3->0.3; ESTC 2.4->2.2; MDB 5.2->5.0; SNOW 7.1->7.2,True
