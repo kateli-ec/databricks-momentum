@@ -154,7 +154,7 @@ def main():
     sc["run_rate"] *= M
     sc["net_new"] *= M
     PLAIN = {"Bear": "Low edge of the base case's 80% range, not a separate case: net-new well below the recent pace for two quarters, as in a sharp cut in customer spending. Each column is its own percentile across the 4,000 histories, so the row is not one path",
-             "Base": "Median of six simple models (C2): growth cools slightly, net-new just above the record",
+             "Base": "Median of six forecasting models (C2): growth cools slightly, net-new just above the record",
              "Bull": "High edge of the base case's 80% range, not a separate case: net-new well above the record. Each column is its own percentile, so the row is not one path",
              "Growth holds": "YoY growth stays at its July rate (B1, the former base case): needs a record quarter about 25% above the last",
              "Lead fades like peers": "Databricks' lead over its peers shrinks at the pace the comps' leads did (the rule written in advance)"}
