@@ -32,6 +32,7 @@
     const y = d3.scaleLinear().domain([lo, hi * 1.1]).nice().range([H - m.b, m.t]);
     const svg = mk(W, H, el.getAttribute('aria-label'));
     yGrid(svg, y, m, W, (v) => v + '%', 4);
+    S1.yTitle(svg, 'Points of year-over-year growth');
     const years = d.filter((r, i) => i === 0 || r.period_end.slice(0, 4) !== d[i - 1].period_end.slice(0, 4));
     const few = d.length <= 8, lab = (v) => d3.utcFormat("%b '%y")(S1.date(v));
     svg.append('g').attr('transform', `translate(0,${H - m.b})`).call(d3.axisBottom(x).tickValues(few ? d.map((r) => r.period_end) : years.map((r) => r.period_end)).tickFormat((v) => few ? lab(v) : v.slice(0, 4)).tickSize(0)).call(S1.axisStyle).call((g) => g.select('.domain').remove());
@@ -88,6 +89,7 @@
     const y = d3.scaleLinear().domain([100, d3.max(d, (r) => r.v) + 5]).nice().range([H - m.b, m.t]);
     const svg = mk(W, H, el.getAttribute('aria-label'));
     yGrid(svg, y, m, W, (v) => v + '%', 5); xAxis(svg, x, H, m, W);
+    S1.yTitle(svg, 'Net revenue retention (%)');
     const t = S1.tip(el);
     const by = d3.group(d, (r) => r.entity);
     const ends = [];
@@ -139,6 +141,7 @@
     const y = d3.scaleLinear().domain(d3.extent(d, (r) => r.v)).nice().range([H - m.b, m.t]);
     const svg = mk(W, H, el.getAttribute('aria-label'));
     yGrid(svg, y, m, W, (v) => v + '%', 4); xAxis(svg, x, H, m, W);
+    S1.yTitle(svg, 'Gross margin (%)');
     const t = S1.tip(el);
     const ends = [];
     d3.group(d, (r) => r.entity).forEach((p, e) => {
@@ -174,6 +177,7 @@
     const y = d3.scaleLinear().domain([0, (d3.max(d, (r) => r.v) || 1) * 1.12]).nice().range([H - m.b, m.t]);
     const svg = mk(W, H, el.getAttribute('aria-label'));
     yGrid(svg, y, m, W, (v) => v + '%', 4); xAxis(svg, x, H, m, W);
+    S1.yTitle(svg, 'Share of SEC filers naming Databricks (%)');
     const by = d3.group(d, (r) => r.entity);
     show.slice().reverse().forEach((e) => {
       const p = (by.get(e) || []).sort((a, b) => a.d - b.d); if (!p.length) return;
@@ -235,6 +239,7 @@
     const y = d3.scaleLinear().domain([0, d3.max(d, (r) => r.v) * 1.1]).nice().range([H - m.b, m.t]);
     const svg = mk(W, H, el.getAttribute('aria-label'));
     yGrid(svg, y, m, W, (v) => d3.format(',')(v), 4); xAxis(svg, x, H, m, W);
+    S1.yTitle(svg, 'Public GitHub owners');
     L.forEach(([k, ci, , w]) => { const p = d.filter((r) => r.metric === k).sort((a, b) => a.d - b.d); if (!p.length) return;
       svg.append('path').datum(p).attr('fill', 'none').style('stroke', C(ci)).attr('stroke-width', w).attr('d', d3.line().x((r) => x(r.d)).y((r) => y(r.v)));
       const l = p[p.length - 1]; svg.append('text').attr('x', x(l.d) + 5).attr('y', y(l.v) + 4).style('fill', C(ci)).style('font-size', '11px').style('font-weight', 600).text(d3.format(',')(l.v)); });
@@ -330,6 +335,7 @@
     const y = d3.scaleLinear().domain([0, d3.max(d, (r) => r.share_pct) * 1.15]).nice().range([H - m.b, m.t]);
     const svg = mk(W, H, el.getAttribute('aria-label'));
     yGrid(svg, y, m, W, (v) => v + '%', 4); xAxis(svg, x, H, m, W);
+    S1.yTitle(svg, 'Databricks share of downloads (%)');
     [['Linux', 0, 'Linux (servers, pipelines)'], ['Desktop', 2, 'Windows and macOS']].forEach(([k, ci, nm]) => {
       const p = d.filter((r) => r.system === k).sort((a, b) => a.dt - b.dt);
       svg.append('path').datum(p).attr('fill', 'none').style('stroke', C(ci)).attr('stroke-width', k === 'Linux' ? 2.4 : 1.8).attr('d', d3.line().x((r) => x(r.dt)).y((r) => y(r.share_pct)));
@@ -356,6 +362,7 @@
     const y = logy ? d3.scaleLog().domain([d3.min(d, (r) => r.v) * 0.8, d3.max(d, (r) => r.v) * 1.2]).range([H - m.b, m.t]) : d3.scaleLinear().domain([0, d3.max(d, (r) => r.v) * 1.1]).nice().range([H - m.b, m.t]);
     const svg = mk(W, H, el.getAttribute('aria-label'));
     svg.append('g').attr('class', 'grid').attr('transform', `translate(${m.l},0)`).call((logy ? d3.axisLeft(y).tickValues([50, 100, 200, 500, 1000, 2000, 5000, 10000].filter((v) => v >= y.domain()[0] && v <= y.domain()[1])) : d3.axisLeft(y).ticks(4)).tickSize(-(W - m.l - m.r)).tickFormat(logy ? d3.format('~s') : (v) => v + '%')).call((g) => g.select('.domain').remove()).call(S1.axisStyle);
+    S1.yTitle(svg, logy ? 'Downloads, indexed to Q4 FY25 = 100 (log scale)' : 'Share of Databricks downloads (%)');
     svg.append('g').attr('transform', `translate(0,${H - m.b})`).call(d3.axisBottom(x).ticks(W < 460 ? 3 : 6).tickFormat(d3.utcFormat("%b '%y"))).call(S1.axisStyle);
     const LC = { 'AI': 0, 'SQL and BI': 1, 'Platform tooling': 3 };
     const ends = [];

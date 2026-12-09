@@ -70,6 +70,7 @@
     const y = d3.scaleLinear().domain([0, Math.max(90, d3.max(d, (r) => +r.dbx_yoy_pct) * 1.05)]).range([H - m.b, m.t]);
     const svg = mk(W, H, "Databricks' rebuilt YoY growth, peers' revenue growth and the gap between them, by quarter");
     yGrid(svg, y, m, W, (v) => v + '%', 5);
+    S1.yTitle(svg, 'Growth, year over year (%)');
     svg.append('g').attr('transform', `translate(0,${H - m.b})`).call(d3.axisBottom(x).ticks(W < 520 ? 4 : 7).tickFormat(d3.utcFormat('%Y'))).call(S1.axisStyle);
     svg.append('path').datum(d).style('fill', C(2)).style('opacity', 0.2).attr('d', d3.area().x((r) => x(r.d)).y0((r) => y(+r.gap_p10)).y1((r) => y(+r.gap_p90)));
     const L = [['dbx_yoy_pct', 0, 2.6, 'Databricks'], ['peer_yoy_pct', 1, 1.8, 'Peers'], ['gap_p50', 2, 2.2, 'Gap']];
@@ -102,6 +103,7 @@
     const y = d3.scaleLinear().domain([0, d3.max(all, (r) => r.v) * 1.12]).nice().range([H - m.b, m.t]);
     const svg = mk(W, H, el.getAttribute('aria-label'));
     yGrid(svg, y, m, W, (v) => unit === 'x' ? v + '×' : v + '%', 4);
+    S1.yTitle(svg, ({ npm: 'Databricks share of npm SQL package downloads (%)', pypi: 'Share of client-library downloads (%)', dbt: 'Share of dbt adapter downloads (%)', desktop: 'Share of desktop downloads (%)', github: 'Share of new public repositories (%)', hn: 'Share of Hacker News mentions (%)', sec: 'Share of SEC filers naming each vendor (%)', hnjobs: 'Share of Hacker News job posts (%)', trends: 'Share of search interest (%)', wiki: 'Views relative to the median company article (×)' }[sig] || (unit === 'x' ? 'Ratio (×)' : 'Share (%)')));
     svg.append('g').attr('transform', `translate(0,${H - m.b})`).call(d3.axisBottom(x).ticks(W < 420 ? 3 : 5).tickFormat(d3.utcFormat('%Y'))).call(S1.axisStyle);
     const by = d3.group(all, (r) => r.entity);
     show.slice().reverse().forEach((e) => {
@@ -206,6 +208,7 @@
     const y = d3.scaleLinear().domain([0, d3.max(d, (r) => r.v) * 1.08 || 1]).nice().range([H - m.b, m.t]);
     const svg = mk(W, H, 'Federal prime contract awards naming Databricks by quarter, $M');
     yGrid(svg, y, m, W, (v) => '$' + v + 'M', 4);
+    S1.yTitle(svg, 'Contract awards ($M)');
     svg.append('g').attr('transform', `translate(0,${H - m.b})`).call(d3.axisBottom(x).ticks(W < 420 ? 4 : 8).tickFormat(d3.utcFormat('%Y'))).call(S1.axisStyle);
     const bw = Math.max(2, (W - m.l - m.r) / 32 * 0.7);
     const t = S1.tip(el);

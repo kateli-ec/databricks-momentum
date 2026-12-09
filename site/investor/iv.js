@@ -3,8 +3,9 @@
   const C = (i) => dash.colors[i] || dash.colors[0];
   const ENT = { DBX: ['Databricks', 0], SNOW: ['Snowflake', 1], BQ: ['BigQuery', 2], MDB: ['MongoDB', 3], DDOG: ['Datadog', 4], ESTC: ['Elastic', 5], TDC: ['Teradata', 6] };
   const mk = (W, H, label) => d3.create('svg').attr('viewBox', `0 0 ${W} ${H}`).attr('width', W).attr('height', H).attr('role', 'img').attr('aria-label', label || '');
-  const yGrid = (svg, y, m, W, f, n) => {
+  const yGrid = (svg, y, m, W, f, n, title) => {
     const g = svg.append('g');
+    if (title) g.append('text').attr('class', 'ytitle').attr('x', 0).attr('y', m.t - 14).style('fill', 'var(--cds-text-secondary)').style('font-size', '11px').style('font-weight', 600).text(title);
     y.ticks(n || 5).forEach((v) => {
       g.append('line').attr('x1', m.l).attr('x2', W - m.r).attr('y1', y(v)).attr('y2', y(v)).style('stroke', 'var(--cds-chart-grid)');
       g.append('text').attr('x', m.l - 6).attr('y', y(v) + 4).attr('text-anchor', 'end').style('fill', 'var(--cds-text-secondary)').style('font-size', '11px').text(f(v));
@@ -51,11 +52,11 @@
     const fc = ['Q3 FY27', 'Q4 FY27'].map((q) => { const b = pick(q, 'Base'), lo = sc.find((r) => r.id === q + '-Bear'), hi = sc.find((r) => r.id === q + '-Bull');
       return b && { fiscal_quarter: q, net_new: b.net_new, net_new_p10: lo ? lo.net_new : b.net_new, net_new_p90: hi ? hi.net_new : b.net_new, fc: true, basis: b.net_new_basis }; }).filter(Boolean);
     const h = hist.concat(fc);
-    const W = el.clientWidth || 640, H = 260, m = { t: 14, r: 12, b: 26, l: 52 };
+    const W = el.clientWidth || 640, H = 260, m = { t: 32, r: 12, b: 26, l: 52 };
     const x = d3.scaleBand().domain(h.map((r) => r.fiscal_quarter)).range([m.l, W - m.r]).padding(0.28);
     const y = d3.scaleLinear().domain([0, d3.max(h, (r) => r.net_new_p90) * 1.05]).nice().range([H - m.b, m.t]);
     const svg = mk(W, H, el.getAttribute('aria-label'));
-    yGrid(svg, y, m, W, (v) => S1.fmtM(v), 4);
+    yGrid(svg, y, m, W, (v) => S1.fmtM(v), 4, 'Run-rate added in the quarter ($)');
     const every = Math.ceil(h.length / Math.max(2, Math.floor(W / 70)));
     svg.append('g').attr('transform', `translate(0,${H - m.b})`).call(d3.axisBottom(x).tickValues(h.map((r) => r.fiscal_quarter).filter((_, i) => (h.length - 1 - i) % every === 0)).tickSizeOuter(0)).call(S1.axisStyle);
     const t = S1.tip(el);
@@ -81,12 +82,12 @@
     const f = S1.rows('iv_fan').filter((r) => r.kind === 'nowcast' || r.kind === 'forecast').map((r) => ({ ...r, dt: S1.date(r.period_end) }));
     const cases = [['Base case', 'yoy_pct', 0, '6 4', 2.2], ['Growth holds', 'holds_yoy_pct', 1, '2 3', 1.8], ['Downside', 'down_yoy_pct', 5, '6 4', 1.8]]
       .map(([n, k, c, dash_, w]) => ({ n, c, dash_, w, pts: [{ dt: last.dt, v: last.yoy_pct, q: last.fiscal_quarter }].concat(f.map((r) => ({ dt: r.dt, v: r[k], q: r.fiscal_quarter }))) }));
-    const W = el.clientWidth || 640, H = 260, m = { t: 14, r: 120, b: 26, l: 44 };
+    const W = el.clientWidth || 640, H = 260, m = { t: 32, r: 120, b: 26, l: 44 };
     const all = h.map((r) => r.yoy_pct).concat(...cases.map((c) => c.pts.map((p) => p.v)));
     const x = d3.scaleUtc().domain([h[0].dt, f[f.length - 1].dt]).range([m.l, W - m.r]);
     const y = d3.scaleLinear().domain([Math.min(40, d3.min(all) - 5), d3.max(all) + 5]).nice().range([H - m.b, m.t]);
     const svg = mk(W, H, el.getAttribute('aria-label'));
-    yGrid(svg, y, m, W, (v) => v + '%', 5); xAxis(svg, x, H, m, 5);
+    yGrid(svg, y, m, W, (v) => v + '%', 5, 'Run-rate growth, year over year (%)'); xAxis(svg, x, H, m, 5);
     svg.append('path').datum(h).attr('fill', 'none').style('stroke', C(0)).attr('stroke-width', 2.2).attr('d', d3.line().x((r) => x(r.dt)).y((r) => y(r.yoy_pct)));
     svg.append('g').selectAll('circle').data(h.slice(-5)).join('circle').attr('cx', (r) => x(r.dt)).attr('cy', (r) => y(r.yoy_pct)).attr('r', 3.5).style('fill', C(0));
     const ends = [];
@@ -112,11 +113,11 @@
     const rrAt = (dt) => { const i = hs.findIndex((r) => r.dt >= dt); if (i <= 0) return (i === 0 ? hs[0] : hs[hs.length - 1]).rr; const a = hs[i - 1], b = hs[i]; return a.rr + (b.rr - a.rr) * (dt - a.dt) / (b.dt - a.dt); };
     const LN = [['AI products', 4, 'AI'], ['Data warehousing (SQL)', 3, 'SQL'], ['Lakebase', 2, 'Lakebase']];
     const rows = S1.rows('iv_segments').map((r) => ({ ...r, dt: S1.date(r.period_end) }));
-    const W = el.clientWidth || 480, H = 240, m = { t: 14, r: 130, b: 26, l: 48 };
+    const W = el.clientWidth || 480, H = 240, m = { t: 32, r: 130, b: 26, l: 48 };
     const x = d3.scaleUtc().domain(d3.extent(rows, (r) => r.dt)).range([m.l, W - m.r]);
     const y = d3.scaleLinear().domain([0, d3.max(rows, (r) => r.value) * 1.15]).nice().range([H - m.b, m.t]);
     const svg = mk(W, H, el.getAttribute('aria-label'));
-    yGrid(svg, y, m, W, (v) => S1.fmtM(v), 4); xAxis(svg, x, H, m, 4, d3.utcFormat('%b %Y'));
+    yGrid(svg, y, m, W, (v) => S1.fmtM(v), 4, 'Run-rate by product line ($)'); xAxis(svg, x, H, m, 4, d3.utcFormat('%b %Y'));
     const t = S1.tip(el); const ends = [];
     LN.forEach(([seg, c, short]) => {
       const p = rows.filter((r) => r.segment === seg).sort((a, b) => a.dt - b.dt); if (!p.length) return;
@@ -139,7 +140,7 @@
     if (!need(el, ['iv_adoption'])) return;
     const all = S1.rows('iv_adoption');
     const sigs = SIGS(el);
-    const W = el.clientWidth || 640, cols = sigs.length === 1 ? 1 : (W < 620 ? 1 : 2), gap = 16, pw = (W - gap * (cols - 1)) / cols, H = 220, m = { t: 26, r: 40, b: 24, l: 36 };
+    const W = el.clientWidth || 640, cols = sigs.length === 1 ? 1 : (W < 620 ? 1 : 2), gap = 16, pw = (W - gap * (cols - 1)) / cols, H = 220, m = { t: 44, r: 40, b: 24, l: 36 };
     const wrap = document.createElement('div'); wrap.style.display = 'grid'; wrap.style.gridTemplateColumns = `repeat(${cols}, 1fr)`; wrap.style.gap = gap + 'px';
     const t = S1.tip(el);
     sigs.forEach((s) => {
@@ -149,7 +150,7 @@
       const y = d3.scaleLinear().domain([0, d3.max(d, (r) => r.value) * 1.08]).nice().range([H - m.b, m.t]);
       const svg = mk(pw, H, d[0].signal_name + ': share of downloads, Databricks, Snowflake and BigQuery');
       svg.append('text').attr('x', 0).attr('y', 13).style('fill', 'var(--color-fg)').style('font-weight', 600).style('font-size', '12px').text(d[0].signal_name);
-      yGrid(svg, y, m, pw, (v) => v + '%', 4); xAxis(svg, x, H, m, 4);
+      yGrid(svg, y, m, pw, (v) => v + '%', 4, 'Share of downloads (%)'); xAxis(svg, x, H, m, 4);
       const ents = ['BQ', 'SNOW', 'DBX'], ends = [];
       ents.forEach((e) => {
         const p = d.filter((r) => r.entity === e).sort((a, b) => a.dt - b.dt); if (!p.length) return;
@@ -219,11 +220,11 @@
   dash.draw('iv-comps', (el) => {
     if (!need(el, ['iv_comps'])) return;
     const d = S1.rows('iv_comps').map((r) => ({ ...r, dt: S1.date(r.period_end) }));
-    const W = el.clientWidth || 640, H = 300, m = { t: 14, r: 92, b: 26, l: 40 };
+    const W = el.clientWidth || 640, H = 300, m = { t: 32, r: 92, b: 26, l: 40 };
     const x = d3.scaleUtc().domain(d3.extent(d, (r) => r.dt)).range([m.l, W - m.r]);
     const y = d3.scaleLinear().domain([0, d3.max(d, (r) => r.yoy_pct) * 1.05]).nice().range([H - m.b, m.t]);
     const svg = mk(W, H, el.getAttribute('aria-label'));
-    yGrid(svg, y, m, W, (v) => v + '%', 5); xAxis(svg, x, H, m, 5);
+    yGrid(svg, y, m, W, (v) => v + '%', 5, 'Revenue growth, year over year (%)'); xAxis(svg, x, H, m, 5);
     const ends = [];
     ['ESTC', 'DDOG', 'MDB', 'SNOW', 'DBX'].forEach((e) => {
       const p = d.filter((r) => r.entity === e).sort((a, b) => a.dt - b.dt); if (!p.length) return;
@@ -244,12 +245,13 @@
     if (!need(el, ['iv_scale'])) return;
     const d = S1.rows('iv_scale');
     const th = ['$1B', '$2B', '$3B', '$4B', '$5B', '$6B', '$7B'];
-    const W = el.clientWidth || 640, H = 300, m = { t: 14, r: 16, b: 28, l: 40 };
+    const W = el.clientWidth || 640, H = 316, m = { t: 32, r: 16, b: 44, l: 40 };
     const x = d3.scalePoint().domain(th).range([m.l + 24, W - m.r - 24]);
     const y = d3.scaleLinear().domain([0, 110]).range([H - m.b, m.t]);
     const svg = mk(W, H, el.getAttribute('aria-label'));
-    yGrid(svg, y, m, W, (v) => v + '%', 5);
+    yGrid(svg, y, m, W, (v) => v + '%', 5, 'Revenue growth, year over year (%)');
     svg.append('g').attr('transform', `translate(0,${H - m.b})`).call(d3.axisBottom(x).tickSizeOuter(0)).call(S1.axisStyle);
+    svg.append('text').attr('class', 'xtitle').attr('x', W - m.r).attr('y', H - 6).attr('text-anchor', 'end').style('fill', 'var(--cds-text-secondary)').style('font-size', '11px').style('font-weight', 600).text('Run-rate when each company first passed the level');
     const off = { DBX: 0, SNOW: -9, MDB: -4, DDOG: 4, ESTC: 9 };
     const t = S1.tip(el);
     const pts = d.filter((r) => ENT[r.entity]).sort((a, b) => (a.entity === 'DBX') - (b.entity === 'DBX'));
@@ -293,11 +295,11 @@
   dash.draw('iv-nrr', (el) => {
     if (!need(el, ['iv_nrr'])) return;
     const d = S1.rows('iv_nrr').filter((r) => r.period_end >= '2020-01-01').map((r) => ({ ...r, dt: S1.date(r.period_end) }));
-    const W = el.clientWidth || 640, H = 300, m = { t: 14, r: 136, b: 26, l: 44 };
+    const W = el.clientWidth || 640, H = 300, m = { t: 32, r: 136, b: 26, l: 44 };
     const x = d3.scaleUtc().domain([S1.date('2020-01-01'), S1.date('2026-12-31')]).range([m.l, W - m.r]);
     const y = d3.scaleLinear().domain([100, d3.max(d, (r) => r.nrr_pct) + 5]).nice().range([H - m.b, m.t]);
     const svg = mk(W, H, el.getAttribute('aria-label'));
-    yGrid(svg, y, m, W, (v) => v + '%', 5); xAxis(svg, x, H, m, 6);
+    yGrid(svg, y, m, W, (v) => v + '%', 5, 'Net revenue retention (%)'); xAxis(svg, x, H, m, 6);
     const solid = (r) => r.nrr_bound === 'exact' || r.nrr_bound === 'approx';
     const sym = { floor: 'above ', ceiling: 'below ', approx: '~', exact: '' };
     const ends = []; const t = S1.tip(el);
@@ -319,11 +321,11 @@
   dash.draw('iv-secrel', (el) => {
     if (!need(el, ['iv_secrel'])) return;
     const d = S1.rows('iv_secrel').filter((r) => r.quarter_end >= '2020-01-31').map((r) => ({ ...r, dt: S1.date(r.quarter_end) }));
-    const W = el.clientWidth || 640, H = 280, m = { t: 14, r: 100, b: 26, l: 40 };
+    const W = el.clientWidth || 640, H = 280, m = { t: 32, r: 100, b: 26, l: 40 };
     const x = d3.scaleUtc().domain(d3.extent(d, (r) => r.dt)).range([m.l, W - m.r]);
     const y = d3.scaleLinear().domain([0, d3.max(d, (r) => r.share_pct) * 1.08]).nice().range([H - m.b, m.t]);
     const svg = mk(W, H, el.getAttribute('aria-label'));
-    yGrid(svg, y, m, W, (v) => v + '%', 5); xAxis(svg, x, H, m, 6);
+    yGrid(svg, y, m, W, (v) => v + '%', 5, 'Share of SEC filers naming each vendor (%)'); xAxis(svg, x, H, m, 6);
     const ends = [];
     ['ESTC', 'MDB', 'SNOW', 'DBX'].forEach((e) => {
       const p = d.filter((r) => r.entity === e).sort((a, b) => a.dt - b.dt); if (!p.length) return;
@@ -366,11 +368,11 @@
     const ds = S1.rows('iv_disclosures').map((r) => ({ ...r, dt: S1.date(r.period_end) })).filter((r) => r.dt >= d[0].dt);
     const h = d.filter((r) => r.kind === 'history'), jo = h[h.length - 1];
     const f = [{ ...jo, rr_p25: jo.rr, rr_p75: jo.rr, rr_p10: jo.rr, rr_p90: jo.rr, holds_rr: jo.rr, down_rr: jo.rr }].concat(d.filter((r) => r.kind !== 'history'));
-    const W = el.clientWidth || 640, H = 340, m = { t: 14, r: 130, b: 26, l: 52 };
+    const W = el.clientWidth || 640, H = 340, m = { t: 32, r: 130, b: 26, l: 52 };
     const x = d3.scaleUtc().domain(d3.extent(d, (r) => r.dt)).range([m.l, W - m.r]);
     const y = d3.scaleLinear().domain([0, d3.max(f, (r) => Math.max(r.rr_p90, r.holds_rr)) * 1.05]).nice().range([H - m.b, m.t]);
     const svg = mk(W, H, el.getAttribute('aria-label'));
-    yGrid(svg, y, m, W, (v) => '$' + (v / 1000) + 'B', 5); xAxis(svg, x, H, m, 5);
+    yGrid(svg, y, m, W, (v) => '$' + (v / 1000) + 'B', 5, 'Run-rate ($B)'); xAxis(svg, x, H, m, 5);
     svg.append('path').datum(h).style('fill', C(0)).style('opacity', 0.16).attr('d', d3.area().x((r) => x(r.dt)).y0((r) => y(r.rr_p10)).y1((r) => y(r.rr_p90)));
     svg.append('path').datum(f).style('fill', C(0)).style('opacity', 0.12).attr('d', d3.area().x((r) => x(r.dt)).y0((r) => y(r.rr_p10)).y1((r) => y(r.rr_p90)));
     svg.append('path').datum(f).style('fill', C(0)).style('opacity', 0.18).attr('d', d3.area().x((r) => x(r.dt)).y0((r) => y(r.rr_p25)).y1((r) => y(r.rr_p75)));

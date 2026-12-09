@@ -31,6 +31,7 @@
     const y = d3.scaleLinear().domain([0, d3.max(d, (r) => r.rr_p90) * 1.05]).nice().range([H - m.b, m.t]);
     const svg = mk(W, H, el.getAttribute('aria-label'));
     yGrid(svg, y, m, W, (v) => S1.fmtM(v), 6);
+    S1.yTitle(svg, 'Run-rate ($)');
     svg.append('g').attr('transform', `translate(0,${H - m.b})`).call(d3.axisBottom(x).ticks(W < 560 ? 4 : 8).tickFormat(d3.utcFormat("%b '%y"))).call(S1.axisStyle);
     const area = (lo, hi) => d3.area().x((r) => x(r.dt)).y0((r) => y(r[lo] != null ? r[lo] : r.rr_p50)).y1((r) => y(r[hi] != null ? r[hi] : r.rr_p50));
     svg.append('path').datum(hist).style('fill', C(0)).style('opacity', 0.18).attr('d', area('rr_p10', 'rr_p90'));
@@ -78,6 +79,7 @@
     const y = d3.scaleLinear().domain([d3.min(d, (r) => d3.min(ks, (k) => r[k])) - 5, d3.max(d, (r) => d3.max(ks, (k) => r[k])) + 5]).nice().range([H - m.b, m.t]);
     const svg = mk(W, H, el.getAttribute('aria-label'));
     yGrid(svg, y, m, W, (v) => v + '%', 5);
+    S1.yTitle(svg, 'Run-rate growth, year over year (%)');
     svg.append('g').attr('transform', `translate(0,${H - m.b})`).call(d3.axisBottom(x).ticks(W < 460 ? 4 : 6).tickFormat(d3.utcFormat('%Y'))).call(S1.axisStyle);
     [['actual_pct', 'var(--color-fg)', 2.4, null], ['B1_pct', C(0), 1.8, '5 3'], ['M1_pct', C(2), 1.8, '2 3']].forEach(([k, c, w, da]) => {
       svg.append('path').datum(d).attr('fill', 'none').style('stroke', c).attr('stroke-width', w).attr('stroke-dasharray', da).attr('d', d3.line().x((r) => x(r.dt)).y((r) => y(r[k])));
@@ -101,6 +103,7 @@
     const y = d3.scaleLinear().domain([0, d3.max(rs, (r) => r.net_new_p90) * 1.05]).nice().range([H - m.b, m.t]);
     const svg = mk(W, H, el.getAttribute('aria-label'));
     yGrid(svg, y, m, W, (v) => S1.fmtM(v), 5);
+    S1.yTitle(svg, 'Net-new ARR in the quarter ($)');
     svg.append('g').attr('transform', `translate(0,${H - m.b})`).call(d3.axisBottom(x).tickSizeOuter(0)).call(S1.axisStyle).selectAll('text').style('font-size', W < 560 ? '9px' : null);
     const t = S1.tip(el);
     qs.forEach((q) => {

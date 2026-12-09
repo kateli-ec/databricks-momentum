@@ -12,6 +12,7 @@ dash.draw('comp-chart', (el) => {
   const y = d3.scaleLinear().domain([0, 90]).range([H - m.b, m.t]);
   const svg = d3.create('svg').attr('viewBox', [0, 0, W, H]).attr('height', H);
   svg.append('g').attr('class', 'grid').attr('transform', `translate(${m.l},0)`).call(d3.axisLeft(y).ticks(6).tickSize(-(W - m.l - m.r)).tickFormat((v) => v + '%')).call((g) => g.select('.domain').remove()).call(S1.axisStyle);
+  S1.yTitle(svg, 'Revenue growth, year over year (%)');
   svg.append('g').attr('transform', `translate(0,${H - m.b})`).call(d3.axisBottom(x).ticks(W < 500 ? 4 : 8).tickFormat(d3.utcFormat('%b %y'))).call(S1.axisStyle);
   const t = S1.tip(el);
   const show = (ev, d) => t.show(ev, [S1.line(d.name + ' · ' + S1.fmtDay(d.d)), S1.line(Math.round(d.v) + '% YoY', '· run-rate ' + S1.fmtM(d.rr))]);
@@ -36,6 +37,7 @@ dash.draw('scale-chart', (el) => {
   const y = d3.scaleLinear().domain([0, 110]).range([H - m.b, m.t]);
   const svg = d3.create('svg').attr('viewBox', [0, 0, W, H]).attr('height', H);
   svg.append('g').attr('class', 'grid').attr('transform', `translate(${m.l},0)`).call(d3.axisLeft(y).ticks(5).tickSize(-(W - m.l - m.r)).tickFormat((v) => v + '%')).call((g) => g.select('.domain').remove()).call(S1.axisStyle);
+  S1.yTitle(svg, 'Revenue growth, year over year (%)', 'Run-rate when each company first passed the level');
   svg.append('g').attr('transform', `translate(0,${H - m.b})`).call(d3.axisBottom(x).tickSizeOuter(0)).call(S1.axisStyle);
   const t = S1.tip(el);
   const off = { Databricks: 0, SNOW: -8, DDOG: 8, MDB: -4, ESTC: 4 };

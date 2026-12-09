@@ -50,6 +50,7 @@
     const y = d3.scaleLinear().domain([0, 0.7]).range([Hh - m.b, m.t]);
     const svg = d3.create('svg').attr('viewBox', [0, 0, W, Hh]).attr('height', Hh);
     svg.append('g').attr('class', 'grid').attr('transform', `translate(${m.l},0)`).call(d3.axisLeft(y).ticks(4).tickSize(-(W - m.l - m.r)).tickFormat((v) => '$' + v.toFixed(2))).call((g) => g.select('.domain').remove()).call(S1.axisStyle);
+    S1.yTitle(svg, 'List price per DBU ($)');
     svg.append('g').attr('transform', `translate(0,${Hh - m.b})`).call(d3.axisBottom(x).ticks(W < 360 ? 3 : 6).tickFormat(d3.utcFormat('%Y'))).call(S1.axisStyle);
     const ret = { AWS: '2025-10-01', GCP: '2025-10-01', Azure: '2026-10-01' }[cloud];
     if (ret) { const xr = x(S1.date(ret)); svg.append('line').attr('x1', xr).attr('x2', xr).attr('y1', m.t).attr('y2', Hh - m.b).style('stroke', 'var(--cds-chart-reference)').attr('stroke-dasharray', '3 3'); svg.append('text').attr('x', xr - 4).attr('y', m.t + 10).attr('text-anchor', 'end').text('Standard retired'); }
@@ -135,6 +136,7 @@
     const y = d3.scaleLinear().domain([0, 7600]).range([Hh - m.b, m.t]);
     const svg = d3.create('svg').attr('viewBox', [0, 0, W, Hh]).attr('height', Hh);
     svg.append('g').attr('class', 'grid').attr('transform', `translate(${m.l},0)`).call(d3.axisLeft(y).ticks(5).tickSize(-(W - m.l - m.r)).tickFormat((v) => '$' + v / 1000 + 'B')).call((g) => g.select('.domain').remove()).call(S1.axisStyle);
+    S1.yTitle(svg, 'Run-rate ($B)');
     svg.append('g').attr('transform', `translate(0,${Hh - m.b})`).call(d3.axisBottom(x).ticks(W < 500 ? 4 : 9).tickFormat((v) => v === 2026 ? '2026*' : String(v))).call(S1.axisStyle);
     const t = S1.tip(el);
     PEERS.forEach(([c, ci]) => {
@@ -160,6 +162,7 @@
     const y = d3.scaleLinear().domain([0, 100]).range([Hh - m.b, m.t]);
     const svg = d3.create('svg').attr('viewBox', [0, 0, W, Hh]).attr('height', Hh);
     svg.append('g').attr('class', 'grid').attr('transform', `translate(${m.l},0)`).call(d3.axisLeft(y).ticks(5).tickSize(-(W - m.l - m.r)).tickFormat((v) => v + '%')).call((g) => g.select('.domain').remove()).call(S1.axisStyle);
+    S1.yTitle(svg, 'Share of peer-group run-rate (%)');
     svg.append('g').attr('transform', `translate(0,${Hh - m.b})`).call(d3.axisBottom(x).ticks(W < 500 ? 4 : 9).tickFormat((v) => v === 2026 ? '2026*' : String(v))).call(S1.axisStyle);
     const t = S1.tip(el);
     svg.append('g').selectAll('path').data(series).join('path').style('fill', (s) => dash.colors[PEERS.find((p) => p[0] === s.key)[1]]).style('opacity', 0.9)
@@ -184,6 +187,7 @@
     const y = d3.scaleLinear().domain([0, 240]).range([Hh - m.b, m.t]);
     const svg = d3.create('svg').attr('viewBox', [0, 0, W, Hh]).attr('height', Hh);
     svg.append('g').attr('class', 'grid').attr('transform', `translate(${m.l},0)`).call(d3.axisLeft(y).ticks(5).tickSize(-(W - m.l - m.r)).tickFormat((v) => '$' + v + 'B')).call((g) => g.select('.domain').remove()).call(S1.axisStyle);
+    S1.yTitle(svg, 'Valuation ($B)');
     svg.append('g').attr('transform', `translate(0,${Hh - m.b})`).call(d3.axisBottom(x).ticks(W < 500 ? 4 : 8).tickFormat(d3.utcFormat('%Y'))).call(S1.axisStyle);
     svg.append('path').datum(pts.filter((p) => !p.talks)).attr('fill', 'none').style('stroke', dash.colors[0]).attr('stroke-width', 2).attr('d', d3.line().x((p) => x(p.d)).y((p) => y(p.v)));
     const t = S1.tip(el);
@@ -211,6 +215,7 @@
     const y = d3.scaleLog().domain([150, 9000]).range([top - 6, m.t]);
     const svg = d3.create('svg').attr('viewBox', [0, 0, W, Hh]).attr('height', Hh);
     svg.append('g').attr('class', 'grid').attr('transform', `translate(${m.l},0)`).call(d3.axisLeft(y).tickValues([200, 500, 1000, 2000, 4000, 7000]).tickSize(-(W - m.l - m.r)).tickFormat((v) => S1.fmtM(v))).call((g) => g.select('.domain').remove()).call(S1.axisStyle);
+    S1.yTitle(svg, 'Run-rate ($, log scale)');
     svg.append('g').attr('transform', `translate(0,${Hh - m.b})`).call(d3.axisBottom(x).ticks(W < 500 ? 4 : 9).tickFormat(d3.utcFormat('%Y'))).call(S1.axisStyle);
     const guide = svg.append('line').attr('y1', m.t).attr('y2', Hh - m.b).style('stroke', 'var(--cds-chart-reference)').attr('stroke-dasharray', '3 3').style('opacity', 0);
     svg.append('path').datum(line).style('fill', dash.colors[0]).style('opacity', 0.15).attr('d', d3.area().x((r) => x(r.d)).y0((r) => y(r.lo)).y1((r) => y(r.hi)));

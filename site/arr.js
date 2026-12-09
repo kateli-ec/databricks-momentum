@@ -28,6 +28,7 @@
     const y = log ? d3.scaleLog().domain([150, top]).range([H - m.b, m.t]) : d3.scaleLinear().domain([0, top]).range([H - m.b, m.t]);
     const svg = mk(W, H);
     yGrid(svg, y, m, W, (v) => S1.fmtM(v), log ? [200, 500, 1000, 2000, 5000, 10000].filter((v) => v < top) : 6);
+    S1.yTitle(svg, 'Run-rate ($)');
     xAxis(svg, x, H, m, W);
     const area = d3.area().x((r) => x(r.d)).y0((r) => y(r.p10)).y1((r) => y(r.p90));
     svg.append('path').datum(hist).style('fill', C(0)).style('opacity', 0.18).attr('d', area);
@@ -85,6 +86,7 @@
     const y = d3.scaleLinear().domain([0, d3.max(d, (r) => +r.net_new_p90) * 1.08]).range([H - m.b, m.t]);
     const svg = mk(W, H);
     yGrid(svg, y, m, W, (v) => S1.fmtM(v), 5);
+    S1.yTitle(svg, 'Net-new ARR in the quarter ($)');
     svg.append('g').attr('transform', `translate(0,${H - m.b})`).call(d3.axisBottom(x).tickSizeOuter(0)).call(S1.axisStyle)
       .selectAll('text').attr('transform', 'rotate(-35)').style('text-anchor', 'end').attr('dx', '-0.3em').attr('dy', '0.5em');
     const t = S1.tip(el);
@@ -107,6 +109,7 @@
     const y = d3.scaleLinear().domain([30, 100]).range([H - m.b, m.t]);
     const svg = mk(W, H);
     yGrid(svg, y, m, W, (v) => v + '%', 6); xAxis(svg, x, H, m, W);
+    S1.yTitle(svg, 'Run-rate growth, year over year (%)');
     svg.append('path').datum(d).style('fill', C(0)).style('opacity', 0.18).attr('d', d3.area().x((r) => x(r.d)).y0((r) => y(+r.yoy_pct_p10)).y1((r) => y(+r.yoy_pct_p90)));
     svg.append('path').datum(d).attr('fill', 'none').style('stroke', C(0)).attr('stroke-width', 2.2).attr('d', d3.line().x((r) => x(r.d)).y((r) => y(+r.yoy_pct_p50)));
     const t = S1.tip(el);
@@ -125,6 +128,7 @@
     const y = d3.scaleLinear().domain([0, d3.max(d, (r) => Math.max(+r.actual, +r.p90)) * 1.05]).range([H - m.b, m.t]);
     const svg = mk(W, H);
     yGrid(svg, y, m, W, (v) => S1.fmtM(v), 5); xAxis(svg, x, H, m, W);
+    S1.yTitle(svg, 'Run-rate ($)');
     svg.append('path').datum(d).style('fill', C(0)).style('opacity', 0.18).attr('d', d3.area().x((r) => x(r.d)).y0((r) => y(+r.p10)).y1((r) => y(+r.p90)));
     svg.append('path').datum(d).attr('fill', 'none').style('stroke', C(0)).attr('stroke-width', 2).attr('d', d3.line().x((r) => x(r.d)).y((r) => y(+r.p50)));
     const t = S1.tip(el);
@@ -259,6 +263,7 @@
     const y = d3.scaleLinear().domain([0, 1900]).range([H - m.b, m.t]);
     const svg = mk(W, H);
     yGrid(svg, y, m, W, (v) => S1.fmtM(v), 5); svg.append('g').attr('transform', `translate(0,${H - m.b})`).call(d3.axisBottom(x).ticks(d3.utcYear.every(1)).tickFormat(d3.utcFormat('%Y'))).call(S1.axisStyle);
+    S1.yTitle(svg, 'Run-rate by product line ($)');
     const t = S1.tip(el);
     segs.forEach(([name, ci]) => {
       const pts = data.filter((r) => r.seg === name).sort((a, b) => a.d - b.d);

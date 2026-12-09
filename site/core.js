@@ -59,7 +59,15 @@ window.S1 = (function () {
     if (!conv.has(raw)) conv.set(raw, raw.map((r) => { const o = { ...r }; f(r).forEach((k) => { if (o[k] != null && o[k] !== '') o[k] = +o[k] / 1e6; }); return o; }));
     return conv.get(raw);
   }
-  return { fmtM, fmtB2, pct, date, fmtD, fmtDay, tip, line, bad, axisStyle, link, cell, rows };
+  // axis titles: grows the drawing upward (and downward for an x title) so no chart margin has to change
+  const yTitle = (svg, text, xtext) => {
+    const vb = String(svg.attr('viewBox')).split(/[ ,]+/).map(Number), pt = 18, pb = xtext ? 16 : 0;
+    svg.attr('viewBox', [vb[0], vb[1] - pt, vb[2], vb[3] + pt + pb].join(' ')).attr('height', +svg.attr('height') + pt + pb);
+    const st = (t) => t.style('fill', 'var(--cds-text-secondary)').style('font-size', '11px').style('font-weight', 600);
+    st(svg.append('text').attr('class', 'ytitle').attr('x', vb[0]).attr('y', vb[1] - 6).text(text));
+    if (xtext) st(svg.append('text').attr('class', 'xtitle').attr('x', vb[0] + vb[2] - 4).attr('y', vb[1] + vb[3] + pb - 2).attr('text-anchor', 'end').text(xtext));
+  };
+  return { fmtM, fmtB2, pct, date, fmtD, fmtDay, tip, line, bad, axisStyle, link, cell, rows, yTitle };
 })();
 
 // colour swatches in legends and chips
