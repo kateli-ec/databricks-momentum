@@ -344,7 +344,7 @@
     const x = d3.scaleUtc().domain(d3.extent(d, (r) => r.dt)).range([m.l, W - m.r]);
     const y = d3.scaleLinear().domain([0, d3.max(d, (r) => r.share_pct) * 1.08]).nice().range([H - m.b, m.t]);
     const svg = mk(W, H, el.getAttribute('aria-label'));
-    yGrid(svg, y, m, W, (v) => v + '%', 5, 'Share of SEC filers naming each vendor (%)'); xAxis(svg, x, H, m, 6);
+    yGrid(svg, y, m, W, (v) => v + '%', 5, 'Share of all relationships named (%)'); xAxis(svg, x, H, m, 6);
     const ends = [];
     ['ESTC', 'MDB', 'SNOW', 'DBX'].forEach((e) => {
       const p = d.filter((r) => r.entity === e).sort((a, b) => a.dt - b.dt); if (!p.length) return;
@@ -427,7 +427,7 @@
   const status = (lean, note) => { const t = String(lean || ''); const s = document.createElement('span');
     const [cls, ic, w] = /^Bull/.test(t) ? ['good', '✓', 'Supports the call'] : /^Bear/.test(t) ? ['bad', '✕', 'Against the call'] : /^Pending/.test(t) ? ['pend', '◷', 'Pending'] : ['pend', '·', t];
     s.className = 'pill ' + cls; const i = document.createElement('span'); i.className = 'ic'; i.setAttribute('aria-hidden', 'true'); i.textContent = ic; s.append(i, document.createTextNode(w + (note ? ', ' + note : ''))); return s; };
-  const SIGN_NAME = { disclosure: "Databricks' October release (quarter to Oct 31 2026)", net_new: 'Run-rate added in the quarter', nrr: 'Net revenue retention, next disclosure', snowflake: "Snowflake's growth (it reports first for the same quarter)", sec_relationships: 'Companies naming Databricks in SEC filings (share among peers)' };
+  const SIGN_NAME = { disclosure: "Databricks' October release (quarter to Oct 31 2026)", net_new: 'Run-rate added in the quarter', nrr: 'Net revenue retention, next disclosure', snowflake: "Snowflake's growth (it reports first for the same quarter)", sec_relationships: 'Companies naming Databricks in SEC filings (share of all relationships named)' };
   const SIGN = ['disclosure', 'net_new', 'nrr', 'snowflake', 'sec_relationships'];
   tbody('iv-sign-t', 'iv_monitors', (rs) => SIGN.map((id, i) => [id, rs.find((r) => r.id === id)]).filter(([, r]) => r)
     .map(([id, r]) => [id, [[String(SIGN.indexOf(id) + 1), 'r'], [SIGN_NAME[id]], [r.reading], [status(r.lean)], [r.bull_if.replace(/\s*\(scorecard\)/, '')], [r.bear_if], [r.next_reading, 'muted']]]));

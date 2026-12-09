@@ -1,7 +1,7 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Databricks: revenue momentum and outlook · Investor dashboard</title><meta name="description" content="Where Databricks run-rate is now, where it will be by January 2027, what drives it and what to watch.">
-<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%20viewBox%3D'0%200%2032%2032'%3E%3Crect%20width%3D'32'%20height%3D'32'%20rx%3D'7'%20fill%3D'%231d1c1a'%2F%3E%3Cpath%20d%3D'M7%2022%20L13%2015%20L18%2018%20L25%209'%20fill%3D'none'%20stroke%3D'%23f5f3ee'%20stroke-width%3D'3'%20stroke-linecap%3D'round'%20stroke-linejoin%3D'round'%2F%3E%3C%2Fsvg%3E"><link rel="stylesheet" href="../assets/site.css?v=mxglll4n">
-<script src="../assets/d3.min.js"></script><script src="data.js?v=mxglll4n"></script><script src="../assets/runtime.js?v=mxglll4n"></script>
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%20viewBox%3D'0%200%2032%2032'%3E%3Crect%20width%3D'32'%20height%3D'32'%20rx%3D'7'%20fill%3D'%231d1c1a'%2F%3E%3Cpath%20d%3D'M7%2022%20L13%2015%20L18%2018%20L25%209'%20fill%3D'none'%20stroke%3D'%23f5f3ee'%20stroke-width%3D'3'%20stroke-linecap%3D'round'%20stroke-linejoin%3D'round'%2F%3E%3C%2Fsvg%3E"><link rel="stylesheet" href="../assets/site.css?v=mxgmouxj">
+<script src="../assets/d3.min.js"></script><script src="data.js?v=mxgmouxj"></script><script src="../assets/runtime.js?v=mxgmouxj"></script>
 </head><body class="booting dash-page investor">
 <header class="topbar"><div class="in">
 <a class="brand" href="../index.html"><span class="mark" aria-hidden="true"></span>Databricks momentum</a>
@@ -262,9 +262,9 @@
 </div>
 <div class="card">
 <h3>Watch item 5: companies naming a relationship in SEC filings</h3>
-<p class="small muted">Share of SEC filers naming a customer or partner relationship with each platform in the past 12 months (<span class="num" data-draw="v" data-source="iv_secrel" data-field="companies" data-where="id=sec-DBX-2026-10-31" data-fmt="int">—</span> companies for Databricks lately). The one signal that helped the forecast, not enough to rely on (p = 0.17). Public companies only, so not a customer count.</p>
+<p class="small muted">Each platform's share of all customer or partner relationships named in SEC filings over the past 12 months; a company naming two platforms counts for both. Seven platforms in the total (BigQuery, Datadog and Confluent not drawn); <span class="num" data-draw="v" data-source="iv_secrel" data-field="companies" data-where="id=sec-DBX-2026-10-31" data-fmt="int">—</span> companies for Databricks lately. The one signal that helped the forecast, not enough to rely on (p = 0.17). Public companies only, so not a customer count.</p>
 <div class="legend"><span><i class="sw" data-sw="0"></i>Databricks</span><span><i class="sw" data-sw="1"></i>Snowflake</span><span><i class="sw" data-sw="3"></i>MongoDB</span><span><i class="sw" data-sw="5"></i>Elastic</span></div>
-<div class="chart dash-skeleton" data-draw="iv-secrel" data-source="iv_secrel" role="img" aria-label="Share of listed companies naming a relationship with Databricks, Snowflake, MongoDB and Elastic in SEC filings since 2020"></div>
+<div class="chart dash-skeleton" data-draw="iv-secrel" data-source="iv_secrel" role="img" aria-label="Each platform\'s share of all relationships named in SEC filings, Databricks, Snowflake, MongoDB and Elastic, since 2020"></div>
 </div>
 <div class="card">
 <h3>Developer downloads: share among Databricks, Snowflake and BigQuery</h3>
@@ -341,7 +341,7 @@
 <span>Built from free public sources: company press releases, SEC filings, package downloads, GitHub and Hacker News.</span>
 <span><a href="https://github.com/kateli-ec/databricks-momentum">Code and data</a> · <a href="../index.html#downloads">PDF versions</a></span>
 </div></footer>
-<script src="core.js?v=mxglll4n"></script>
-<script src="iv.js?v=mxglll4n"></script>
+<script src="core.js?v=mxgmouxj"></script>
+<script src="iv.js?v=mxgmouxj"></script>
 <script>window.__boot();</script>
 </body></html>

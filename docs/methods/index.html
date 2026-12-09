@@ -1,7 +1,7 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Databricks: Methods dashboard</title><meta name="description" content="How the run-rate history was rebuilt, how each alternative-data signal tested, and how the forecast model was chosen.">
-<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%20viewBox%3D'0%200%2032%2032'%3E%3Crect%20width%3D'32'%20height%3D'32'%20rx%3D'7'%20fill%3D'%231d1c1a'%2F%3E%3Cpath%20d%3D'M7%2022%20L13%2015%20L18%2018%20L25%209'%20fill%3D'none'%20stroke%3D'%23f5f3ee'%20stroke-width%3D'3'%20stroke-linecap%3D'round'%20stroke-linejoin%3D'round'%2F%3E%3C%2Fsvg%3E"><link rel="stylesheet" href="../assets/site.css?v=mxglll4n">
-<script src="../assets/d3.min.js"></script><script src="data.js?v=mxglll4n"></script><script src="../assets/runtime.js?v=mxglll4n"></script>
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%20viewBox%3D'0%200%2032%2032'%3E%3Crect%20width%3D'32'%20height%3D'32'%20rx%3D'7'%20fill%3D'%231d1c1a'%2F%3E%3Cpath%20d%3D'M7%2022%20L13%2015%20L18%2018%20L25%209'%20fill%3D'none'%20stroke%3D'%23f5f3ee'%20stroke-width%3D'3'%20stroke-linecap%3D'round'%20stroke-linejoin%3D'round'%2F%3E%3C%2Fsvg%3E"><link rel="stylesheet" href="../assets/site.css?v=mxgmouxj">
+<script src="../assets/d3.min.js"></script><script src="data.js?v=mxgmouxj"></script><script src="../assets/runtime.js?v=mxgmouxj"></script>
 </head><body class="booting dash-page methods">
 <header class="topbar"><div class="in">
 <a class="brand" href="../index.html"><span class="mark" aria-hidden="true"></span>Databricks momentum</a>
@@ -1080,10 +1080,10 @@
 <p class="muted small">Windows and macOS downloads: individuals trying a product. Inflated by the Free Edition after June 2025.</p>
 </div>
 <div class="card">
-<h3>SEC filings: Databricks' share of companies naming a relationship</h3>
-<div class="chart dash-skeleton" data-draw="cx-groups" data-src="sec" data-field="active_share_pct" data-show="DBX,SNOW,MDB,DDOG" data-source="cx_groups" role="img" aria-label="Shares of public companies whose filings name a customer or partner relationship with each platform, trailing 12 months" style="min-height:220px"></div>
+<h3>SEC filings: Databricks' share of relationships named in filings</h3>
+<div class="chart dash-skeleton" data-draw="cx-groups" data-src="sec" data-field="active_share_pct" data-show="DBX,SNOW,MDB,DDOG" data-source="cx_groups" role="img" aria-label="Each platform's share of all customer or partner relationships named in public-company filings, trailing 12 months" style="min-height:220px"></div>
 <div class="legend"><span><i class="sw" data-sw="0"></i>Databricks</span><span><i class="sw" data-sw="1"></i>Snowflake</span><span><i class="sw" data-sw="3"></i>MongoDB</span><span><i class="sw" data-sw="4"></i>Datadog</span></div>
-<p class="muted small">Companies whose filings (annual, quarterly, current and registration reports) describe using or partnering with the platform over a trailing 12 months, by sentence-level keyword rules. A hand check found only 45% of "customer" sentences were real use, so customer and partner are combined. Includes funds and SPACs reporting a stake.</p>
+<p class="muted small">Companies whose filings (annual, quarterly, current and registration reports) describe using or partnering with the platform over a trailing 12 months, by sentence-level keyword rules. Share: each platform's count over the total across seven platforms (BigQuery, Elastic and Confluent not drawn); a company naming two platforms counts for both. A hand check found only 45% of "customer" sentences were real use, so customer and partner are combined. Includes funds and SPACs reporting a stake.</p>
 </div>
 <div class="card">
 <h3>HN job posts: Databricks' share of employers naming each platform</h3>
@@ -1624,12 +1624,12 @@
 <span>Built from free public sources: company press releases, SEC filings, package downloads, GitHub and Hacker News.</span>
 <span><a href="https://github.com/kateli-ec/databricks-momentum">Code and data</a> · <a href="../index.html#downloads">PDF versions</a></span>
 </div></footer>
-<script src="core.js?v=mxglll4n"></script>
-<script src="sec1.js?v=mxglll4n"></script>
-<script src="land.js?v=mxglll4n"></script>
-<script src="arr.js?v=mxglll4n"></script>
-<script src="sig.js?v=mxglll4n"></script>
-<script src="cx.js?v=mxglll4n"></script>
-<script src="fc.js?v=mxglll4n"></script>
+<script src="core.js?v=mxgmouxj"></script>
+<script src="sec1.js?v=mxgmouxj"></script>
+<script src="land.js?v=mxgmouxj"></script>
+<script src="arr.js?v=mxgmouxj"></script>
+<script src="sig.js?v=mxgmouxj"></script>
+<script src="cx.js?v=mxgmouxj"></script>
+<script src="fc.js?v=mxgmouxj"></script>
 <script>window.__boot();</script>
 </body></html>

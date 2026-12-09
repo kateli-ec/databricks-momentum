@@ -177,7 +177,7 @@
     const y = d3.scaleLinear().domain([0, (d3.max(d, (r) => r.v) || 1) * 1.12]).nice().range([H - m.b, m.t]);
     const svg = mk(W, H, el.getAttribute('aria-label'));
     yGrid(svg, y, m, W, (v) => v + '%', 4); xAxis(svg, x, H, m, W);
-    S1.yTitle(svg, 'Share of SEC filers naming Databricks (%)');
+    S1.yTitle(svg, ({ sec: 'Share of all relationships named in SEC filings (%)', hn: 'Share of employer–platform mentions (%)', stories: 'Share of new customer stories (%)' }[el.getAttribute('data-src')]) || 'Share (%)');
     const by = d3.group(d, (r) => r.entity);
     show.slice().reverse().forEach((e) => {
       const p = (by.get(e) || []).sort((a, b) => a.d - b.d); if (!p.length) return;

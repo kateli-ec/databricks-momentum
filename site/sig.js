@@ -103,7 +103,7 @@
     const y = d3.scaleLinear().domain([0, d3.max(all, (r) => r.v) * 1.12]).nice().range([H - m.b, m.t]);
     const svg = mk(W, H, el.getAttribute('aria-label'));
     yGrid(svg, y, m, W, (v) => unit === 'x' ? v + '×' : v + '%', 4);
-    S1.yTitle(svg, ({ npm: 'Databricks share of npm SQL package downloads (%)', pypi: 'Share of client-library downloads (%)', dbt: 'Share of dbt adapter downloads (%)', desktop: 'Share of desktop downloads (%)', github: 'Share of new public repositories (%)', hn: 'Share of Hacker News mentions (%)', sec: 'Share of SEC filers naming each vendor (%)', hnjobs: 'Share of Hacker News job posts (%)', trends: 'Share of search interest (%)', wiki: 'Views relative to the median company article (×)' }[sig] || (unit === 'x' ? 'Ratio (×)' : 'Share (%)')));
+    S1.yTitle(svg, ({ npm: 'Databricks share of npm SQL package downloads (%)', pypi: 'Share of client-library downloads (%)', dbt: 'Share of dbt adapter downloads (%)', desktop: 'Share of desktop downloads (%)', github: 'Share of new public repositories (%)', hn: 'Share of Hacker News mentions (%)', sec: 'Share of SEC filing mentions (%)', hnjobs: 'Share of Hacker News job posts (%)', trends: 'Share of search interest (%)', wiki: 'Views relative to the median company article (×)' }[sig] || (unit === 'x' ? 'Ratio (×)' : 'Share (%)')));
     svg.append('g').attr('transform', `translate(0,${H - m.b})`).call(d3.axisBottom(x).ticks(W < 420 ? 3 : 5).tickFormat(d3.utcFormat('%Y'))).call(S1.axisStyle);
     const by = d3.group(all, (r) => r.entity);
     show.slice().reverse().forEach((e) => {

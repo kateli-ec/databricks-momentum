@@ -69,9 +69,9 @@ def main() -> None:
     cf = pd.read_csv(F.PROCESSED / "step3b" / "customer_features.csv", parse_dates=["quarter_end"])
     x = cf[(cf.entity == "DBX") & (cf.family == "cust_sec") & (cf.variant == "share_peers_active")].dropna(subset=["yoy_log"]).sort_values("quarter_end")
     aug = pd.read_csv(F.PROCESSED / "step4" / "signal_augmented.csv").set_index("id")
-    rows.append({"id": "sec_relationships", "monitor": "Companies naming a relationship with Databricks in SEC filings (share of peers; the one predictive signal)",
+    rows.append({"id": "sec_relationships", "monitor": "Companies naming a relationship with Databricks in SEC filings (share of all relationships named; the one predictive signal)",
                  "kind": "Alternative data (SEC EDGAR)", "as_of": str(x.quarter_end.iloc[-1].date()),
-                 "reading": f"{100 * x.value.iloc[-1]:.0f}% of peers' total, YoY {100 * x.yoy_log.iloc[-1]:+.0f} log points; implies {aug.loc['cust_sec-h1', 'adj_last_pp']:+.1f} pts to C2 (not applied)",
+                 "reading": f"{100 * x.value.iloc[-1]:.0f}% of all relationships named, YoY {100 * x.yoy_log.iloc[-1]:+.0f} log points; implies {aug.loc['cust_sec-h1', 'adj_last_pp']:+.1f} pts to C2 (not applied)",
                  "bull_if": "Share rising year over year", "bear_if": "Share falling year over year two quarters running",
                  "lean": "Bull" if x.yoy_log.iloc[-1] > 0 else ("Bear" if (x.yoy_log.tail(2) < 0).all() else "Neutral"),
                  "informs": "Two quarters ahead (Q4 FY27 onwards)", "next_reading": "Quarterly, from new 10-K/10-Q filings"})
