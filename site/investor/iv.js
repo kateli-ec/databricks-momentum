@@ -437,12 +437,13 @@
       b.append(l, r); return b; };
     const q = (t) => String(t).replace(/\s*\(scorecard\)/, '').replace(/Headline >(\$[\d.]+B)/, 'Headline \u201csurpasses $1\u201d').replace(/growth >(\d+%)/, 'growth \u201c>$1\u201d');
     const bd = ['Q3 FY27-Base', 'Q3 FY27-Downside'].map((id) => sc.find((r) => r.id === id)).filter(Boolean);
+    const lo10 = sc.find((r) => r.id === 'Q3 FY27-Bear');
     const lo = d3.min(bd, (r) => r.conservative_headline_usd_m), hi = d3.max(bd, (r) => r.likely_headline_usd_m), gf = d3.min(bd, (r) => r.likely_growth_floor_pct);
     const mid = 'Headline \u201csurpasses $' + (lo / 1000).toFixed(1) + 'B\u201d to \u201csurpasses $' + (hi / 1000).toFixed(1) + 'B\u201d, growth \u201c>' + gf + '%\u201d';
     el.replaceChildren(
       band('Bull', 'Better than the call', q(d.bull_if), 'Growth is holding at July’s pace or faster; the base case is too low.'),
-      band('Bull', 'In line with the call', mid, 'Base (' + S1.fmtB2(bd[0] && bd[0].rr) + ') and downside (' + S1.fmtB2(bd[1] && bd[1].rr) + ') round to the same headline.'),
-      band('Bear', 'Worse than the call', q(d.bear_if), 'A miss of this size would break the base case; anything between this band and the one above means we refit and lower it.'));
+      band('Bull', 'In line with the call', mid, 'Base case (' + S1.fmtB2(bd[0] && bd[0].rr) + ') and downside case (' + S1.fmtB2(bd[1] && bd[1].rr) + ') round to the same headline.'),
+      band('Bear', 'Worse than the call', q(d.bear_if), 'Far below the downside case (' + S1.fmtB2(bd[1] && bd[1].rr) + '): the true figure would sit below the base case’s 80% range (low end ' + S1.fmtB2(lo10 && lo10.rr) + '), which breaks the call. Anything between this band and the one above means we refit and lower the forecast.'));
   });
   tbody('iv-sigmap-t', 'iv_sigmap', (rs) => rs.slice().sort((a, b) => a.order - b.order).map((r) => { const b = document.createElement(r.tier === 1 ? 'b' : 'span'); b.textContent = r.result; return [r.id, [[r.driver], [r.signal], [b], [r.caveat, 'muted']]]; }));
   tbody('iv-paid-t', 'iv_paid', (rs) => rs.map((r) => [r.id, [[String(r.priority), 'r'], [r.dataset], [r.question, 'muted'], [r.why]]]));
