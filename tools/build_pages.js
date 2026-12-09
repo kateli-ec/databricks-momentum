@@ -17,6 +17,8 @@ const CHROME = process.env.CHROME || '/Applications/Google Chrome.app/Contents/M
 const ART = { 'https://claude.ai/artifact/5AU1hMpKjPqv2KCsiksWuV': '../investor/index.html', 'https://claude.ai/artifact/9GtZ77vvo1CKCWRo4ATy87': '../methods/index.html' };
 
 const MODS = [path.join(__dirname, 'node_modules'), ...(process.env.NODE_PATH || '').split(':').filter(Boolean)];
+// cache-busting stamp: GitHub Pages lets browsers keep files for 10 minutes, so each build gets new script and style URLs
+const BUILD = Date.now().toString(36);
 const d3path = MODS.map((m) => path.join(m, 'd3', 'dist', 'd3.min.js')).find((f) => fs.existsSync(f));
 const d3src = fs.readFileSync(d3path, 'utf8');
 const ctx = {}; require('vm').runInNewContext(d3src, ctx); const d3 = ctx.d3;
@@ -64,7 +66,7 @@ function footer(up) {
 function head(title, desc, up) {
   return `<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>${esc(title)}</title><meta name="description" content="${esc(desc)}">
-<link rel="icon" href="${FAVICON}"><link rel="stylesheet" href="${up}assets/site.css">`;
+<link rel="icon" href="${FAVICON}"><link rel="stylesheet" href="${up}assets/site.css?v=${BUILD}">`;
 }
 
 // ---------- dashboards ----------
@@ -86,7 +88,7 @@ function buildDash(kind) {
   const desc = kind === 'investor' ? 'Where Databricks run-rate is now, where it will be by January 2027, what drives it and what to watch.'
     : 'How the run-rate history was rebuilt, how each alternative-data signal tested, and how the forecast model was chosen.';
   const page = `<!doctype html><html lang="en"><head>${head(title, desc, '../')}
-<script src="../assets/d3.min.js"></script><script src="data.js"></script><script src="../assets/runtime.js"></script>
+<script src="../assets/d3.min.js"></script><script src="data.js?v=${BUILD}"></script><script src="../assets/runtime.js?v=${BUILD}"></script>
 </head><body class="booting dash-page ${kind}">
 ${topbar(kind, '../')}
 <main class="dash" id="dash-root">
@@ -94,7 +96,7 @@ ${html}
 </main>
 <div class="boot" aria-hidden="true">Loading charts…</div>
 ${footer('../')}
-${scripts.map((f) => `<script src="${f}"></script>`).join('\n')}
+${scripts.map((f) => `<script src="${f}?v=${BUILD}"></script>`).join('\n')}
 <script>window.__boot();</script>
 </body></html>`;
   fs.writeFileSync(path.join(outDir, 'index.html'), page);
