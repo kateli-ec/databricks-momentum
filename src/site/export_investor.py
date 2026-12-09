@@ -77,7 +77,9 @@ def main():
 
     sc = rows_of(S4D / "fc_scen.json")
     write("iv_scen", [{"id": r["id"], "fiscal_quarter": r["fiscal_quarter"], "status": r["status"], "scenario": r["scenario"], "rr": r["run_rate"] / 1e6,
-                       "yoy_pct": r["yoy_pct"], "net_new": r["net_new"] / 1e6, "net_new_basis": r["net_new_basis"], "description": r["description"]} for r in sc],
+                       "yoy_pct": r["yoy_pct"], "net_new": r["net_new"] / 1e6, "net_new_basis": r["net_new_basis"],
+                       # investor wording: "forecasting" models; Methods keeps "simple", where the reason is given (Kate, 2026-12-08)
+                       "description": r["description"].replace("six simple models", "six forecasting models")} for r in sc],
           ["data/processed/step5/scenarios.csv, forecast_b1.csv (via site/step4_data/fc_scen.json)"])
 
     ss = pd.read_csv(S5 / "scorecard_scenarios.csv")
@@ -123,13 +125,13 @@ def main():
              for r in hist[hist.period_end >= "2022-01-31"].dropna(subset=["yoy_pct_p50"]).itertuples()]
     write("iv_comps", comp, ["SEC XBRL quarterly revenue x 4 (site/step1_data/comps_quarterly.csv)", "data/processed/step2/databricks_quarterly.csv (Databricks rebuilt)"])
 
-    # growth at equal scale (src.features.growth_at_scale) and run-rate history vs Snowflake and Teradata
+    # growth at equal scale (src.features.growth_at_scale) and run-rate history vs the peer group
     gsc = pd.read_csv(PROCESSED / "growth_at_scale.csv")
     write("iv_scale", [{"id": f"{'DBX' if r.company == 'Databricks' else r.company}-{r.threshold}", "entity": "DBX" if r.company == "Databricks" else r.company,
                         "threshold": r.threshold, "quarter": r.quarter, "run_rate": r.run_rate_m, "yoy_pct": r.yoy_pct} for r in gsc.itertuples()],
           ["data/processed/growth_at_scale.csv (SEC XBRL quarterly revenue x 4; Databricks rebuilt run-rate)"])
     cq = pd.read_csv(PROCESSED / "comps_revenue_quarterly.csv")
-    cq = cq[cq.ticker.isin(["SNOW", "TDC"]) & (cq.end >= "2019-01-01")]
+    cq = cq[cq.ticker.isin(["SNOW", "TDC", "MDB", "ESTC", "CFLT", "CLDR"]) & (cq.end >= "2019-01-01")]   # the Methods peer group (tab 1d)
     rr = [{"id": f"{r.ticker}-{r.end}", "entity": r.ticker, "period_end": r.end, "run_rate": round(r.run_rate_usd_m, 1)} for r in cq.itertuples()]
     # Databricks on Snowflake's basis too: quarterly revenue x 4 = mean of the quarter's three monthly run-rates, per rebuilt history
     dr = np.load(PROCESSED / "step2" / "databricks_draws.npz")

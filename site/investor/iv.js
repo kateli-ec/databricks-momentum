@@ -1,7 +1,7 @@
 // Investor dashboard charts and tables. Colours follow the entity, in fixed order.
 (function () {
   const C = (i) => dash.colors[i] || dash.colors[0];
-  const ENT = { DBX: ['Databricks', 0], SNOW: ['Snowflake', 1], BQ: ['BigQuery', 2], MDB: ['MongoDB', 3], DDOG: ['Datadog', 4], ESTC: ['Elastic', 5], TDC: ['Teradata', 6] };
+  const ENT = { DBX: ['Databricks', 0], SNOW: ['Snowflake', 1], BQ: ['BigQuery', 2], MDB: ['MongoDB', 3], DDOG: ['Datadog', 4], ESTC: ['Elastic', 5], TDC: ['Teradata', 6], CFLT: ['Confluent', 7], CLDR: ['Cloudera', 2] };
   const mk = (W, H, label) => d3.create('svg').attr('viewBox', `0 0 ${W} ${H}`).attr('width', W).attr('height', H).attr('role', 'img').attr('aria-label', label || '');
   const yGrid = (svg, y, m, W, f, n, title) => {
     const g = svg.append('g');
@@ -232,7 +232,7 @@
       const l = p[p.length - 1]; ends.push({ e, x: x(l.dt), y: y(l.yoy_pct), v: l.yoy_pct });
     });
     ends.sort((a, b) => a.y - b.y); for (let i = 1; i < ends.length; i++) if (ends[i].y - ends[i - 1].y < 13) ends[i].y = ends[i - 1].y + 13;
-    ends.forEach((o) => svg.append('text').attr('x', o.x + 4).attr('y', o.y + 4).style('fill', 'var(--color-fg)').style('font-size', '11px').text(ENT[o.e][0] + ' ' + Math.round(o.v) + '%'));
+    ends.forEach((o) => svg.append('text').attr('x', W - m.r + 6).attr('y', o.y + 4).style('fill', 'var(--color-fg)').style('font-size', '11px').text(ENT[o.e][0] + ' ' + Math.round(o.v) + '%'));
     const t = S1.tip(el);
     svg.append('g').selectAll('circle').data(d).join('circle').attr('cx', (r) => x(r.dt)).attr('cy', (r) => y(r.yoy_pct)).attr('r', 8).style('fill', 'transparent')
       .on('pointerenter pointermove', (ev, r) => t.show(ev, [S1.line(ENT[r.entity][0] + ' · quarter to ' + S1.fmtD(r.dt)), S1.line('YoY growth', S1.pct(r.yoy_pct)), S1.line('Run-rate', S1.fmtB2(r.run_rate))]))
@@ -268,7 +268,7 @@
   // ---- Competition: run-rate over time, Databricks rebuilt vs Snowflake and Teradata ----
   dash.draw('iv-peer-rr', (el) => {
     if (!need(el, ['iv_peer_rr'])) return;
-    const d = S1.rows('iv_peer_rr').filter((r) => r.period_end >= '2021-01-01').map((r) => ({ ...r, dt: S1.date(r.period_end) }));
+    const d = S1.rows('iv_peer_rr').filter((r) => r.period_end >= '2019-01-01').map((r) => ({ ...r, dt: S1.date(r.period_end) }));
     const W = el.clientWidth || 640, H = 300, m = { t: 32, r: 118, b: 26, l: 48 };
     const x = d3.scaleUtc().domain(d3.extent(d, (r) => r.dt)).range([m.l, W - m.r]);
     const y = d3.scaleLinear().domain([0, d3.max(d, (r) => r.rr_p90 || r.run_rate) * 1.05]).nice().range([H - m.b, m.t]);
@@ -280,10 +280,14 @@
     svg.append('path').datum(db).attr('fill', 'none').style('stroke', C(0)).attr('stroke-width', 1.5).attr('stroke-dasharray', '4 3').attr('d', d3.line().x((r) => x(r.dt)).y((r) => y(r.run_rate)));
     const ends = [];
     const lr = db[db.length - 1]; ends.push({ x: x(lr.dt), y: y(lr.run_rate), t: 'Run-rate ' + S1.fmtB2(lr.run_rate) });
-    [['TDC', 'run_rate'], ['SNOW', 'run_rate'], ['DBX', 'rev_q4']].forEach(([e, f]) => {
+    // the Methods peer group (tab 1d); Cloudera stops in 2021 (taken private), Confluent in 2025 (acquired)
+    const last = d3.max(d, (r) => r.dt);
+    [['CLDR', 'run_rate'], ['CFLT', 'run_rate'], ['ESTC', 'run_rate'], ['MDB', 'run_rate'], ['TDC', 'run_rate'], ['SNOW', 'run_rate'], ['DBX', 'rev_q4']].forEach(([e, f]) => {
       const p = d.filter((r) => r.entity === e && r[f] != null).sort((a, b) => a.dt - b.dt); if (!p.length) return;
-      svg.append('path').datum(p).attr('fill', 'none').style('stroke', C(ENT[e][1])).attr('stroke-width', e === 'DBX' ? 2.5 : 2).attr('d', d3.line().x((r) => x(r.dt)).y((r) => y(r[f])));
-      const l = p[p.length - 1]; ends.push({ x: x(l.dt), y: y(l[f]), t: ENT[e][0] + ' ' + S1.fmtB2(l[f]) });
+      const main = e === 'DBX' || e === 'SNOW';
+      svg.append('path').datum(p).attr('fill', 'none').style('stroke', C(ENT[e][1])).attr('stroke-width', e === 'DBX' ? 2.5 : main ? 2 : 1.5).style('opacity', main ? 1 : 0.85).attr('d', d3.line().x((r) => x(r.dt)).y((r) => y(r[f])));
+      const l = p[p.length - 1];
+      if (last - l.dt < 200 * 864e5) ends.push({ x: x(l.dt), y: y(l[f]), t: ENT[e][0] + ' ' + S1.fmtB2(l[f]) });
     });
     ends.sort((a, b) => a.y - b.y); for (let i = 1; i < ends.length; i++) if (ends[i].y - ends[i - 1].y < 13) ends[i].y = ends[i - 1].y + 13;
     ends.forEach((o) => svg.append('text').attr('x', o.x + 4).attr('y', o.y + 4).style('fill', 'var(--color-fg)').style('font-size', '11px').text(o.t));
