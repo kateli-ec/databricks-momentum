@@ -212,8 +212,9 @@ def signposts() -> pd.DataFrame:
     v = float(last.value)
     out.append({"id": "nrr", "signpost": "Next disclosed net revenue retention",
                 "bull_if": "140% or above", "bear_if": "Below 140%",
-                "reading": f">{v:.0f}% for the period to {last.period_end_inferred} (latest disclosed)",
-                "lean": "Bull" if v >= 140 else "Bear", "break_affected": False})
+                "reading": f"Last disclosed >{v:.0f}% for the year to {pd.Timestamp(last.period_end_inferred):%b %Y}; not repeated in the Aug 2026 release",
+                # a reading older than the latest company release is not a current reading: Pending (Kate, 2026-12-08)
+                "lean": "Pending" if last.period_end_inferred < "2026-07-31" else ("Bull" if v >= 140 else "Bear"), "break_affected": False})
     return pd.DataFrame(out)
 
 

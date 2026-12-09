@@ -2,4 +2,4 @@ id,signpost,bull_if,bear_if,reading,lean,break_affected
 pypi_share,Databricks' share of customer tooling downloads versus peers (PyPI client share),Rising year over year,Falling year over year for two consecutive quarters,Q3 FY27: 9.8% vs 9.7% a year earlier (+2%); Q2 FY27: -10%,Bull,True
 ai_share,AI packages' share of Databricks downloads,Rising quarter on quarter,Falling for two consecutive quarters,Q3 FY27: 7.0% (from 8.8%); Q2 FY27: from 7.2%,Neutral,True
 early_warning,"Registered early-warning rules (tab 3f: desktop, dbt, SEC, GitHub, HN)",No rule at Watch,Two or more at Watch for two consecutive quarters,"Q2 FY27: 2 at Watch or worse (sec, github); Q3 FY27: 3 at Watch or worse (desktop, dbt, hn)",Bear,True
-nrr,Next disclosed net revenue retention,140% or above,Below 140%,>140% for the period to 2026-01-31 (latest disclosed),Bull,False
+nrr,Next disclosed net revenue retention,140% or above,Below 140%,Last disclosed >140% for the year to Jan 2026; not repeated in the Aug 2026 release,Pending,False
