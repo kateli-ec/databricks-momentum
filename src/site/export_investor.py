@@ -104,8 +104,14 @@ def main():
 
     ser = pd.DataFrame(rows_of(S4D / "sig_series.json"))
     ser = ser[ser.signal.isin(SIG) & ser.entity.isin(["DBX", "SNOW", "BQ"]) & (ser.quarter_end >= "2022-01-31")]
+    # absolute downloads in the quarter: the numerator of the same share variant (sum of the quarter's three months)
+    fq = pd.read_csv(PROCESSED / "step3" / "features_quarterly_dbx.csv")
+    fv = {sid: (fam, var) for sid, fam, var, *_ in e4.SIGNALS if sid in SIG}
+    num = pd.concat([fq[(fq.family == fam) & (fq.variant == var)].assign(signal=sid) for sid, (fam, var) in fv.items()])
+    ser = ser.merge(num[["signal", "entity", "quarter_end", "num"]].rename(columns={"num": "downloads"}), on=["signal", "entity", "quarter_end"], how="left")
+    assert ser.downloads.notna().all(), "adoption share rows without a download count"
     write("iv_adoption", [dict(r, id=f"{r['signal']}-{r['entity']}-{r['quarter_end']}", signal_name=SIG[r["signal"]]) for r in ser.to_dict(orient="records")],
-          ["data/processed/step3/features_quarterly_dbx.csv (via site/step4_data/sig_series.json)"])
+          ["data/processed/step3/features_quarterly_dbx.csv (via site/step4_data/sig_series.json; downloads = the share's numerator)"])
     os_ = [r for r in rows_of(S4D / "cx_osplit.json")]
     write("iv_osplit", os_, ["PyPI ClickHouse, matched connector and dbt packages (via site/step4_data/cx_osplit.json)"])
     write("iv_mix", rows_of(S4D / "cx_mix.json"), ["PyPI ClickHouse, Databricks packages by line (via site/step4_data/cx_mix.json)"])

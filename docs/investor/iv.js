@@ -136,39 +136,45 @@
 
   // ---- Adoption and competition: share of downloads, one panel per source ----
   const SIGS = el => (el.getAttribute('data-signals') || 'pypi,npm,desktop,dbt').split(',');
-  dash.draw('iv-adopt', (el) => {
+  // data-measure="downloads" draws downloads per quarter instead of the share
+  const fmtN = (v) => v >= 1e9 ? (v / 1e9).toFixed(1).replace(/\.0$/, '') + 'B' : v >= 1e6 ? (v / 1e6).toFixed(v >= 1e7 ? 0 : 1) + 'M' : v >= 1e3 ? Math.round(v / 1e3) + 'K' : String(Math.round(v));
+  const adopt = (el) => {
     if (!need(el, ['iv_adoption'])) return;
+    const abs = el.getAttribute('data-measure') === 'downloads', val = (r) => (abs ? r.downloads : r.value);
+    const fy = abs ? (v) => fmtN(v).replace(/\.0M$/, 'M') : (v) => v + '%', fv = abs ? fmtN : (v) => Math.round(v) + '%', ft = abs ? (v) => fmtN(v) + ' downloads' : (v) => v.toFixed(1) + '%';
     const all = S1.rows('iv_adoption');
     const sigs = SIGS(el);
-    const W = el.clientWidth || 640, cols = sigs.length === 1 ? 1 : (W < 620 ? 1 : 2), gap = 16, pw = (W - gap * (cols - 1)) / cols, H = 220, m = { t: 44, r: 40, b: 24, l: 36 };
+    const W = el.clientWidth || 640, cols = sigs.length === 1 ? 1 : (W < 620 ? 1 : 2), gap = 16, pw = (W - gap * (cols - 1)) / cols, H = 220, m = { t: 44, r: 40, b: 24, l: abs ? 42 : 36 };
     const wrap = document.createElement('div'); wrap.style.display = 'grid'; wrap.style.gridTemplateColumns = `repeat(${cols}, 1fr)`; wrap.style.gap = gap + 'px';
     const t = S1.tip(el);
     sigs.forEach((s) => {
       const d = all.filter((r) => r.signal === s).map((r) => ({ ...r, dt: S1.date(r.quarter_end) }));
       if (!d.length) return;
       const x = d3.scaleUtc().domain(d3.extent(d, (r) => r.dt)).range([m.l, pw - m.r]);
-      const y = d3.scaleLinear().domain([0, d3.max(d, (r) => r.value) * 1.08]).nice().range([H - m.b, m.t]);
-      const svg = mk(pw, H, d[0].signal_name + ': share of downloads, Databricks, Snowflake and BigQuery');
+      const y = d3.scaleLinear().domain([0, d3.max(d, val) * 1.08]).nice().range([H - m.b, m.t]);
+      const svg = mk(pw, H, d[0].signal_name + (abs ? ': downloads per quarter' : ': share of downloads') + ', Databricks, Snowflake and BigQuery');
       svg.append('text').attr('x', 0).attr('y', 13).style('fill', 'var(--color-fg)').style('font-weight', 600).style('font-size', '12px').text(d[0].signal_name);
-      yGrid(svg, y, m, pw, (v) => v + '%', 4, 'Share of downloads (%)'); xAxis(svg, x, H, m, 4);
+      yGrid(svg, y, m, pw, fy, 4, abs ? 'Downloads per quarter' : 'Share of downloads (%)'); xAxis(svg, x, H, m, 4);
       const ents = ['BQ', 'SNOW', 'DBX'], ends = [];
       ents.forEach((e) => {
         const p = d.filter((r) => r.entity === e).sort((a, b) => a.dt - b.dt); if (!p.length) return;
-        svg.append('path').datum(p).attr('fill', 'none').style('stroke', C(ENT[e][1])).attr('stroke-width', 2).attr('d', d3.line().x((r) => x(r.dt)).y((r) => y(r.value)));
-        const l = p[p.length - 1]; ends.push({ x: x(l.dt), y: y(l.value), v: l.value });
+        svg.append('path').datum(p).attr('fill', 'none').style('stroke', C(ENT[e][1])).attr('stroke-width', 2).attr('d', d3.line().x((r) => x(r.dt)).y((r) => y(val(r))));
+        const l = p[p.length - 1]; ends.push({ x: x(l.dt), y: y(val(l)), v: val(l) });
       });
       ends.sort((a, b) => a.y - b.y); for (let i = 1; i < ends.length; i++) if (ends[i].y - ends[i - 1].y < 12) ends[i].y = ends[i - 1].y + 12;
-      ends.forEach((o) => svg.append('text').attr('x', o.x + 4).attr('y', o.y + 4).style('fill', 'var(--color-fg)').style('font-size', '11px').text(Math.round(o.v) + '%'));
+      ends.forEach((o) => svg.append('text').attr('x', o.x + 4).attr('y', o.y + 4).style('fill', 'var(--color-fg)').style('font-size', '11px').text(fv(o.v)));
       const qs = Array.from(new Set(d.map((r) => +r.dt))).sort((a, b) => a - b).map((v) => ({ dt: new Date(v) }));
       hover(svg, m, pw, H, qs, x, t, (q) => {
         const rs = d.filter((r) => +r.dt === +q.dt);
-        return [S1.line(d[0].signal_name + ' · ' + (rs[0] ? rs[0].fiscal_quarter : '')), ...['DBX', 'SNOW', 'BQ'].map((e) => { const r = rs.find((z) => z.entity === e); return S1.line(ENT[e][0], r ? r.value.toFixed(1) + '%' : 'n/a'); })];
+        return [S1.line(d[0].signal_name + ' · ' + (rs[0] ? rs[0].fiscal_quarter : '')), ...['DBX', 'SNOW', 'BQ'].map((e) => { const r = rs.find((z) => z.entity === e); return S1.line(ENT[e][0], r ? ft(val(r)) : 'n/a'); })];
       });
       const c = document.createElement('div'); c.appendChild(svg.node()); wrap.appendChild(c);
     });
     el.classList.remove('dash-skeleton');
     el.replaceChildren(wrap, el.querySelector(':scope > .tip') || document.createElement('span'));
-  });
+  };
+  dash.draw('iv-adopt', adopt);
+  dash.draw('iv-adopt-abs', adopt);
 
   // ---- Adoption: Databricks share on Linux servers vs desktops ----
   dash.draw('iv-osplit', (el) => {
